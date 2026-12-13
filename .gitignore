@@ -1,0 +1,10 @@
+.snapshot-*/
+.test-*/
+.env*
+private/
+.agents/
+*.local.*
+*profile*.json
+person.json
+project.json
+node_modules/

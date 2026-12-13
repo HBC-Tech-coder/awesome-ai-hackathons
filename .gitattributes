@@ -1,0 +1,3 @@
+* text=auto eol=lf
+data/events.ics -text
+data/events.csv -text
