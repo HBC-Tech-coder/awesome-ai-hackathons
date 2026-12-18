@@ -4,7 +4,7 @@
 
 Find hackathons, startup contests and solo founder events (OPC) in China and around the world. Select a title for its calendar entry, or use the application link to check the organiser’s rules. Includes AI-focused events and broader developer opportunities.
 
-**47 events · 15 within registration dates · 18 online**　Snapshot 2026-12-17 23:56 UTC
+**47 events · 14 within registration dates · 18 online**　Snapshot 2026-12-18 08:52 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [Download calendar](data/events.ics) · [Calendar subscription URL](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [Suggest or correct an event](CONTRIBUTING.md)
 
@@ -18,23 +18,22 @@ Install [CoSpark Creator](https://ourart.ai/market/start.html) 0.9.0 or a compat
 
 ~~~sh
 python .agents/skills/cospark-creator/scripts/hackathon.py list --open
-python .agents/skills/cospark-creator/scripts/hackathon.py show tokyo-sushi-tech-2027
+python .agents/skills/cospark-creator/scripts/hackathon.py show guanu-hack-2026
 ~~~
 
 Run these commands in the project with the Skill installed. Create a private folder outside the repository, complete your profile and project files and use the selected event ID for the preview.
 
 ~~~sh
 python .agents/skills/cospark-creator/scripts/hackathon.py init --out ../private/person.json
-python .agents/skills/cospark-creator/scripts/hackathon.py fill tokyo-sushi-tech-2027 --profile ../private/person.json --project ../private/project.json --fields name email project summary
+python .agents/skills/cospark-creator/scripts/hackathon.py fill guanu-hack-2026 --profile ../private/person.json --project ../private/project.json --fields name email project summary
 ~~~
 
 The fill command previews by default. Only use --execute after checking the target. Review and submit the form yourself. Keep profiles outside the repository and personal information out of issues, pull requests and comments.
 
-## Within registration dates · 15
+## Within registration dates · 14
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
-| [SusHi Tech Challenge 2027](https://ourart.ai/hackathons/?lang=en#event/tokyo-sushi-tech-2027) | Startup · In person · Tokyo · Japan | 2026-12-18 08:00 UTC | 2027-05-20 | [Listing](https://sushitech-startup.metro.tokyo.lg.jp/en/recruiting-pitch/) · [Apply](https://sushi-tech-tokyo.agorize.com/en/challenges/sushi-tech-challenge-2027) |
 | [Guanou Hackathon &amp; OPC Annual Gathering](https://ourart.ai/hackathons/?lang=en#event/guanu-hack-2026) | Hackathon · OPC · Hybrid · Kunming · China | 2026-12-18 15:59 UTC | 2026-12-27 | [Listing](https://hackathon.sparko.cn/) · [Apply](https://hackathon.sparko.cn/register) |
 | [IoT Data Hackathon 2027](https://ourart.ai/hackathons/?lang=en#event/hk-iot-data-27) | Hackathon · In person · Hong Kong · China | 2026-12-20 15:59 UTC | 2027-03-20 | [Listing](https://ec.hkust.edu.hk/events/iot-data-hackathon-2027) · [Apply](https://www.gs1hk.org/iotdatahackathon) |
 | [Dark Factory Hackathon](https://ourart.ai/hackathons/?lang=en#event/gtm-47c9ccccc91825) | Hackathon · Online | 2026-12-21 17:00 UTC | 2026-12-14 | [Listing & application](https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon) · [Source](https://gtmhackathons.com/) |
@@ -81,7 +80,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Telos Hacks](https://ourart.ai/hackathons/?lang=en#event/hc-4ceaddb2cce335) | Hackathon · In person · San Francisco Bay Area · US | — | 2027-04-17 | [Listing](https://hack.telost.org/) · [Source](https://hackathons.hackclub.com/) |
 | [Almaden Hacks](https://ourart.ai/hackathons/?lang=en#event/hc-bc6a859acfc7bd) | Hackathon · In person · San Jose · US | — | 2027-06-05 | [Listing](https://almadenhacks.com/) · [Source](https://hackathons.hackclub.com/) |
 
-## Closed or finished · 6
+## Closed or finished · 7
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
@@ -91,6 +90,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Grok Bot Chengdu Hackathon × Seeed Studio](https://ourart.ai/hackathons/?lang=en#event/seeed-chengdu-2027) | Hackathon · In person · Chengdu · China | 2026-12-13 | 2027-01-09 | [Listing](https://luma.com/28i962gj) |
 | [Qianwen AI Creation Challenge · Mini Apps](https://ourart.ai/hackathons/?lang=en#event/qianwen-go-2026) | Hackathon · Online | 2026-12-15 | — | [Listing](https://b.qianwen.com/apps/KinRJzhzq/routes/contest?tab=coding) |
 | [Zaohua Voxel Game Jam](https://ourart.ai/hackathons/?lang=en#event/zaohua-voxel-2026) | Hackathon · Online | 2026-12-15 15:59 UTC | — | [Listing](https://zaohua.qq.com/activity/voxel-jam-2026) |
+| [SusHi Tech Challenge 2027](https://ourart.ai/hackathons/?lang=en#event/tokyo-sushi-tech-2027) | Startup · In person · Tokyo · Japan | 2026-12-18 08:00 UTC | 2027-05-20 | [Listing](https://sushitech-startup.metro.tokyo.lg.jp/en/recruiting-pitch/) |
 
 ## Data and refresh
 

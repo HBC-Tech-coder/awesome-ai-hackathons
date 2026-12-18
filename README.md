@@ -4,7 +4,7 @@
 
 从国内外黑客松、创业比赛和一人公司（OPC）活动里挑一场。点赛事名看日历详情，点报名链接核对主办方要求。部分赛事欢迎 AI 项目，也有面向更广泛开发者的活动。
 
-**47 场活动 · 15 场在报名期 · 18 场线上**　快照 2026-12-17 23:56 UTC
+**47 场活动 · 14 场在报名期 · 18 场线上**　快照 2026-12-18 08:52 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [下载日历](data/events.ics) · [订阅地址](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [推荐赛事或纠错](CONTRIBUTING.md)
 
@@ -18,23 +18,22 @@
 
 ~~~sh
 python .agents/skills/cospark-creator/scripts/hackathon.py list --open
-python .agents/skills/cospark-creator/scripts/hackathon.py show tokyo-sushi-tech-2027
+python .agents/skills/cospark-creator/scripts/hackathon.py show guanu-hack-2026
 ~~~
 
 在安装 Skill 的项目里运行。先准备仓库外的私有目录，补全报名人和项目资料，再用选定赛事的 ID 预览。
 
 ~~~sh
 python .agents/skills/cospark-creator/scripts/hackathon.py init --out ../private/person.json
-python .agents/skills/cospark-creator/scripts/hackathon.py fill tokyo-sushi-tech-2027 --profile ../private/person.json --project ../private/project.json --fields name email project summary
+python .agents/skills/cospark-creator/scripts/hackathon.py fill guanu-hack-2026 --profile ../private/person.json --project ../private/project.json --fields name email project summary
 ~~~
 
 填表命令默认预览。指定 --execute 并核对目标后才写入表单，提交由报名人完成。个人资料请保存在仓库外，勿在 Issue、PR 或评论粘贴报名信息。
 
-## 报名期内 · 15
+## 报名期内 · 14
 
 | 赛事 | 类型与地点 | 报名截止 | 开赛 | 入口 |
 | --- | --- | --- | --- | --- |
-| [SusHi Tech Tokyo 2027 创业路演](https://ourart.ai/hackathons/#event/tokyo-sushi-tech-2027) | 创业赛 · 线下 · 东京 · 日本 | 2026-12-18 08:00 UTC | 2027-05-20 | [公告](https://sushitech-startup.metro.tokyo.lg.jp/en/recruiting-pitch/) · [报名](https://sushi-tech-tokyo.agorize.com/en/challenges/sushi-tech-challenge-2027) |
 | [官鸥黑客松暨 OPC 年度盛典](https://ourart.ai/hackathons/#event/guanu-hack-2026) | 黑客松 · OPC · 混合 · 昆明 · 中国 | 2026-12-18 15:59 UTC | 2026-12-27 | [公告](https://hackathon.sparko.cn/) · [报名](https://hackathon.sparko.cn/register) |
 | [香港 IoT 数据黑客松 2027](https://ourart.ai/hackathons/#event/hk-iot-data-27) | 黑客松 · 线下 · 香港 · 中国 | 2026-12-20 15:59 UTC | 2027-03-20 | [公告](https://ec.hkust.edu.hk/events/iot-data-hackathon-2027) · [报名](https://www.gs1hk.org/iotdatahackathon) |
 | [Dark Factory Hackathon](https://ourart.ai/hackathons/#event/gtm-47c9ccccc91825) | 黑客松 · 线上 | 2026-12-21 17:00 UTC | 2026-12-14 | [公告与报名](https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon) · [来源](https://gtmhackathons.com/) |
@@ -81,7 +80,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill tokyo-sushi-tech
 | [Telos Hacks](https://ourart.ai/hackathons/#event/hc-4ceaddb2cce335) | 黑客松 · 线下 · 旧金山湾区 · 美国 | — | 2027-04-17 | [公告](https://hack.telost.org/) · [来源](https://hackathons.hackclub.com/) |
 | [Almaden Hacks](https://ourart.ai/hackathons/#event/hc-bc6a859acfc7bd) | 黑客松 · 线下 · 圣何塞 · 美国 | — | 2027-06-05 | [公告](https://almadenhacks.com/) · [来源](https://hackathons.hackclub.com/) |
 
-## 已截止或已结束 · 6
+## 已截止或已结束 · 7
 
 | 赛事 | 类型与地点 | 报名截止 | 开赛 | 入口 |
 | --- | --- | --- | --- | --- |
@@ -91,6 +90,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill tokyo-sushi-tech
 | [洄游 · 成都 AI 与空间交互黑客松](https://ourart.ai/hackathons/#event/seeed-chengdu-2027) | 黑客松 · 线下 · 成都 · 中国 | 2026-12-13 | 2027-01-09 | [公告](https://luma.com/28i962gj) |
 | [千问 AI 创造大赛 · 小应用赛道](https://ourart.ai/hackathons/#event/qianwen-go-2026) | 黑客松 · 线上 | 2026-12-15 | — | [公告](https://b.qianwen.com/apps/KinRJzhzq/routes/contest?tab=coding) |
 | [造化首届体素游戏创作大赛](https://ourart.ai/hackathons/#event/zaohua-voxel-2026) | 黑客松 · 线上 | 2026-12-15 15:59 UTC | — | [公告](https://zaohua.qq.com/activity/voxel-jam-2026) |
+| [SusHi Tech Tokyo 2027 创业路演](https://ourart.ai/hackathons/#event/tokyo-sushi-tech-2027) | 创业赛 · 线下 · 东京 · 日本 | 2026-12-18 08:00 UTC | 2027-05-20 | [公告](https://sushitech-startup.metro.tokyo.lg.jp/en/recruiting-pitch/) |
 
 ## 数据与刷新
 
