@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-19T08:40:00Z",
-  "feedUpdatedAt": "2026-12-19T08:19:54.335Z",
+  "asOf": "2026-12-19T14:43:00Z",
+  "feedUpdatedAt": "2026-12-19T14:19:54.413Z",
   "events": [
     {
       "id": "hk-iot-data-27",
@@ -567,33 +567,6 @@
       "apply": "https://hackflows.cn/zh-CN/apply",
       "sourceUrl": "https://hackflows.cn/zh-CN",
       "calendar": "https://ourart.ai/hackathons/#event/hackflows-s1",
-      "status": "check"
-    },
-    {
-      "id": "gtm-77931dfc794124",
-      "title": "Codex for GTM Engineering Hackathon - Warsaw",
-      "titleEn": "Codex for GTM Engineering Hackathon - Warsaw",
-      "type": "hackathon",
-      "opc": false,
-      "mode": "offline",
-      "city": "华沙",
-      "cityEn": "Warsaw",
-      "region": "波兰",
-      "regionEn": "Poland",
-      "opens": "",
-      "deadline": "",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "timezone": "Asia/Shanghai",
-      "deadlineAt": "",
-      "rolling": false,
-      "tentative": false,
-      "unconfirmed": false,
-      "closed": false,
-      "url": "https://luma.com/codex-gtm-warsaw",
-      "apply": "https://luma.com/codex-gtm-warsaw",
-      "sourceUrl": "https://gtmhackathons.com/",
-      "calendar": "https://ourart.ai/hackathons/#event/gtm-77931dfc794124",
       "status": "check"
     },
     {

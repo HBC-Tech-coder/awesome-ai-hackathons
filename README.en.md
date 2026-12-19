@@ -4,7 +4,7 @@
 
 Find hackathons, startup contests and solo founder events (OPC) in China and around the world. Select a title for its calendar entry, or use the application link to check the organiser’s rules. Includes AI-focused events and broader developer opportunities.
 
-**46 events · 13 within registration dates · 17 online**　Snapshot 2026-12-19 08:40 UTC
+**45 events · 13 within registration dates · 17 online**　Snapshot 2026-12-19 14:43 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [Download calendar](data/events.ics) · [Calendar subscription URL](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [Suggest or correct an event](CONTRIBUTING.md)
 
@@ -48,7 +48,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Twilio Voice AI Hackathon](https://ourart.ai/hackathons/?lang=en#event/gtm-e2e23c21471f55) | Hackathon · Online | 2027-01-26 01:00 UTC | 2026-12-01 | [Listing & application](https://twilio.devpost.com/) · [Source](https://gtmhackathons.com/) |
 | [Spatial Joy 2026 · Rokid Global Developer Competition](https://ourart.ai/hackathons/?lang=en#event/rokid-spatial-joy-2026) | Hackathon · Hybrid · TBA · China | 2027-01-28 | — | [Listing & application](https://spatialjoy.rokid.com/2026) |
 
-## Check dates with the organiser · 24
+## Check dates with the organiser · 23
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
@@ -60,7 +60,6 @@ The fill command previews by default. Only use --execute after checking the targ
 | [AGENTRA 2K26](https://ourart.ai/hackathons/?lang=en#event/gtm-f19e6c26780d94) | Hackathon · Online | — | 2026-12-04 | [Listing](https://agentra-2k26.devpost.com/) · [Source](https://gtmhackathons.com/) |
 | [Syntax Hacks 2026](https://ourart.ai/hackathons/?lang=en#event/hc-1da5d715e2b8da) | Hackathon · Online | — | 2026-12-14 | [Listing](https://www.syntaxhacks.org/) · [Source](https://hackathons.hackclub.com/) |
 | [HackFlows S1 · Qingdao Textile Valley](https://ourart.ai/hackathons/?lang=en#event/hackflows-s1) | Hackathon · In person · Qingdao · China | — | 2026-12-18 | [Listing](https://hackflows.cn/zh-CN) · [Apply](https://hackflows.cn/zh-CN/apply) |
-| [Codex for GTM Engineering Hackathon - Warsaw](https://ourart.ai/hackathons/?lang=en#event/gtm-77931dfc794124) | Hackathon · In person · Warsaw · Poland | — | 2026-12-19 | [Listing & application](https://luma.com/codex-gtm-warsaw) · [Source](https://gtmhackathons.com/) |
 | [Cosmo Hacks](https://ourart.ai/hackathons/?lang=en#event/hc-7aaad472e4f173) | Hackathon · Online | — | 2026-12-19 | [Listing](https://www.cosmohacks.com/) · [Source](https://hackathons.hackclub.com/) |
 | [Godawari Hacks 2.0](https://ourart.ai/hackathons/?lang=en#event/hc-79e9fd17a7c2b6) | Hackathon · In person · Itahari · Nepal | — | 2026-12-26 | [Listing](https://hack.godawari.edu.np/) · [Source](https://hackathons.hackclub.com/) |
 | [checkpoint 1 — games for good](https://ourart.ai/hackathons/?lang=en#event/hc-1e7f9be1902e21) | Hackathon · Online | — | 2027-01-08 | [Listing](https://checkpointhacks.org/) · [Source](https://hackathons.hackclub.com/) |

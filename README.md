@@ -4,7 +4,7 @@
 
 从国内外黑客松、创业比赛和一人公司（OPC）活动里挑一场。点赛事名看日历详情，点报名链接核对主办方要求。部分赛事欢迎 AI 项目，也有面向更广泛开发者的活动。
 
-**46 场活动 · 13 场在报名期 · 17 场线上**　快照 2026-12-19 08:40 UTC
+**45 场活动 · 13 场在报名期 · 17 场线上**　快照 2026-12-19 14:43 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [下载日历](data/events.ics) · [订阅地址](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [推荐赛事或纠错](CONTRIBUTING.md)
 
@@ -48,7 +48,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill hk-iot-data-27 -
 | [Twilio Voice AI Hackathon](https://ourart.ai/hackathons/#event/gtm-e2e23c21471f55) | 黑客松 · 线上 | 2027-01-26 01:00 UTC | 2026-12-01 | [公告与报名](https://twilio.devpost.com/) · [来源](https://gtmhackathons.com/) |
 | [Spatial Joy 2026 · Rokid 全球开发大赛](https://ourart.ai/hackathons/#event/rokid-spatial-joy-2026) | 黑客松 · 混合 · 待公布 · 中国 | 2027-01-28 | — | [公告与报名](https://spatialjoy.rokid.com/2026) |
 
-## 请核对报名时间 · 24
+## 请核对报名时间 · 23
 
 | 赛事 | 类型与地点 | 报名截止 | 开赛 | 入口 |
 | --- | --- | --- | --- | --- |
@@ -60,7 +60,6 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill hk-iot-data-27 -
 | [AGENTRA 2K26](https://ourart.ai/hackathons/#event/gtm-f19e6c26780d94) | 黑客松 · 线上 | — | 2026-12-04 | [公告](https://agentra-2k26.devpost.com/) · [来源](https://gtmhackathons.com/) |
 | [Syntax Hacks 2026](https://ourart.ai/hackathons/#event/hc-1da5d715e2b8da) | 黑客松 · 线上 | — | 2026-12-14 | [公告](https://www.syntaxhacks.org/) · [来源](https://hackathons.hackclub.com/) |
 | [HackFlows S1 · 青岛纺织谷](https://ourart.ai/hackathons/#event/hackflows-s1) | 黑客松 · 线下 · 青岛 · 中国 | — | 2026-12-18 | [公告](https://hackflows.cn/zh-CN) · [报名](https://hackflows.cn/zh-CN/apply) |
-| [Codex for GTM Engineering Hackathon - Warsaw](https://ourart.ai/hackathons/#event/gtm-77931dfc794124) | 黑客松 · 线下 · 华沙 · 波兰 | — | 2026-12-19 | [公告与报名](https://luma.com/codex-gtm-warsaw) · [来源](https://gtmhackathons.com/) |
 | [Cosmo Hacks](https://ourart.ai/hackathons/#event/hc-7aaad472e4f173) | 黑客松 · 线上 | — | 2026-12-19 | [公告](https://www.cosmohacks.com/) · [来源](https://hackathons.hackclub.com/) |
 | [Godawari Hacks 2.0](https://ourart.ai/hackathons/#event/hc-79e9fd17a7c2b6) | 黑客松 · 线下 · 伊塔哈里 · 尼泊尔 | — | 2026-12-26 | [公告](https://hack.godawari.edu.np/) · [来源](https://hackathons.hackclub.com/) |
 | [checkpoint 1 — games for good](https://ourart.ai/hackathons/#event/hc-1e7f9be1902e21) | 黑客松 · 线上 | — | 2027-01-08 | [公告](https://checkpointhacks.org/) · [来源](https://hackathons.hackclub.com/) |
