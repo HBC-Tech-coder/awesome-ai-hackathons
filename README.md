@@ -4,7 +4,7 @@
 
 从国内外黑客松、创业比赛和一人公司（OPC）活动里挑一场。点赛事名看日历详情，点报名链接核对主办方要求。部分赛事欢迎 AI 项目，也有面向更广泛开发者的活动。
 
-**47 场活动 · 13 场在报名期 · 18 场线上**　快照 2026-12-18 23:56 UTC
+**46 场活动 · 13 场在报名期 · 17 场线上**　快照 2026-12-19 08:40 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [下载日历](data/events.ics) · [订阅地址](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [推荐赛事或纠错](CONTRIBUTING.md)
 
@@ -77,7 +77,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill hk-iot-data-27 -
 | [Telos Hacks](https://ourart.ai/hackathons/#event/hc-4ceaddb2cce335) | 黑客松 · 线下 · 旧金山湾区 · 美国 | — | 2027-04-17 | [公告](https://hack.telost.org/) · [来源](https://hackathons.hackclub.com/) |
 | [Almaden Hacks](https://ourart.ai/hackathons/#event/hc-bc6a859acfc7bd) | 黑客松 · 线下 · 圣何塞 · 美国 | — | 2027-06-05 | [公告](https://almadenhacks.com/) · [来源](https://hackathons.hackclub.com/) |
 
-## 已截止或已结束 · 10
+## 已截止或已结束 · 9
 
 | 赛事 | 类型与地点 | 报名截止 | 开赛 | 入口 |
 | --- | --- | --- | --- | --- |
@@ -89,7 +89,6 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill hk-iot-data-27 -
 | [造化首届体素游戏创作大赛](https://ourart.ai/hackathons/#event/zaohua-voxel-2026) | 黑客松 · 线上 | 2026-12-15 15:59 UTC | — | [公告](https://zaohua.qq.com/activity/voxel-jam-2026) |
 | [SusHi Tech Tokyo 2027 创业路演](https://ourart.ai/hackathons/#event/tokyo-sushi-tech-2027) | 创业赛 · 线下 · 东京 · 日本 | 2026-12-18 08:00 UTC | 2027-05-20 | [公告](https://sushitech-startup.metro.tokyo.lg.jp/en/recruiting-pitch/) |
 | [官鸥黑客松暨 OPC 年度盛典](https://ourart.ai/hackathons/#event/guanu-hack-2026) | 黑客松 · OPC · 混合 · 昆明 · 中国 | 2026-12-18 15:59 UTC | 2026-12-27 | [公告](https://hackathon.sparko.cn/) |
-| [AI Agents for Founders Challenge — HETIC 2026](https://ourart.ai/hackathons/#event/gtm-e75fa0974d1b83) | 黑客松 · 线上 | — | 2026-11-16 | [公告](https://ai-agents-founders-hetic-26.devpost.com/) · [来源](https://gtmhackathons.com/) |
 | [AI 入企黑客松 · 永联实业专场](https://ourart.ai/hackathons/#event/suzhou-yonglian-ai) | 黑客松 · 线下 · 张家港 · 中国 | — | 2026-12-16 | [公告](https://apply.orionsheep.com/yl/) |
 
 ## 数据与刷新

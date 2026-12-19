@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-18T23:56:00Z",
-  "feedUpdatedAt": "2026-12-18T20:19:54.197Z",
+  "asOf": "2026-12-19T08:40:00Z",
+  "feedUpdatedAt": "2026-12-19T08:19:54.335Z",
   "events": [
     {
       "id": "hk-iot-data-27",
@@ -1215,33 +1215,6 @@
       "apply": "https://hackathon.sparko.cn/register",
       "sourceUrl": "https://hackathon.sparko.cn/",
       "calendar": "https://ourart.ai/hackathons/#event/guanu-hack-2026",
-      "status": "closed"
-    },
-    {
-      "id": "gtm-e75fa0974d1b83",
-      "title": "AI Agents for Founders Challenge — HETIC 2026",
-      "titleEn": "AI Agents for Founders Challenge — HETIC 2026",
-      "type": "hackathon",
-      "opc": false,
-      "mode": "online",
-      "city": "线上",
-      "cityEn": "Online",
-      "region": "线上",
-      "regionEn": "Online",
-      "opens": "",
-      "deadline": "",
-      "start": "2026-11-16",
-      "end": "2026-12-18",
-      "timezone": "Asia/Shanghai",
-      "deadlineAt": "",
-      "rolling": false,
-      "tentative": false,
-      "unconfirmed": false,
-      "closed": false,
-      "url": "https://ai-agents-founders-hetic-26.devpost.com/",
-      "apply": "",
-      "sourceUrl": "https://gtmhackathons.com/",
-      "calendar": "https://ourart.ai/hackathons/#event/gtm-e75fa0974d1b83",
       "status": "closed"
     },
     {

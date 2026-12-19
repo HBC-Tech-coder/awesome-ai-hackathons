@@ -4,7 +4,7 @@
 
 Find hackathons, startup contests and solo founder events (OPC) in China and around the world. Select a title for its calendar entry, or use the application link to check the organiser’s rules. Includes AI-focused events and broader developer opportunities.
 
-**47 events · 13 within registration dates · 18 online**　Snapshot 2026-12-18 23:56 UTC
+**46 events · 13 within registration dates · 17 online**　Snapshot 2026-12-19 08:40 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [Download calendar](data/events.ics) · [Calendar subscription URL](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [Suggest or correct an event](CONTRIBUTING.md)
 
@@ -77,7 +77,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Telos Hacks](https://ourart.ai/hackathons/?lang=en#event/hc-4ceaddb2cce335) | Hackathon · In person · San Francisco Bay Area · US | — | 2027-04-17 | [Listing](https://hack.telost.org/) · [Source](https://hackathons.hackclub.com/) |
 | [Almaden Hacks](https://ourart.ai/hackathons/?lang=en#event/hc-bc6a859acfc7bd) | Hackathon · In person · San Jose · US | — | 2027-06-05 | [Listing](https://almadenhacks.com/) · [Source](https://hackathons.hackclub.com/) |
 
-## Closed or finished · 10
+## Closed or finished · 9
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
@@ -89,7 +89,6 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Zaohua Voxel Game Jam](https://ourart.ai/hackathons/?lang=en#event/zaohua-voxel-2026) | Hackathon · Online | 2026-12-15 15:59 UTC | — | [Listing](https://zaohua.qq.com/activity/voxel-jam-2026) |
 | [SusHi Tech Challenge 2027](https://ourart.ai/hackathons/?lang=en#event/tokyo-sushi-tech-2027) | Startup · In person · Tokyo · Japan | 2026-12-18 08:00 UTC | 2027-05-20 | [Listing](https://sushitech-startup.metro.tokyo.lg.jp/en/recruiting-pitch/) |
 | [Guanou Hackathon &amp; OPC Annual Gathering](https://ourart.ai/hackathons/?lang=en#event/guanu-hack-2026) | Hackathon · OPC · Hybrid · Kunming · China | 2026-12-18 15:59 UTC | 2026-12-27 | [Listing](https://hackathon.sparko.cn/) |
-| [AI Agents for Founders Challenge — HETIC 2026](https://ourart.ai/hackathons/?lang=en#event/gtm-e75fa0974d1b83) | Hackathon · Online | — | 2026-11-16 | [Listing](https://ai-agents-founders-hetic-26.devpost.com/) · [Source](https://gtmhackathons.com/) |
 | [AI for Business Hackathon · Yonglian](https://ourart.ai/hackathons/?lang=en#event/suzhou-yonglian-ai) | Hackathon · In person · Zhangjiagang · China | — | 2026-12-16 | [Listing](https://apply.orionsheep.com/yl/) |
 
 ## Data and refresh
