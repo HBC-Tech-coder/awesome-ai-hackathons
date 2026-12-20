@@ -4,7 +4,7 @@
 
 Find hackathons, startup contests and solo founder events (OPC) in China and around the world. Select a title for its calendar entry, or use the application link to check the organiser’s rules. Includes AI-focused events and broader developer opportunities.
 
-**45 events · 13 within registration dates · 17 online**　Snapshot 2026-12-20 14:55 UTC
+**45 events · 12 within registration dates · 17 online**　Snapshot 2026-12-20 23:56 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [Download calendar](data/events.ics) · [Calendar subscription URL](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [Suggest or correct an event](CONTRIBUTING.md)
 
@@ -18,23 +18,22 @@ Install [CoSpark Creator](https://ourart.ai/market/start.html) 0.9.0 or a compat
 
 ~~~sh
 python .agents/skills/cospark-creator/scripts/hackathon.py list --open
-python .agents/skills/cospark-creator/scripts/hackathon.py show hk-iot-data-27
+python .agents/skills/cospark-creator/scripts/hackathon.py show gtm-47c9ccccc91825
 ~~~
 
 Run these commands in the project with the Skill installed. Create a private folder outside the repository, complete your profile and project files and use the selected event ID for the preview.
 
 ~~~sh
 python .agents/skills/cospark-creator/scripts/hackathon.py init --out ../private/person.json
-python .agents/skills/cospark-creator/scripts/hackathon.py fill hk-iot-data-27 --profile ../private/person.json --project ../private/project.json --fields name email project summary
+python .agents/skills/cospark-creator/scripts/hackathon.py fill gtm-47c9ccccc91825 --profile ../private/person.json --project ../private/project.json --fields name email project summary
 ~~~
 
 The fill command previews by default. Only use --execute after checking the target. Review and submit the form yourself. Keep profiles outside the repository and personal information out of issues, pull requests and comments.
 
-## Within registration dates · 13
+## Within registration dates · 12
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
-| [IoT Data Hackathon 2027](https://ourart.ai/hackathons/?lang=en#event/hk-iot-data-27) | Hackathon · In person · Hong Kong · China | 2026-12-20 15:59 UTC | 2027-03-20 | [Listing](https://ec.hkust.edu.hk/events/iot-data-hackathon-2027) · [Apply](https://www.gs1hk.org/iotdatahackathon) |
 | [Dark Factory Hackathon](https://ourart.ai/hackathons/?lang=en#event/gtm-47c9ccccc91825) | Hackathon · Online | 2026-12-21 17:00 UTC | 2026-12-14 | [Listing & application](https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon) · [Source](https://gtmhackathons.com/) |
 | [Codegeist 2026: Build with context. Ship with confidence.](https://ourart.ai/hackathons/?lang=en#event/gtm-737e0e335e74cc) | Hackathon · Online | 2026-12-22 20:00 UTC | 2026-10-27 | [Listing & application](https://codegeist2026.devpost.com/) · [Source](https://gtmhackathons.com/) |
 | [TRAE AI Student Creativity Challenge](https://ourart.ai/hackathons/?lang=en#event/trae-campus-2026) | Hackathon · Hybrid · TBA · China | 2026-12-25 | — | [Listing & application](https://forum.trae.cn/t/topic/604504) |
@@ -76,7 +75,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Telos Hacks](https://ourart.ai/hackathons/?lang=en#event/hc-4ceaddb2cce335) | Hackathon · In person · San Francisco Bay Area · US | — | 2027-04-17 | [Listing](https://hack.telost.org/) · [Source](https://hackathons.hackclub.com/) |
 | [Almaden Hacks](https://ourart.ai/hackathons/?lang=en#event/hc-bc6a859acfc7bd) | Hackathon · In person · San Jose · US | — | 2027-06-05 | [Listing](https://almadenhacks.com/) · [Source](https://hackathons.hackclub.com/) |
 
-## Closed or finished · 9
+## Closed or finished · 10
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
@@ -88,6 +87,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Zaohua Voxel Game Jam](https://ourart.ai/hackathons/?lang=en#event/zaohua-voxel-2026) | Hackathon · Online | 2026-12-15 15:59 UTC | — | [Listing](https://zaohua.qq.com/activity/voxel-jam-2026) |
 | [SusHi Tech Challenge 2027](https://ourart.ai/hackathons/?lang=en#event/tokyo-sushi-tech-2027) | Startup · In person · Tokyo · Japan | 2026-12-18 08:00 UTC | 2027-05-20 | [Listing](https://sushitech-startup.metro.tokyo.lg.jp/en/recruiting-pitch/) |
 | [Guanou Hackathon &amp; OPC Annual Gathering](https://ourart.ai/hackathons/?lang=en#event/guanu-hack-2026) | Hackathon · OPC · Hybrid · Kunming · China | 2026-12-18 15:59 UTC | 2026-12-27 | [Listing](https://hackathon.sparko.cn/) |
+| [IoT Data Hackathon 2027](https://ourart.ai/hackathons/?lang=en#event/hk-iot-data-27) | Hackathon · In person · Hong Kong · China | 2026-12-20 15:59 UTC | 2027-03-20 | [Listing](https://ec.hkust.edu.hk/events/iot-data-hackathon-2027) |
 | [AI for Business Hackathon · Yonglian](https://ourart.ai/hackathons/?lang=en#event/suzhou-yonglian-ai) | Hackathon · In person · Zhangjiagang · China | — | 2026-12-16 | [Listing](https://apply.orionsheep.com/yl/) |
 
 ## Data and refresh
