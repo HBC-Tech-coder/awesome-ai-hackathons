@@ -4,7 +4,7 @@
 
 从国内外黑客松、创业比赛和一人公司（OPC）活动里挑一场。点赛事名看日历详情，点报名链接核对主办方要求。部分赛事欢迎 AI 项目，也有面向更广泛开发者的活动。
 
-**45 场活动 · 13 场在报名期 · 17 场线上**　快照 2026-12-20 08:46 UTC
+**45 场活动 · 13 场在报名期 · 17 场线上**　快照 2026-12-20 14:55 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [下载日历](data/events.ics) · [订阅地址](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [推荐赛事或纠错](CONTRIBUTING.md)
 
