@@ -4,16 +4,40 @@ import {mkdtemp, rm, readFile} from 'node:fs/promises';
 import {join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {snapshot,link,csvCell,calendar,state} from './events.mjs';
-import {refresh} from './refresh.mjs';
+import {refresh,includeVerified} from './refresh.mjs';
 const now=Date.parse('2026-12-14T00:00:00Z');
 const event={id:'demo-id',type:'hackathon',mode:'online',title:'Example',url:'https://example.org/event',deadline:'2026-12-18',start:'2026-12-27',summary:'Excluded'};
 const local={items:[event]};
 const feed={items:[event],sources:['hc','gtm','cal'].map(id=>({id,status:'ok'})),updatedAt:new Date(now).toISOString()};
+test('reviewed listings persist on refresh and yield to a published edition',()=>{
+  const extra={...event,id:'new-item',title:'New',url:'https://example.org/second'};
+  const batch={date:'2026-12-21',items:[extra,{...event,replaces:true,deadline:''}]};
+  const staged=includeVerified(local,feed,batch);
+  const result=snapshot(staged,feed,now);
+  assert.equal(result.length,2);
+  assert.equal(result.find(e=>e.id===extra.id).calendar,extra.url);
+  assert.equal(result.find(e=>e.id===event.id).status,'check');
+  assert.equal(snapshot(includeVerified(staged,feed,batch),feed,now).length,2);
+  const live={...local,verifiedEdition:batch.date};
+  assert.equal(includeVerified(live,feed,batch),live);
+  const newer={items:[{...event,verifiedOn:'2026-12-22'}]};
+  assert.equal(includeVerified(newer,feed,batch).items[0].deadline,event.deadline);
+});
 test('duplicate removal and public fields',()=>{
   const result=snapshot(local,feed,now);
   assert.equal(result.length,1);
   assert.equal(result[0].status,'open');
   assert(!('summary' in result[0]));
+});
+test('verified batch has unique IDs, valid times, public links and no submission cutoffs in registration fields',async()=>{
+  const batch=JSON.parse(await readFile(new URL('../data/verified-20261221.json',import.meta.url),'utf8'));
+  const records=snapshot(includeVerified(local,feed,batch),feed,now);
+  assert.equal(records.length,batch.items.length+1);
+  assert.equal(records.find(e=>e.id==='build-on-sglang-hackathon-2027').deadlineAt,'2027-01-04T16:00:00.000Z');
+  assert.equal(records.find(e=>e.id==='rokid-spatial-joy-2026').deadline,'');
+  assert.equal(records.find(e=>e.id==='gtm-737e0e335e74cc').deadline,'');
+  assert(records.every(e=>e.titleEn && (!e.end || !e.start || e.start<=e.end)));
+  assert(records.every(e=>!e.url.includes('hack123.henryht.sh')));
 });
 test('URL and text validation',()=>{
   for(const s of ['http://example.org','https://example.org/?token=hidden','https://localhost/','https://127.0.0.1','https://usr@example.org']) assert.throws(()=>link(s));

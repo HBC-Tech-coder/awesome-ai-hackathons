@@ -18,8 +18,24 @@ async function request(name) {
   }
   return JSON.parse(Buffer.concat(parts).toString('utf8').replace(/^\uFEFF/,''));
 }
-export function generate(local,feed,now){
-  const events=snapshot(local,feed,now);
+// Keep the checked listings available between the GitHub and web releases.
+// Once published, the web catalog owns all subsequent edits and removals.
+export function includeVerified(local,feed,edition){
+  if(!edition || local.verifiedEdition>=edition.date)return local;
+  assert(/^\d{4}-\d{2}-\d{2}$/.test(edition.date) && edition.items.length);
+  const published=new Map(local.items.map(e=>[e.id,e]));
+  const live=new Set([...published.keys(),...feed.items.map(e=>e.id)]);
+  const translations={...local.en};
+  for(const row of edition.items){
+    const old=published.get(row.id);
+    if(old && (!row.replaces || old.verifiedOn>=edition.date))continue;
+    published.set(row.id,{...row,summary:'',directLink:!live.has(row.id)});
+    delete translations[row.id];
+  }
+  return {...local,items:[...published.values()],en:translations};
+}
+export function generate(local,feed,now,edition){
+  const events=snapshot(includeVerified(local,feed,edition),feed,now);
   const asOf=new Date(now).toISOString().slice(0,16)+':00Z';
   const feedUpdatedAt=new Date(feed.updatedAt).toISOString();
   const data={asOf,feedUpdatedAt,events};
@@ -29,9 +45,12 @@ export function generate(local,feed,now){
     ['data/events.csv',csv(events)],['data/events.ics',calendar(events,data.asOf)]
   ]);
 }
-export async function refresh(directory=root,get=request,now=Date.now()){
+export async function refresh(directory=root,get=request,now=Date.now(),edition){
   const [local,feed]=await Promise.all(required.map(get));
-  const files=generate(local,feed,now);
+  if(edition===undefined && get===request){
+    edition=JSON.parse(await readFile(join(directory,'data/verified-20261221.json'),'utf8'));
+  }
+  const files=generate(local,feed,now,edition);
   const current=JSON.parse(files.get('data/events.json'));
   const prior=await readFile(join(directory,'data/events.json'),'utf8').catch(err=>{if(err.code!=='ENOENT')throw err});
   if(prior){

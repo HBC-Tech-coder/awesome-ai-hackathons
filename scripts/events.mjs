@@ -67,13 +67,13 @@ export function snapshot(local,feed,now){
       id:v.id,title,titleEn:clean(translated.titleEn||v.titleEn||title),type:v.type,
       opc:v.type==='opc'||/\bOPC\b/i.test(title),mode:v.mode,
       city,cityEn:clean(translated.cityEn||v.cityEn||places[city]||city),
-      region,regionEn:clean(places[region]||region),opens:day(v.opens),
+      region,regionEn:clean(translated.regionEn||v.regionEn||places[region]||region),opens:day(v.opens),
       deadline:day(v.deadline),start:day(v.start),end:day(v.end),
       timezone:clean(v.timezone||'Asia/Shanghai',64),
       deadlineAt:'',rolling:v.rolling===true,tentative:v.tentative===true,
       unconfirmed:v.unconfirmed===true,closed:v.closed===true,
       url,apply:v.apply?link(v.apply):'',sourceUrl:v.sourceUrl?link(v.sourceUrl):url,
-      calendar:site+'#event/'+v.id
+      calendar:v.directLink===true?url:site+'#event/'+v.id
     };
     if(v.deadlineAt){
       assert(e.deadline && typeof v.deadlineAt==='string' && /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{1,3})?Z$/.test(v.deadlineAt),'Invalid deadline instant');
@@ -127,7 +127,7 @@ export function calendar(events,asOf){
       lines.push('BEGIN:VEVENT','UID:'+e.id+'-'+field+'@ourart.ai','DTSTAMP:'+compact(asOf),
         'SUMMARY:'+ical((e.unconfirmed||e.tentative?'[待核 / Check] ':'')+label+' · '+e.title),
         ...(exact?['DTSTART:'+compact(exact)]:['DTSTART;VALUE=DATE:'+compact(e[field]),'DTEND;VALUE=DATE:'+compact(nextDay)]),
-        'DESCRIPTION:'+ical(e.calendar+'\n'+e.url),'URL:'+e.calendar,'TRANSP:TRANSPARENT','END:VEVENT');
+        'DESCRIPTION:'+ical(e.calendar===e.url?e.url:e.calendar+'\n'+e.url),'URL:'+e.calendar,'TRANSP:TRANSPARENT','END:VEVENT');
     }
   }
   return [...lines,'END:VCALENDAR',''].map(fold).join('\r\n');

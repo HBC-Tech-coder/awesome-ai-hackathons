@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:OurArt · Hackathons
 BEGIN:VEVENT
 UID:gtm-47c9ccccc91825-deadline@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:报名截止 / Apply by · Dark Factory Hackathon
 DTSTART:20261221T170000Z
 DESCRIPTION:https://ourart.ai/hackathons/#event/gtm-47c9ccccc91825\nhttps:/
@@ -14,19 +14,84 @@ URL:https://ourart.ai/hackathons/#event/gtm-47c9ccccc91825
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:gtm-737e0e335e74cc-deadline@ourart.ai
-DTSTAMP:20261220T235600Z
-SUMMARY:报名截止 / Apply by · Codegeist 2026: Build with context. Ship
-  with confidence.
-DTSTART:20261222T200000Z
-DESCRIPTION:https://ourart.ai/hackathons/#event/gtm-737e0e335e74cc\nhttps:/
- /codegeist2026.devpost.com/
-URL:https://ourart.ai/hackathons/#event/gtm-737e0e335e74cc
+UID:quasar-5-0-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Quasar 5.0 国际黑客松
+DTSTART:20261221T182900Z
+DESCRIPTION:https://unstop.com/hackathons/quasar-50-36-hour-international-h
+ ackathon-vasantdada-patil-pratishthans-college-of-engineering-and-visual-a
+ rt-1772406
+URL:https://unstop.com/hackathons/quasar-50-36-hour-international-hackathon
+ -vasantdada-patil-pratishthans-college-of-engineering-and-visual-art-17724
+ 06
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:quasar-5-0-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Quasar 5.0 国际黑客松
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+DESCRIPTION:https://unstop.com/hackathons/quasar-50-36-hour-international-h
+ ackathon-vasantdada-patil-pratishthans-college-of-engineering-and-visual-a
+ rt-1772406
+URL:https://unstop.com/hackathons/quasar-50-36-hour-international-hackathon
+ -vasantdada-patil-pratishthans-college-of-engineering-and-visual-art-17724
+ 06
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:robotics-first-exam-sf-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Robotics’ First Exam
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+DESCRIPTION:https://roboticsfirstexam.com/
+URL:https://roboticsfirstexam.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:robotics-first-exam-sf-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Robotics’ First Exam
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+DESCRIPTION:https://roboticsfirstexam.com/
+URL:https://roboticsfirstexam.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsdm-cup-2027-agentic-search-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · WSDM Cup 2027 智能体经验检索赛
+DTSTART:20261222T155900Z
+DESCRIPTION:https://wsdm2027-cup.github.io/agenticsearch/
+URL:https://wsdm2027-cup.github.io/agenticsearch/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beachhack-season-8-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · BeachHack 第八季
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+DESCRIPTION:https://www.beachhack.in/
+URL:https://www.beachhack.in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beachhack-season-8-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · BeachHack 第八季
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+DESCRIPTION:https://www.beachhack.in/
+URL:https://www.beachhack.in/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:trae-campus-2026-deadline@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:报名截止 / Apply by · TRAE AI 全国大学生创造力大赛
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
@@ -36,8 +101,167 @@ URL:https://ourart.ai/hackathons/#event/trae-campus-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:qiyuan-ai-contest-autumn-2026-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · 2026 秋季启元人工智能大赛
+DTSTART:20261225T155900Z
+DESCRIPTION:https://www.infinitensor.com/contests/autumn2026
+URL:https://www.infinitensor.com/contests/autumn2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:human-touch-mit-media-lab-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Human Touch 人机协作黑客松
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:https://humantouch.media.mit.edu/
+URL:https://humantouch.media.mit.edu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:human-touch-mit-media-lab-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Human Touch 人机协作黑客松
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+DESCRIPTION:https://humantouch.media.mit.edu/
+URL:https://humantouch.media.mit.edu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tsmc-it-careerhack-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · 第8届台积电校园黑客松
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:https://www.tsmc.com/static/english/careers/Careerhack/index.ht
+ ml
+URL:https://www.tsmc.com/static/english/careers/Careerhack/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tsmc-it-careerhack-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 第8届台积电校园黑客松
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+DESCRIPTION:https://www.tsmc.com/static/english/careers/Careerhack/index.ht
+ ml
+URL:https://www.tsmc.com/static/english/careers/Careerhack/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amap-spatial-intelligence-developer-contest-2026-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · 2026 高德空间智能开发者大赛 
+ · 探图者计划
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:https://lbsai.amap.com/contests/tantuzhe
+URL:https://lbsai.amap.com/contests/tantuzhe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agri-tech-hackathon-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Agri-Tech Hackathon 2027
+DTSTART:20261227T182900Z
+DESCRIPTION:https://unstop.com/hackathons/agri-tech-hackathon-2027-24-hours
+ -to-hack-the-harvest-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1
+ 792152
+URL:https://unstop.com/hackathons/agri-tech-hackathon-2027-24-hours-to-hack
+ -the-harvest-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1792152
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agri-tech-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Agri-Tech Hackathon 2027
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DESCRIPTION:https://unstop.com/hackathons/agri-tech-hackathon-2027-24-hours
+ -to-hack-the-harvest-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1
+ 792152
+URL:https://unstop.com/hackathons/agri-tech-hackathon-2027-24-hours-to-hack
+ -the-harvest-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1792152
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hacknova-bharat-academix-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · HACKNOVA 全国创新科技黑客松
+DTSTART:20261227T183000Z
+DESCRIPTION:https://unstop.com/hackathons/hacknova-national-level-innovatio
+ n-and-technology-hackathon-bharat-academix-1863062
+URL:https://unstop.com/hackathons/hacknova-national-level-innovation-and-te
+ chnology-hackathon-bharat-academix-1863062
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hacknova-bharat-academix-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · HACKNOVA 全国创新科技黑客松
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+DESCRIPTION:https://unstop.com/hackathons/hacknova-national-level-innovatio
+ n-and-technology-hackathon-bharat-academix-1863062
+URL:https://unstop.com/hackathons/hacknova-national-level-innovation-and-te
+ chnology-hackathon-bharat-academix-1863062
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:frontieror-challenge-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · FrontierOR 运筹优化挑战赛
+DTSTART:20261228T045900Z
+DESCRIPTION:https://frontieror-challenge.com/
+URL:https://frontieror-challenge.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:frontieror-challenge-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · FrontierOR 运筹优化挑战赛
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+DESCRIPTION:https://frontieror-challenge.com/
+URL:https://frontieror-challenge.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stellar-hacks-full-orbit-2026-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Stellar Hacks: Full Orbit
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DESCRIPTION:https://www.risein.com/programs/stellar-hacks-full-orbit
+URL:https://www.risein.com/programs/stellar-hacks-full-orbit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:innerve-11-0-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Innerve 11.0
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+DESCRIPTION:https://innerve-11.devfolio.co/
+URL:https://innerve-11.devfolio.co/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:innerve-11-0-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Innerve 11.0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DESCRIPTION:https://innerve-11.devfolio.co/
+URL:https://innerve-11.devfolio.co/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jilin-youth-2026-deadline@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:报名截止 / Apply by · 逐梦吉林·智创未来创业大赛
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -48,7 +272,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ningbo-cacc-r2-deadline@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:报名截止 / Apply by · CCF 算法能力大赛 · 创业赛道
  第二轮
 DTSTART:20261231T010000Z
@@ -58,8 +282,147 @@ URL:https://ourart.ai/hackathons/#event/ningbo-cacc-r2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:wukesong-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · 雾客松 WAKEATHON 2027 重庆站
+DTSTART:20261231T155900Z
+DESCRIPTION:https://lianpu.com/event/wuke-song-wakeathon-2027
+URL:https://lianpu.com/event/wuke-song-wakeathon-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wukesong-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 雾客松 WAKEATHON 2027 重庆站
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+DESCRIPTION:https://lianpu.com/event/wuke-song-wakeathon-2027
+URL:https://lianpu.com/event/wuke-song-wakeathon-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iris-5-sign-speak-hackathon-2026-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · IRIS 5 手语 AI 黑客松
+DTSTART:20270101T045900Z
+DESCRIPTION:https://www.sign-speak.com/hackathon
+URL:https://www.sign-speak.com/hackathon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hackout-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · HackOut! 2027 科技向善黑客松
+DTSTART:20270101T050000Z
+DESCRIPTION:https://hackout-branchout.devpost.com/
+URL:https://hackout-branchout.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hackout-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · HackOut! 2027 科技向善黑客松
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DESCRIPTION:https://hackout-branchout.devpost.com/
+URL:https://hackout-branchout.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:telegraph-hackathon-season-2-2026-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Telegraph 黑客松第二季 · 第二
+ 阶段
+DTSTART:20270101T235900Z
+DESCRIPTION:https://anjoman.ai/dashboard/hackathon/season-2/part-2
+URL:https://anjoman.ai/dashboard/hackathon/season-2/part-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yai-singapore-youth-ai-hackathon-2026-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · YAI 新加坡青年 AI 黑客松 26/27 
+ 赛季
+DTSTART:20270102T155900Z
+DESCRIPTION:https://yai.sg/
+URL:https://yai.sg/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yai-singapore-youth-ai-hackathon-2026-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · YAI 新加坡青年 AI 黑客松 26/27 赛季
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:https://yai.sg/
+URL:https://yai.sg/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyberport-hk-ai-agent-challenge-2026-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · 智赋香江 AI 智能体应用大赛
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+DESCRIPTION:https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge
+ -agents-in-actions/
+URL:https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-
+ in-actions/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyberport-hk-ai-agent-challenge-2026-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 智赋香江 AI 智能体应用大赛
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+DESCRIPTION:https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge
+ -agents-in-actions/
+URL:https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-
+ in-actions/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:build-on-sglang-hackathon-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Build on SGLang 线上黑客松
+DTSTART:20270104T160000Z
+DESCRIPTION:https://datawhalechina.github.io/zero-to-sglang/ch/hackathon/
+URL:https://datawhalechina.github.io/zero-to-sglang/ch/hackathon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:build-on-sglang-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Build on SGLang 线上黑客松
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+DESCRIPTION:https://datawhalechina.github.io/zero-to-sglang/ch/hackathon/
+URL:https://datawhalechina.github.io/zero-to-sglang/ch/hackathon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:makeathon-9-0-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Makeathon 9.0 学生黑客松
+DTSTART:20270105T182900Z
+DESCRIPTION:https://makeathon9.mlsctiet.com/
+URL:https://makeathon9.mlsctiet.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:makeathon-9-0-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Makeathon 9.0 学生黑客松
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+DESCRIPTION:https://makeathon9.mlsctiet.com/
+URL:https://makeathon9.mlsctiet.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:aicd-app-agent-27-deadline@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:报名截止 / Apply by · AI Community Days · 应用与智能体
 DTSTART:20270105T225900Z
 DESCRIPTION:https://ourart.ai/hackathons/#event/aicd-app-agent-27\nhttps://
@@ -69,7 +432,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aicd-app-agent-27-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · AI Community Days · 应用与智能体
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -79,8 +442,123 @@ URL:https://ourart.ai/hackathons/#event/aicd-app-agent-27
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:pennapps-xxvii-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · PennApps XXVII
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+DESCRIPTION:https://pennapps.com/
+URL:https://pennapps.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pennapps-xxvii-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · PennApps XXVII
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+DESCRIPTION:https://pennapps.com/
+URL:https://pennapps.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:name-that-llm-2026-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Name That LLM · 辨认文本背后的
+ 模型
+DTSTART:20270106T235900Z
+DESCRIPTION:https://www.kaggle.com/competitions/name-that-llm/
+URL:https://www.kaggle.com/competitions/name-that-llm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pictet-hackathon-geneva-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · 百达集团金融智能体黑客松 202
+ 7
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+DESCRIPTION:https://www.tenity.com/program/pictet-hackathon/
+URL:https://www.tenity.com/program/pictet-hackathon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pictet-hackathon-geneva-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 百达集团金融智能体黑客松 2027
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+DESCRIPTION:https://www.tenity.com/program/pictet-hackathon/
+URL:https://www.tenity.com/program/pictet-hackathon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kalpa-2026-deep-tech-hackathon-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Kalpa 2026 深科技黑客松
+DTSTART:20270107T182900Z
+DESCRIPTION:https://unstop.com/hackathons/kalpa-2026-deep-tech-hackathon-ka
+ iros-creative-1829531
+URL:https://unstop.com/hackathons/kalpa-2026-deep-tech-hackathon-kairos-cre
+ ative-1829531
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kalpa-2026-deep-tech-hackathon-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Kalpa 2026 深科技黑客松
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+DESCRIPTION:https://unstop.com/hackathons/kalpa-2026-deep-tech-hackathon-ka
+ iros-creative-1829531
+URL:https://unstop.com/hackathons/kalpa-2026-deep-tech-hackathon-kairos-cre
+ ative-1829531
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:callin-io-hackathon-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Callin.io AI 电话智能体黑客松 20
+ 27 年 1 月赛
+DTSTART:20270107T225900Z
+DESCRIPTION:https://callin.io/hackathon
+URL:https://callin.io/hackathon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:callin-io-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Callin.io AI 电话智能体黑客松 2027 年 1
+  月赛
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+DESCRIPTION:https://callin.io/hackathon
+URL:https://callin.io/hackathon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-maternal-family-ai-challenge-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · 母婴与家庭健康 AI 创新挑战赛
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+DESCRIPTION:https://www.madrona.com/ai-innovation-challenge/
+URL:https://www.madrona.com/ai-innovation-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-maternal-family-ai-challenge-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 母婴与家庭健康 AI 创新挑战赛
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+DESCRIPTION:https://www.madrona.com/ai-innovation-challenge/
+URL:https://www.madrona.com/ai-innovation-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:yan-opc-2027-deadline@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:报名截止 / Apply by · 开放引力 OPC 先锋挑战赛 · 盐
  城站
 DTSTART:20270108T100000Z
@@ -91,7 +569,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yan-opc-2027-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · 开放引力 OPC 先锋挑战赛 · 盐城站
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -101,10 +579,119 @@ URL:https://ourart.ai/hackathons/#event/yan-opc-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:barcelona-build-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · 巴塞罗那一周开发赛
+DTSTART:20270108T170000Z
+DESCRIPTION:https://mainloopai.com/en/events/barcelona-build/
+URL:https://mainloopai.com/en/events/barcelona-build/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-build-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 巴塞罗那一周开发赛
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+DESCRIPTION:https://mainloopai.com/en/events/barcelona-build/
+URL:https://mainloopai.com/en/events/barcelona-build/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:interloop-ai-hackathon-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Interloop AI 黑客松 2027
+DTSTART:20270109T183000Z
+DESCRIPTION:https://unstop.com/hackathons/interloop-ai-hackathon-interloop-
+ consulting-1842005
+URL:https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulti
+ ng-1842005
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:interloop-ai-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Interloop AI 黑客松 2027
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+DESCRIPTION:https://unstop.com/hackathons/interloop-ai-hackathon-interloop-
+ consulting-1842005
+URL:https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulti
+ ng-1842005
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:techacks-5-0-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · TecHacks 5.0 黑客松
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+DESCRIPTION:https://www.techacks.tech/
+URL:https://www.techacks.tech/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:techacks-5-0-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · TecHacks 5.0 黑客松
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+DESCRIPTION:https://www.techacks.tech/
+URL:https://www.techacks.tech/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hack-6-0-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · HACK 6.0
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+DESCRIPTION:https://hack.nith.ac.in/
+URL:https://hack.nith.ac.in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hack-6-0-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · HACK 6.0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+DESCRIPTION:https://hack.nith.ac.in/
+URL:https://hack.nith.ac.in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:modelscope-ai-open-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · 魔搭 AI 公开赛 2027
+DTSTART:20270110T100000Z
+DESCRIPTION:https://www.modelscope.cn/events/455
+URL:https://www.modelscope.cn/events/455
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:buildarena-hackathon-stockholm-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · BUILDARENA 2027 黑客松
+DTSTART:20270110T225900Z
+DESCRIPTION:https://luma.com/buildarena-2027
+URL:https://luma.com/buildarena-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:buildarena-hackathon-stockholm-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · BUILDARENA 2027 黑客松
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+DESCRIPTION:https://luma.com/buildarena-2027
+URL:https://luma.com/buildarena-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gtm-23d65212fb3cfd-deadline@ourart.ai
-DTSTAMP:20261220T235600Z
-SUMMARY:报名截止 / Apply by · Cloud9 x JetBrains: Sky's The Limit Hack
- athon 2026
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Cloud9 × JetBrains 电竞黑客松 2026
 DTSTART:20270112T190000Z
 DESCRIPTION:https://ourart.ai/hackathons/#event/gtm-23d65212fb3cfd\nhttps:/
  /cloud9.devpost.com/
@@ -112,8 +699,62 @@ URL:https://ourart.ai/hackathons/#event/gtm-23d65212fb3cfd
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:google-quantum-ai-circuit-compilation-kaggle-2026-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Google Quantum AI 可验证量子电路
+ 编译竞赛
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+DESCRIPTION:https://www.kaggle.com/competitions/google-verifiable-quantum-c
+ ircuit-compilation
+URL:https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-c
+ ompilation
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alibaba-agent-attack-defense-challenge-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · 阿里 Agent 攻防挑战赛「千行砺
+ 剑·智破天关」
+DTSTART:20270113T040000Z
+DESCRIPTION:https://xz.aliyun.com/agent
+URL:https://xz.aliyun.com/agent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alibaba-agent-attack-defense-challenge-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 阿里 Agent 攻防挑战赛「千行砺剑·智
+ 破天关」
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+DESCRIPTION:https://xz.aliyun.com/agent
+URL:https://xz.aliyun.com/agent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hackground-india-2-0-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · HackGround India 2.0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+DESCRIPTION:https://www.techhybr.com/hackathon.html
+URL:https://www.techhybr.com/hackathon.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hackground-india-2-0-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · HackGround India 2.0
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+DESCRIPTION:https://www.techhybr.com/hackathon.html
+URL:https://www.techhybr.com/hackathon.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:swcontest-20-deadline@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:报名截止 / Apply by · 第二十届全国大学生软件创新
  大赛
 DTSTART:20270115T100000Z
@@ -124,7 +765,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:swcontest-20-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · 第二十届全国大学生软件创新大赛
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
@@ -134,8 +775,130 @@ URL:https://ourart.ai/hackathons/#event/swcontest-20
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ai-for-human-impact-basis-hackathon-2026-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · AI for Human Impact 高中生黑客松
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+DESCRIPTION:https://aiforhumanimpact.devpost.com/
+URL:https://aiforhumanimpact.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-for-human-impact-basis-hackathon-2026-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · AI for Human Impact 高中生黑客松
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+DESCRIPTION:https://aiforhumanimpact.devpost.com/
+URL:https://aiforhumanimpact.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:visionpsy-hackathon-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · VisionPsy 视觉智能体黑客松
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:https://www.eventbrite.com/e/visionpsy-hackathon-build-agents-t
+ hat-see-tickets-2007330841583
+URL:https://www.eventbrite.com/e/visionpsy-hackathon-build-agents-that-see-
+ tickets-2007330841583
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:visionpsy-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · VisionPsy 视觉智能体黑客松
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+DESCRIPTION:https://www.eventbrite.com/e/visionpsy-hackathon-build-agents-t
+ hat-see-tickets-2007330841583
+URL:https://www.eventbrite.com/e/visionpsy-hackathon-build-agents-that-see-
+ tickets-2007330841583
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ofed-agent-engineering-hackathon-2026-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · OfEd 智能体工程黑客松 2027
+DTSTART:20270117T183000Z
+DESCRIPTION:https://unstop.com/hackathons/ofed-agent-engineering-hackathon-
+ 2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundati
+ on-1840412
+URL:https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-dat
+ a-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-18404
+ 12
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ofed-agent-engineering-hackathon-2026-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · OfEd 智能体工程黑客松 2027
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+DESCRIPTION:https://unstop.com/hackathons/ofed-agent-engineering-hackathon-
+ 2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundati
+ on-1840412
+URL:https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-dat
+ a-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-18404
+ 12
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hc-1da5d715e2b8da-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Syntax Hacks 2026
+DTSTART:20270117T220000Z
+DESCRIPTION:https://ourart.ai/hackathons/#event/hc-1da5d715e2b8da\nhttps://
+ www.syntaxhacks.org/
+URL:https://ourart.ai/hackathons/#event/hc-1da5d715e2b8da
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hacktu-8-0-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · HackTU 8.0 黑客松
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+DESCRIPTION:https://hacktu-8.devfolio.co/
+URL:https://hacktu-8.devfolio.co/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hacktu-8-0-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · HackTU 8.0 黑客松
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+DESCRIPTION:https://hacktu-8.devfolio.co/
+URL:https://hacktu-8.devfolio.co/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hacklytics-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Hacklytics 2027 数据科学与 AI 黑
+ 客松
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+DESCRIPTION:https://hacklytics.io/
+URL:https://hacklytics.io/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hacklytics-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Hacklytics 2027 数据科学与 AI 黑客松
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+DESCRIPTION:https://hacklytics.io/
+URL:https://hacklytics.io/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ecommerce-17-deadline@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:报名截止 / Apply by · 第十七届全国大学生电子商务
  三创赛
 DTSTART;VALUE=DATE:20270120
@@ -147,7 +910,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecommerce-17-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · 第十七届全国大学生电子商务三创赛
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
@@ -157,9 +920,41 @@ URL:https://ourart.ai/hackathons/#event/ecommerce-17
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bitathon-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Bitathon 2027 数据分析挑战赛
+DTSTART:20270122T182900Z
+DESCRIPTION:https://unstop.com/hackathons/bitathon-2027-goa-institute-of-ma
+ nagement-gim-goa-1842626
+URL:https://unstop.com/hackathons/bitathon-2027-goa-institute-of-management
+ -gim-goa-1842626
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bitathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Bitathon 2027 数据分析挑战赛
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+DESCRIPTION:https://unstop.com/hackathons/bitathon-2027-goa-institute-of-ma
+ nagement-gim-goa-1842626
+URL:https://unstop.com/hackathons/bitathon-2027-goa-institute-of-management
+ -gim-goa-1842626
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:baidu-ai-future-creation-league-s5-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · 百度 S5 AI 互动内容专项赛
+DTSTART:20270125T090000Z
+DESCRIPTION:https://www.cdec.org.cn/articleDetail/2552
+URL:https://www.cdec.org.cn/articleDetail/2552
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gtm-e2e23c21471f55-deadline@ourart.ai
-DTSTAMP:20261220T235600Z
-SUMMARY:报名截止 / Apply by · Twilio Voice AI Hackathon
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Twilio 语音 AI 黑客松
 DTSTART:20270126T010000Z
 DESCRIPTION:https://ourart.ai/hackathons/#event/gtm-e2e23c21471f55\nhttps:/
  /twilio.devpost.com/
@@ -167,20 +962,257 @@ URL:https://ourart.ai/hackathons/#event/gtm-e2e23c21471f55
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:rokid-spatial-joy-2026-deadline@ourart.ai
-DTSTAMP:20261220T235600Z
-SUMMARY:报名截止 / Apply by · Spatial Joy 2026 · Rokid 全球开发
- 大赛
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-DESCRIPTION:https://ourart.ai/hackathons/#event/rokid-spatial-joy-2026\nhtt
- ps://spatialjoy.rokid.com/2026
-URL:https://ourart.ai/hackathons/#event/rokid-spatial-joy-2026
+UID:tindie-ai-hardware-creative-challenge-2026-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Tindie AI 硬件创意挑战赛 2026
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:https://www.tindie.com/campaigns/ai-hardware-2026/
+URL:https://www.tindie.com/campaigns/ai-hardware-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:starfield-ultimate-ai-game-hackathon-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Ultimate AI Game Hackathon 游戏黑客
+ 松
+DTSTART:20270131T225900Z
+DESCRIPTION:https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackath
+ on
+URL:https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hacksaigon-innovation-sprint-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · HackSaigon 供应链创新冲刺 2027
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+DESCRIPTION:https://hacksaigon.org/
+URL:https://hacksaigon.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hacksaigon-innovation-sprint-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · HackSaigon 供应链创新冲刺 2027
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+DESCRIPTION:https://hacksaigon.org/
+URL:https://hacksaigon.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pico-space-program-global-2026-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Build with AI — PICO 空间开发赛
+DTSTART:20270201T200000Z
+DESCRIPTION:https://pico-space-program.devpost.com/
+URL:https://pico-space-program.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tribe-innovation-hub-ai-hackathon-acadia-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Tribe AI 黑客松 · 阿卡迪亚大学
+ 站
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+DESCRIPTION:https://www.tribenetwork.ca/program/tribe-innovation-hub-ai-hac
+ kathon
+URL:https://www.tribenetwork.ca/program/tribe-innovation-hub-ai-hackathon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tribe-innovation-hub-ai-hackathon-acadia-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Tribe AI 黑客松 · 阿卡迪亚大学站
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+DESCRIPTION:https://www.tribenetwork.ca/program/tribe-innovation-hub-ai-hac
+ kathon
+URL:https://www.tribenetwork.ca/program/tribe-innovation-hub-ai-hackathon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jlceda-ai-hardware-tool-ecosystem-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · 嘉立创 EDA AI 驱动硬件开发工
+ 具生态热身赛
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+DESCRIPTION:https://oshwhub.com/activities/ai-hardware-tool-ecosystem
+URL:https://oshwhub.com/activities/ai-hardware-tool-ecosystem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:recerqa-ai-agent-tournament-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · 第三届 RECERQA AI 智能体开发锦
+ 标赛
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+DESCRIPTION:https://www.craftstadium.com/hackathon/recerqa-ai-agent-tournam
+ ent-2027
+URL:https://www.craftstadium.com/hackathon/recerqa-ai-agent-tournament-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:recerqa-ai-agent-tournament-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 第三届 RECERQA AI 智能体开发锦标赛
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+DESCRIPTION:https://www.craftstadium.com/hackathon/recerqa-ai-agent-tournam
+ ent-2027
+URL:https://www.craftstadium.com/hackathon/recerqa-ai-agent-tournament-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hackrare-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · HackRare 罕见病黑客松 2027
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+DESCRIPTION:https://www.hackrare.org/the-hackathon
+URL:https://www.hackrare.org/the-hackathon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hackrare-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · HackRare 罕见病黑客松 2027
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+DESCRIPTION:https://www.hackrare.org/the-hackathon
+URL:https://www.hackrare.org/the-hackathon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:odoo-x-jbit-dehradun-hackathon-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Odoo × JBIT 台拉登黑客松 2027
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+DESCRIPTION:https://hackathon.odoo.com/event/odoo-x-jbit-dehradun-hackathon
+ -2027-55/register
+URL:https://hackathon.odoo.com/event/odoo-x-jbit-dehradun-hackathon-2027-55
+ /register
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:odoo-x-jbit-dehradun-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Odoo × JBIT 台拉登黑客松 2027
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+DESCRIPTION:https://hackathon.odoo.com/event/odoo-x-jbit-dehradun-hackathon
+ -2027-55/register
+URL:https://hackathon.odoo.com/event/odoo-x-jbit-dehradun-hackathon-2027-55
+ /register
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kaggle-generalist-gaming-agent-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · 通用游戏智能体挑战赛
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+DESCRIPTION:https://www.kaggle.com/competitions/generalist-gaming-agent
+URL:https://www.kaggle.com/competitions/generalist-gaming-agent
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tribe-innovation-hub-ai-hackathon-dalhousie-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Tribe AI 黑客松 · 达尔豪斯大学
+ 站
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+DESCRIPTION:https://www.tribenetwork.ca/program/tribe-innovation-hub-ai-hac
+ kathon-dalhousie
+URL:https://www.tribenetwork.ca/program/tribe-innovation-hub-ai-hackathon-d
+ alhousie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tribe-innovation-hub-ai-hackathon-dalhousie-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Tribe AI 黑客松 · 达尔豪斯大学站
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+DESCRIPTION:https://www.tribenetwork.ca/program/tribe-innovation-hub-ai-hac
+ kathon-dalhousie
+URL:https://www.tribenetwork.ca/program/tribe-innovation-hub-ai-hackathon-d
+ alhousie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shusheng-guangying-ai-short-drama-guizhou-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · 「数生光影」数智 AI 短剧大赛
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+DESCRIPTION:https://gasdc.gzdex.com.cn/contest
+URL:https://gasdc.gzdex.com.cn/contest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-imagine-cup-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · 微软创新杯 2027
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+DESCRIPTION:https://imaginecup.microsoft.com/zh-cn/support/faq
+URL:https://imaginecup.microsoft.com/zh-cn/support/faq
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:quectel-developer-contest-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · 2027 移远开发者大赛
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+DESCRIPTION:https://www.quectel.com.cn/qdc
+URL:https://www.quectel.com.cn/qdc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:anolisa-agentic-os-open-source-contest-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:报名截止 / Apply by · Agentic OS 开源贡献赛
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+DESCRIPTION:https://competition.openatom.tech/competitionInfo/a3621254e3edc
+ 1797e6600f43fe3d07d
+URL:https://competition.openatom.tech/competitionInfo/a3621254e3edc1797e660
+ 0f43fe3d07d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dell-nvidia-gb10-local-ai-hackathon-miami-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 戴尔 × 英伟达本地 AI 黑客松 · 迈阿
+ 密站
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+DESCRIPTION:https://luma.com/x8j5yv7s
+URL:https://luma.com/x8j5yv7s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apple-swift-student-challenge-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 苹果 Swift 学生挑战赛 2027
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+DESCRIPTION:https://developer.apple.com/swift-student-challenge/
+URL:https://developer.apple.com/swift-student-challenge/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shanghai-opc-2027-deadline@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:[待核 / Check] 报名截止 / Apply by · 上海 OPC 超级个体
  创新创业大赛
 DTSTART;VALUE=DATE:20270110
@@ -191,8 +1223,42 @@ URL:https://ourart.ai/hackathons/#event/shanghai-opc-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ai-research-engineering-hackathon-malaysia-2027-deadline@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:[待核 / Check] 报名截止 / Apply by · 马来西亚科研与
+ 工程 AI 黑客松 2027
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+DESCRIPTION:https://pipress.xyz/events/ai-hackathon-malaysia-2027
+URL:https://pipress.xyz/events/ai-hackathon-malaysia-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-research-engineering-hackathon-malaysia-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:[待核 / Check] 开赛 / Starts · 马来西亚科研与工程 AI 
+ 黑客松 2027
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+DESCRIPTION:https://pipress.xyz/events/ai-hackathon-malaysia-2027
+URL:https://pipress.xyz/events/ai-hackathon-malaysia-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-partnerships-reimagined-agents-automations-hackathon-deadline@ourar
+ t.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:[待核 / Check] 报名截止 / Apply by · AWS 合作伙伴智能
+ 体与自动化黑客松
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+DESCRIPTION:https://awspartnerautomation.devpost.com/
+URL:https://awspartnerautomation.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hicool-beijing-27-deadline@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:[待核 / Check] 报名截止 / Apply by · HICOOL 2027 全球创
  业大赛
 DTSTART;VALUE=DATE:20270331
@@ -203,8 +1269,18 @@ URL:https://ourart.ai/hackathons/#event/hicool-beijing-27
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ethchiangmai-longevity-hackathon-2026-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 清迈 ETHChiangmai 与长寿健康黑客松
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+DESCRIPTION:https://chiangmai.devfolio.co/
+URL:https://chiangmai.devfolio.co/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hc-79e9fd17a7c2b6-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · Godawari Hacks 2.0
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
@@ -214,8 +1290,91 @@ URL:https://ourart.ai/hackathons/#event/hc-79e9fd17a7c2b6
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:arduino-uno-q-embedder-build-challenge-2026-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:[待核 / Check] 开赛 / Starts · Arduino UNO Q × Embedder 硬
+ 件挑战
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+DESCRIPTION:https://embedder.com/uno-q-challenge
+URL:https://embedder.com/uno-q-challenge
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:slapjam-4-2026-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Slapjam #4 AI 游戏创作赛
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DESCRIPTION:https://slapjam.ai/
+URL:https://slapjam.ai/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:machine-age-global-ai-challenge-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · MACHINE AGE 全球 AI 挑战赛
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DESCRIPTION:https://machineage.devpost.com/
+URL:https://machineage.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-first-hackathon-nanjing-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · The First 黑客松
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DESCRIPTION:https://lianpu.com/event/the-first-hackathon
+URL:https://lianpu.com/event/the-first-hackathon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tripothon-s1-5-chapter-zero-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Tripothon S1.5 游戏创作赛 · 序章
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DESCRIPTION:https://itch.io/jam/tripo-game-jam-chapter-zero
+URL:https://itch.io/jam/tripo-game-jam-chapter-zero
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:frostbyte-healthcare-ai-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · FROSTBYTE 2027 医疗健康 AI 黑客松
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+DESCRIPTION:https://www.frostbytehacks.org/
+URL:https://www.frostbytehacks.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:clickhouse-good-work-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Data for Good Work 全球线上黑客松
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+DESCRIPTION:https://globalhackathon.clickhouse.com/
+URL:https://globalhackathon.clickhouse.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agentic-ai-hackathon-3-aws-builder-loft-sf-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Agentic AI Hackathon 3.0
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+DESCRIPTION:https://builder.aws.com/content/3JmucEOSZ51PQGX413wRKwij7UK/age
+ ntic-ai-hackathon-30-build-the-next-generation-of-ai-agents
+URL:https://builder.aws.com/content/3JmucEOSZ51PQGX413wRKwij7UK/agentic-ai-
+ hackathon-30-build-the-next-generation-of-ai-agents
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hc-1e7f9be1902e21-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · checkpoint 1 — games for good
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
@@ -225,8 +1384,28 @@ URL:https://ourart.ai/hackathons/#event/hc-1e7f9be1902e21
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mlh-ghw-beginners-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · MLH 全球黑客周 · 新手周
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+DESCRIPTION:https://ghw.mlh.com/events/beginners-week2
+URL:https://ghw.mlh.com/events/beginners-week2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:united-hacks-v8-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · United Hacks V8 学生黑客松
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+DESCRIPTION:https://unitedhacksv8.devpost.com/
+URL:https://unitedhacksv8.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:cal-6735f977f6c5d2-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · Generathon #5 · New Year\, New You
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
@@ -236,8 +1415,245 @@ URL:https://ourart.ai/hackathons/#event/cal-6735f977f6c5d2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:claude-gov-ai-impact-lab-boston-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 波士顿 Claude 公共服务 AI 实验室
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+DESCRIPTION:https://luma.com/claude-njf8
+URL:https://luma.com/claude-njf8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deltahacks-13-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · DeltaHacks 13
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+DESCRIPTION:https://www.deltahacks.com/
+URL:https://www.deltahacks.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grok-build-hackathon-wuhan-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Grok Build 武汉黑客松
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+DESCRIPTION:https://luma.com/spacexai-wuhan0109
+URL:https://luma.com/spacexai-wuhan0109
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:greenmind-sustainable-ai-hackathon-2-2026-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:[待核 / Check] 开赛 / Starts · GreenMind 2.0 可持续 AI 黑
+ 客松
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+DESCRIPTION:https://greencomputingfoundation.org/greenmind-hackathon/
+URL:https://greencomputingfoundation.org/greenmind-hackathon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-hack-tokyo-4-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · AI HACK 东京第 4 回 · 麻将 AI 黑客松
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+DESCRIPTION:https://aihackathon.jp/
+URL:https://aihackathon.jp/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cruzhacks-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · CruzHacks 2027
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+DESCRIPTION:https://cruzhacks.com/
+URL:https://cruzhacks.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:frontier-security-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Frontier Security Hackathon 2027
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+DESCRIPTION:https://luma.com/jdrcdows
+URL:https://luma.com/jdrcdows
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hackstorm-3-0-2026-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · HackStorm 具身智能黑客松
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+DESCRIPTION:https://www.hackstorm.ai/
+URL:https://www.hackstorm.ai/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dragonhacks-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · DragonHacks 2027 冰与火
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+DESCRIPTION:https://dragonhacks-2027.devpost.com/
+URL:https://dragonhacks-2027.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:labyrinth-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · PeakHacks 2027
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+DESCRIPTION:https://gdg.nith.ac.in/peakhacks
+URL:https://gdg.nith.ac.in/peakhacks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nwhacks-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · nwHacks 2027 温哥华黑客松
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+DESCRIPTION:https://nwhacks.io/
+URL:https://nwhacks.io/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:physical-ai-hack-sf-2026-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Physical AI Hack 具身智能黑客松
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+DESCRIPTION:https://luma.com/physicalhack
+URL:https://luma.com/physicalhack
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:realms-2-0-national-xr-hackathon-2026-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Realms 2.0 全国 XR 黑客松
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:https://unstop.com/hackathons/realms-20-national-xr-hackathon-k
+ j-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916
+URL:https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiy
+ a-college-of-science-commerce-mumbai-maharashtra-1844916
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aga-datathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · AGA Datathon 2027 数据挑战赛
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+DESCRIPTION:https://www.agacgfm.org/event/datathon/
+URL:https://www.agacgfm.org/event/datathon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:women-in-data-2026-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:[待核 / Check] 开赛 / Starts · Women in Data 2026 数据应用
+ 黑客松
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+DESCRIPTION:https://women-in-data-2026.devpost.com/
+URL:https://women-in-data-2026.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ai-nao-qixiang-game-hackathon-beijing-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · AI 闹奇想黑客松游戏特别赛
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+DESCRIPTION:https://lianpu.com/event/ai-nao-qixiang-hackathon-game
+URL:https://lianpu.com/event/ai-nao-qixiang-hackathon-game
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elysium-precompiles-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Elysium Precompiles 黑客松
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+DESCRIPTION:https://taikai.network/kinetiq/hackathons/ElysiumPrecompilesHac
+ kathon
+URL:https://taikai.network/kinetiq/hackathons/ElysiumPrecompilesHackathon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mongodb-cerebral-valley-agent-build-day-seattle-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:[待核 / Check] 开赛 / Starts · MongoDB × Cerebral Valley 智
+ 能体开发日
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+DESCRIPTION:https://luma.com/el08bdgn
+URL:https://luma.com/el08bdgn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boilermake-xiv-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · BoilerMake XIV 黑客松
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+DESCRIPTION:https://boilermake.org/
+URL:https://boilermake.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hackbridge-nexus-ai-hackathon-hk-round-guangzhou-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Hackbridge × neXus 剑桥香港 AI 黑客松 ·
+  香港赛区
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+DESCRIPTION:https://nexushk.tech/university
+URL:https://nexushk.tech/university
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hoya-hacks-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Hoya Hacks 2027
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+DESCRIPTION:https://hoyahacks.georgetown.domains/
+URL:https://hoyahacks.georgetown.domains/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lnmhacks-9-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · LNMHacks 9.0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+DESCRIPTION:https://www.lnmhacks.com/
+URL:https://www.lnmhacks.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:foundry-for-good-social-good-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Foundry for Good 公益黑客松
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+DESCRIPTION:https://venturestudio.foundryforgood.com/hackathon
+URL:https://venturestudio.foundryforgood.com/hackathon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fundex-prompt-27-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · Beyond the Prompt 2027
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -247,8 +1663,28 @@ URL:https://ourart.ai/hackathons/#event/fundex-prompt-27
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hackbridge-nexus-ai-hackathon-cambridge-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Hackbridge × neXus AI 黑客松 · 剑桥站
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+DESCRIPTION:https://luma.com/nywthv75
+URL:https://luma.com/nywthv75
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hackville-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Hackville 2027 产品黑客松
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+DESCRIPTION:https://www.hackville.io/
+URL:https://www.hackville.io/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hc-1ff3712060659f-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · Mango Hacks
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -259,7 +1695,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hc-ac39eac3f1b2fa-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · Sentinel Hacks
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -270,7 +1706,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hc-b34fda3401eaf4-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · Earth Hacks 2027
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -280,8 +1716,68 @@ URL:https://ourart.ai/hackathons/#event/hc-b34fda3401eaf4
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:london-aerospace-hackathon-2026-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · London Aerospace Hackathon
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+DESCRIPTION:https://luma.com/tqnpm7ih
+URL:https://luma.com/tqnpm7ih
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:t-spark-youth-ai-agent-hackathon-shenzhen-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · T-Spark 大湾区青少年 AI 黑客松
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+DESCRIPTION:https://luma.com/ym7gxt0e
+URL:https://luma.com/ym7gxt0e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:searchhack-2-0-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · SearchHack 2.0 实时搜索黑客松
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:https://luma.com/telem-prtl
+URL:https://luma.com/telem-prtl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:developerweek-2027-hackathon-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · DeveloperWeek 2027 黑客松
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DESCRIPTION:https://developerweek-2027-hackathon.devpost.com/
+URL:https://developerweek-2027-hackathon.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shipit-hackathon-dalian-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · ShipIt 2027 大连黑客松
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DESCRIPTION:https://www.shipit.cn/
+URL:https://www.shipit.cn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gnec-hackathon-2027-winter-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · GNEC 2027 冬季黑客松
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DESCRIPTION:https://gnec-hackathon-2027-winter.devpost.com/
+URL:https://gnec-hackathon-2027-winter.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hktechathon-11-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · Hong Kong Techathon+ 第十一届
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
@@ -291,8 +1787,48 @@ URL:https://ourart.ai/hackathons/#event/hktechathon-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cmbb-biotech-bridge-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · CMBB Biotech Bridge 2027 生物技术黑客松
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DESCRIPTION:https://www.fau.edu/science/research/cmbb/hackathon/index.php
+URL:https://www.fau.edu/science/research/cmbb/hackathon/index.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:postman-anthropic-agents-apis-hackathon-sf-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Postman × Claude 智能体与 API 黑客松
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DESCRIPTION:https://luma.com/anthropic-postman-SF-hackathon
+URL:https://luma.com/anthropic-postman-SF-hackathon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:speed-demon-ii-golden-gate-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Speed Demon II 金门大奖赛
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DESCRIPTION:https://speeddemon.dev/2027/
+URL:https://speeddemon.dev/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asu-voxel51-video-to-embodied-ai-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · ASU 视频与具身智能黑客松
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+DESCRIPTION:https://luma.com/asu-video-to-physical-ai-hackathon-jan-2027
+URL:https://luma.com/asu-video-to-physical-ai-hackathon-jan-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hc-cb4225ea5b791e-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · Beacon Hacks
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -302,8 +1838,90 @@ URL:https://ourart.ai/hackathons/#event/hc-cb4225ea5b791e
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:incursion-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · INCURSION 2027
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+DESCRIPTION:https://www.incursion.tech/universe
+URL:https://www.incursion.tech/universe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nsh-rpi-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · NSH @RPI 2027
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+DESCRIPTION:https://nsh-rpi-2027.devpost.com/
+URL:https://nsh-rpi-2027.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:visionhacks-2026-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:[待核 / Check] 开赛 / Starts · VisionHacks 计算机视觉黑
+ 客松
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+DESCRIPTION:https://www.visionhacks.com/
+URL:https://www.visionhacks.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hacktitan-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · HackTitan 2027
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+DESCRIPTION:https://hacktitan.devpost.com/
+URL:https://hacktitan.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mlh-ghw-agents-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · MLH 全球黑客周 · 智能体
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+DESCRIPTION:https://ghw.mlh.io/events/agents
+URL:https://ghw.mlh.io/events/agents
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:columbia-devfest-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 哥伦比亚大学 DevFest 2027
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+DESCRIPTION:https://columbia-devfest-2027.devpost.com/
+URL:https://columbia-devfest-2027.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spartahack-12-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · SpartaHack 12 密歇根州立大学黑客松
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+DESCRIPTION:https://www.spartahack.com/
+URL:https://www.spartahack.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ntu-beyond-binary-techathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 南洋理工大学 Beyond Binary 科技挑战赛
+  2027
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+DESCRIPTION:https://ntu-beyond-binary-2027.devpost.com/
+URL:https://ntu-beyond-binary-2027.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hc-595f167b4e9488-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · PHANTOM
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -313,8 +1931,112 @@ URL:https://ourart.ai/hackathons/#event/hc-595f167b4e9488
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:treehacks-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:[待核 / Check] 开赛 / Starts · TreeHacks 2027 斯坦福大学
+ 黑客松
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+DESCRIPTION:https://treehacks.com/
+URL:https://treehacks.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hack-the-web-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Hack the Web 实时网络智能体黑客松
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+DESCRIPTION:https://luma.com/telem-9k55
+URL:https://luma.com/telem-9k55
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:inceptrix-3-0-2026-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · INCEPTRIX 3.0
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+DESCRIPTION:https://inceptrix.in/
+URL:https://inceptrix.in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hacksmart-2-0-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · HackSmart 2.0 电动出行黑客松
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+DESCRIPTION:https://unstop.com/hackathons/hacksmart-20-geek-room-1799091
+URL:https://unstop.com/hackathons/hacksmart-20-geek-room-1799091
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rebelhacks-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · RebelHacks 2027
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+DESCRIPTION:https://rebelhacks.com/
+URL:https://rebelhacks.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:atm-toronto-2-0-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · ATM 多伦多智能体支付黑客松 2.0
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+DESCRIPTION:https://atmhackathon.devpost.com/
+URL:https://atmhackathon.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forgehacks-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:[待核 / Check] 开赛 / Starts · ForgeHacks 2027 硬件黑客松
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+DESCRIPTION:https://forgehacks-biztech.devpost.com/
+URL:https://forgehacks-biztech.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ntu-eee-robotics-innovation-hackathon-2026-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 南洋理工大学 EEE 机器人创新黑客松 
+ 2026
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+DESCRIPTION:https://event.ntu.edu.sg/document/a369291b-5530-4844-a22d-7530c
+ b5d4cba
+URL:https://event.ntu.edu.sg/document/a369291b-5530-4844-a22d-7530cb5d4cba
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:duke-scai-ideathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:[待核 / Check] 开赛 / Starts · 杜克大学 SCAI 2027 社会
+ 创新创意赛
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+DESCRIPTION:https://sites.duke.edu/scai/hackathon/
+URL:https://sites.duke.edu/scai/hackathon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hack-nation-8th-global-ai-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Hack-Nation 第八届全球 AI 黑客松
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+DESCRIPTION:https://luma.com/9j6zoc6n
+URL:https://luma.com/9j6zoc6n
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hc-de29a754043f3b-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · Pakistan Hardware Hack 27
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
@@ -324,8 +2046,60 @@ URL:https://ourart.ai/hackathons/#event/hc-de29a754043f3b
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sensetime-xiaohuanxiong-yangtze-opc-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 长三角 OPC 人工智能应用创新技能大
+ 赛
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+DESCRIPTION:https://community.xiaohuanxiong.com/2026-winter/competition
+URL:https://community.xiaohuanxiong.com/2026-winter/competition
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:build-beyond-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · Build Beyond 学生黑客松
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+DESCRIPTION:https://build-beyond.devpost.com/
+URL:https://build-beyond.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hacklab-3-ai-robotics-berlin-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · HackLab #3 柏林 AI 与机器人黑客松
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+DESCRIPTION:https://luma.com/raz2cujk
+URL:https://luma.com/raz2cujk
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:talentbank-tech-hackathon-cohort-2-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:[待核 / Check] 开赛 / Starts · Talentbank 科技黑客松第
+ 二期
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+DESCRIPTION:https://www.techhackathon.com/
+URL:https://www.techhackathon.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:edth-ai-intelligence-belgrade-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 欧洲 AI 智能黑客松
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+DESCRIPTION:https://events.eurodefense.tech/ai-intelligence-2027
+URL:https://events.eurodefense.tech/ai-intelligence-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hc-22779359b3d61f-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · checkpoint journeys — hanoi
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
@@ -335,8 +2109,18 @@ URL:https://ourart.ai/hackathons/#event/hc-22779359b3d61f
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:uk-drone-autonomy-challenge-london-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · 英国无人机自主挑战赛 2027
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+DESCRIPTION:https://www.ukdac.com/
+URL:https://www.ukdac.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hc-4ceaddb2cce335-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · Telos Hacks
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
@@ -346,14 +2130,54 @@ URL:https://ourart.ai/hackathons/#event/hc-4ceaddb2cce335
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bearhacks-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · BearHacks 2027
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+DESCRIPTION:https://bearhacks2027.devpost.com/
+URL:https://bearhacks2027.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:br41n-io-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · BR41N.IO 脑机接口设计黑客松 2027
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+DESCRIPTION:https://www.gtec.at/hackathon/2027-spring-school/
+URL:https://www.gtec.at/hackathon/2027-spring-school/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:developerweek-new-york-2027-hackathon-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · DeveloperWeek 纽约 2027 黑客松
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+DESCRIPTION:https://developerweek-new-york-2027.devpost.com/
+URL:https://developerweek-new-york-2027.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hc-bc6a859acfc7bd-start@ourart.ai
-DTSTAMP:20261220T235600Z
+DTSTAMP:20261221T093500Z
 SUMMARY:开赛 / Starts · Almaden Hacks
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 DESCRIPTION:https://ourart.ai/hackathons/#event/hc-bc6a859acfc7bd\nhttps://
  almadenhacks.com/
 URL:https://ourart.ai/hackathons/#event/hc-bc6a859acfc7bd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:devnetwork-api-cloud-ai-hackathon-2027-start@ourart.ai
+DTSTAMP:20261221T093500Z
+SUMMARY:开赛 / Starts · DevNetwork API、云与 AI 黑客松 2027
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+DESCRIPTION:https://devnetwork-api-hackathon-2027.devpost.com/
+URL:https://devnetwork-api-hackathon-2027.devpost.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
