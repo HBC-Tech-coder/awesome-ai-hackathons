@@ -4,7 +4,7 @@
 
 从国内外黑客松、创业比赛和一人公司（OPC）活动里挑一场。点赛事名看日历详情或主办方原页。想研究往届赛题，可以直接翻到已截止或已结束的活动。
 
-**786 场活动 · 73 场在报名期 · 297 场线上**　快照 2026-12-21 09:35 UTC
+**801 场活动 · 73 场在报名期 · 300 场线上**　快照 2026-12-21 09:42 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [下载日历](data/events.ics) · [订阅地址](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [推荐赛事或纠错](CONTRIBUTING.md)
 
@@ -248,15 +248,18 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill gtm-47c9ccccc918
 | [Spatial Joy 2026 · Rokid 全球开发大赛](https://ourart.ai/hackathons/#event/rokid-spatial-joy-2026) | 黑客松 · 混合 · 待公布 · 中国 | — | — | [公告与报名](https://spatialjoy.rokid.com/2026) |
 | [Z·Inf 2026 全国黑客松南京站](https://mp.weixin.qq.com/s/1JiR_M7D5g2Z8zaTGfgXMw) | 黑客松 · 线下 · 南京 | — | — | [公告](https://mp.weixin.qq.com/s/1JiR_M7D5g2Z8zaTGfgXMw) |
 
-## 已截止或已结束 · 583
+## 已截止或已结束 · 598
 
 | 赛事 | 类型与地点 | 报名截止 | 开赛 | 入口 |
 | --- | --- | --- | --- | --- |
 | [ETHChiangmai 2026 清迈黑客松](https://ethchiangmai.com/hackathon/registration) | 黑客松 · 线下 · 清迈 | 2026-01-25 16:59 UTC | 2026-01-28 | [公告](https://ethchiangmai.com/hackathon/registration) |
 | [环球黑客松 AI Hackathon Tour 2026 高校联赛](https://mp.weixin.qq.com/s/7WJQCiRDo2lexSBrWh4mow) | 黑客松 · 线上 | 2026-02-10 | — | [公告](https://mp.weixin.qq.com/s/7WJQCiRDo2lexSBrWh4mow) |
 | [世界银行 Small AI for Development 黑客松](https://www.worldbank.org/en/events/2026/10/19/global-ai-and-digital-summit-2026) | 黑客松 · 线上 | 2026-09-26 | 2026-10-03 | [公告](https://www.worldbank.org/en/events/2026/10/19/global-ai-and-digital-summit-2026) |
+| [2026 和泰 AI 黑客松](https://ht-hackathon.tw/tw/) | 黑客松 · 混合 · 待公布 | 2026-10-14 05:00 UTC | 2026-11-07 | [公告](https://ht-hackathon.tw/tw/) |
 | [HackerWrath 3.0](https://unstop.com/hackathons/hackerwrath-30-guru-nanak-dev-university-gndu-amritsar-1764531) | 黑客松 · 线下 · 阿姆利则 · 印度 | 2026-10-20 18:29 UTC | 2026-10-22 | [公告](https://unstop.com/hackathons/hackerwrath-30-guru-nanak-dev-university-gndu-amritsar-1764531) |
 | [HIV Hackathon 2026](https://hivhackathon.hk/index.html) | 黑客松 · 线下 · 香港 · 中国 | 2026-10-21 | — | [公告](https://hivhackathon.hk/index.html) |
+| [GOTC 少年开源 AI 黑客松](https://www.oschina.net/news/503065) | 黑客松 · 线下 · 北京 | 2026-10-31 | 2026-11-07 | [公告](https://www.oschina.net/news/503065) |
+| [第四届开放原子大赛 · 开源行业解决方案创新赛](https://www.oschina.net/oa2026/) | 黑客松 · 混合 · 北京 | 2026-10-31 | 2026-11-13 | [公告](https://www.oschina.net/oa2026/) · [来源](https://events.waytoagi.com/events/e_fa883cfcd9) |
 | [第四届 Cardif InsurHack 法国巴黎人寿校园黑客松](https://contest.bhuntr.com/tw/2026_cardif_insurhack/) | 黑客松 · 混合 · 台北 · 中国 | 2026-11-06 09:00 UTC | 2027-01-19 | [公告](https://contest.bhuntr.com/tw/2026_cardif_insurhack/) |
 | [NITS Hacks 9.0 编程赛道](https://unstop.com/hackathons/coding-track-nits-hacks-90-national-institute-of-technology-nit-silchar-1795122) | 黑客松 · 线上 | 2026-11-10 15:00 UTC | 2026-11-10 | [公告](https://unstop.com/hackathons/coding-track-nits-hacks-90-national-institute-of-technology-nit-silchar-1795122) |
 | [INFRASHIFT Hackathon 2026](https://unstop.com/hackathons/infrashift-infrasitycom-1792835) | 黑客松 · 线下 · 新德里 · 印度 | 2026-11-11 18:29 UTC | 2026-11-14 | [公告](https://unstop.com/hackathons/infrashift-infrasitycom-1792835) · [来源](https://unstop.com/hackathons/infrashift-infrasitycom-1792835/amp) |
@@ -324,6 +327,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill gtm-47c9ccccc918
 | [Build with DataHub: The Agent Hackathon](https://datahub.devpost.com/) | 黑客松 · 线上 | — | 2026-07-06 | [公告](https://datahub.devpost.com/) · [来源](https://datahub.devpost.com/details/dates) |
 | [Global Innovation Build Challenge V2](https://gibc-v2.devpost.com/) | 黑客松 · 线上 | — | 2026-07-11 | [公告](https://gibc-v2.devpost.com/) · [来源](https://gibc-v2.devpost.com/details/dates) |
 | [AMD AI DevMaster 黑客松](https://luma.com/amd-4dhi) | 黑客松 · 线上 | — | 2026-07-15 | [公告](https://luma.com/amd-4dhi) |
+| [AdventureX 2026 杭州站](https://www.adventure-x.cn/en/) | 黑客松 · 线下 · 杭州 | — | 2026-07-22 | [公告](https://www.adventure-x.cn/en/) |
 | [CALL-E: Your Code Is Calling](https://call-e.devpost.com/) | 黑客松 · 线上 | — | 2026-07-23 | [公告](https://call-e.devpost.com/) · [来源](https://call-e.devpost.com/details/dates) |
 | [Agentic Cinema: The Blockbuster Hackathon](https://agentic-cinema.devpost.com/) | 黑客松 · 线上 | — | 2026-07-27 | [公告](https://agentic-cinema.devpost.com/) · [来源](https://agentic-cinema.devpost.com/details/dates) |
 | [2026 Unity 中国开发挑战赛](https://unity.cn/ucdc2026) | 黑客松 · 线上 | — | 2026-07-28 | [公告](https://unity.cn/ucdc2026) |
@@ -377,12 +381,15 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill gtm-47c9ccccc918
 | [Agents on Open Rails 黑客松](https://www.loops.house/agents-on-open-rails) | 黑客松 · 线上 | — | 2026-10-06 | [公告](https://www.loops.house/agents-on-open-rails) |
 | [Hacktoberfest 开源 AI 挑战赛第 1 周](https://dev.to/devteam/join-the-hacktoberfest-open-source-ai-challenge-week-1-touch-grass-2450-in-prizes-across-17-4pom) | 黑客松 · 线上 | — | 2026-10-06 | [公告](https://dev.to/devteam/join-the-hacktoberfest-open-source-ai-challenge-week-1-touch-grass-2450-in-prizes-across-17-4pom) |
 | [TOKEN2049 Origins Hackathon 2026](https://token2049.com/singapore/2049-origins) | 黑客松 · 线下 · 新加坡 | — | 2026-10-06 | [公告](https://token2049.com/singapore/2049-origins) |
+| [Build an Agent 旧金山黑客松](https://luma.com/b54ojqhl) | 黑客松 · 混合 · 旧金山 | — | 2026-10-07 | [公告](https://luma.com/b54ojqhl) |
 | [Caribbean AI Summit 黑客松 2026](https://caribbean-ai-summit-hackathon.devpost.com/) | 黑客松 · 线下 · 待公布 | — | 2026-10-08 | [公告](https://caribbean-ai-summit-hackathon.devpost.com/) · [来源](https://caribbean-ai-summit-hackathon.devpost.com/details/dates) |
 | [Banana Hacks 2026](https://banana-hacks-1111.devpost.com/) | 黑客松 · 线上 | — | 2026-10-09 | [公告](https://banana-hacks-1111.devpost.com/) · [来源](https://banana-hacks-1111.devpost.com/details/dates) |
 | [Geek Room Global AI Hackathon](https://www.geekroom.co.in/event/global-ai-hackathon) | 黑客松 · 线上 | — | 2026-10-09 | [公告](https://www.geekroom.co.in/event/global-ai-hackathon) |
 | [Hacklanta '26](https://hacklanta.dev/) | 黑客松 · 线下 · 亚特兰大 | — | 2026-10-09 | [公告](https://hacklanta.dev/) |
 | [Hacks for Humanity 2026](https://hacks-for-humanity-2026.devpost.com/) | 黑客松 · 线下 · 坦佩 | — | 2026-10-09 | [公告](https://hacks-for-humanity-2026.devpost.com/) · [来源](https://hacks-for-humanity-2026.devpost.com/details/dates) |
 | [麦当劳程序员创意开发大赛](https://github.com/M-China/mcd-developer-innovation-challenge) | 黑客松 · 线上 | — | 2026-10-09 | [公告](https://github.com/M-China/mcd-developer-innovation-challenge) |
+| [MLH 全球黑客周 · Hacktoberfest](https://ghw.mlh.com/events/open-source) | 黑客松 · 线上 | — | 2026-10-09 | [公告](https://ghw.mlh.com/events/open-source) |
+| [Solar mini Hacker House 深圳站](https://luma.com/673y4m0q) | 黑客松 · 线下 · 深圳 | — | 2026-10-09 | [公告](https://luma.com/673y4m0q) |
 | [EvoHacks 2026](https://evohackathon2026.devpost.com/) | 黑客松 · 线上 | — | 2026-10-10 | [公告](https://evohackathon2026.devpost.com/) · [来源](https://evohackathon2026.devpost.com/details/dates) |
 | [HackUCD x Stripe](https://hackucd.devpost.com/) | 黑客松 · 线下 · 待公布 | — | 2026-10-10 | [公告](https://hackucd.devpost.com/) · [来源](https://hackucd.devpost.com/details/dates) |
 | [InfiniSynapse Vibe Coding Hackathon 2026](https://infinisynapse.com/en/hackathon/2026) | 黑客松 · 线上 | — | 2026-10-10 | [公告](https://infinisynapse.com/en/hackathon/2026) |
@@ -496,8 +503,9 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill gtm-47c9ccccc918
 | [Founding.dev 设计黑客松 2026](https://www.founding.dev/hackathon/design) | 黑客松 · 线上 | — | 2026-11-06 | [公告](https://www.founding.dev/hackathon/design) |
 | [Hack the Feed 创作者工具黑客松](https://luma.com/92iq2a12) | 黑客松 · 线下 · 旧金山 | — | 2026-11-06 | [公告](https://luma.com/92iq2a12) |
 | [Intermountain Quantum Competition](https://iqc.devpost.com/) | 黑客松 · 线下 · 普罗沃 | — | 2026-11-06 | [公告](https://iqc.devpost.com/) · [来源](https://iqc.devpost.com/details/dates) |
+| [Junction China 2026 北京站](https://hackjunction.cn/) | 黑客松 · 线下 · 北京 | — | 2026-11-06 | [公告](https://hackjunction.cn/) |
 | [MIT Energy &amp; Climate Hack 2026](https://luma.com/y097td45) | 黑客松 · 线下 · 剑桥 | — | 2026-11-06 | [公告](https://luma.com/y097td45) |
-| [MLH Global Hack Week：Builders Week](https://ghw.mlh.com/events/builders-week) | 黑客松 · 线上 | — | 2026-11-06 | [公告](https://ghw.mlh.com/events/builders-week) |
+| [MLH 全球黑客周 · Builders Week](https://ghw.mlh.com/events/builders-week) | 黑客松 · 线上 | — | 2026-11-06 | [公告](https://ghw.mlh.com/events/builders-week) |
 | [MLH × Solana Hackathon](https://events.mlh.com/events/15200-solana-hackathon) | 黑客松 · 线上 | — | 2026-11-06 | [公告](https://events.mlh.com/events/15200-solana-hackathon) |
 | [Nucleate Pittsburgh BioHack 2026](https://luma.com/bzhycis6) | 黑客松 · 线下 · 匹兹堡 | — | 2026-11-06 | [公告](https://luma.com/bzhycis6) |
 | [Since AI Hackathon 2026](https://sinceai.ai/hackathon) | 黑客松 · 线下 · 图尔库 | — | 2026-11-06 | [公告](https://sinceai.ai/hackathon) |
@@ -581,6 +589,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill gtm-47c9ccccc918
 | [Imperial AI Hackathon](https://luma.com/c6zebxau) | 黑客松 · 线下 · 伦敦 | — | 2026-11-14 | [公告](https://luma.com/c6zebxau) |
 | [Agents in Context Toronto: a MongoDB Hackathon](https://cerebralvalley.ai/e/mongodb-toronto-hackathon) | 黑客松 · 线下 · 多伦多 | — | 2026-11-14 | [公告](https://cerebralvalley.ai/e/mongodb-toronto-hackathon) |
 | [Drexathon：Nace AI 决策模型黑客松](https://luma.com/nace-drexathon) | 黑客松 · 线下 · 旧金山 | — | 2026-11-14 | [公告](https://luma.com/nace-drexathon) |
+| [NASA Space Apps 2026 全球黑客松](https://www.spaceappschallenge.org/2026/) | 黑客松 · 混合 · 多地 | — | 2026-11-14 | [公告](https://www.spaceappschallenge.org/2026/) · [来源](https://www.spaceappschallenge.org/resources/participant-faqs/) |
 | [Codex Community Hackathon - Hanoi](https://luma.com/l0ro71hq) | 黑客松 · 线下 · 河内 | — | 2026-11-14 | [公告](https://luma.com/l0ro71hq) |
 | [SearchHack：做下一代 AI 搜索](https://searchhack.devpost.com/) | 黑客松 · 线下 · 森尼维尔 | — | 2026-11-14 | [公告](https://searchhack.devpost.com/) · [来源](https://searchhack.devpost.com/details/dates) |
 | [SF AI Research Hackathon](https://luma.com/sht6n8du) | 黑客松 · 线下 · 旧金山 | — | 2026-11-14 | [公告](https://luma.com/sht6n8du) |
@@ -624,6 +633,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill gtm-47c9ccccc918
 | [Shanghai Impact Hackathon](https://luma.com/nx0iceok) | 黑客松 · 线下 · 上海 · 中国 | — | 2026-11-21 | [公告](https://luma.com/nx0iceok) |
 | [SoTA 科学并行计算黑客松](https://luma.com/scientific-parallelism) | 黑客松 · 线下 · 伦敦 | — | 2026-11-21 | [公告](https://luma.com/scientific-parallelism) |
 | [START Hack League Munich 2026](https://app.hackleague.org/events/start?chapter=munich) | 黑客松 · 线下 · 慕尼黑 | — | 2026-11-21 | [公告](https://app.hackleague.org/events/start?chapter=munich) |
+| [Tech For Community 2026 青少年黑客松](https://tecnurtur.org/hackathon) | 黑客松 · 线下 · 圣约翰斯 | — | 2026-11-21 | [公告](https://tecnurtur.org/hackathon) |
 | [WHACK 2026](https://www.wellesleyhacks.org/) | 黑客松 · 线下 · 韦尔斯利 | — | 2026-11-21 | [公告](https://www.wellesleyhacks.org/) |
 | [X Square Robot Physical AI Hackathon](https://luma.com/21palhfw) | 黑客松 · 线下 · 旧金山 | — | 2026-11-21 | [公告](https://luma.com/21palhfw) |
 | [NYC Non-Slop Hackathon](https://luma.com/enrexhqq) | 黑客松 · 线下 · 纽约 | — | 2026-11-22 | [公告](https://luma.com/enrexhqq) |
@@ -649,6 +659,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill gtm-47c9ccccc918
 | [AgntID Agent Security Challenge](https://luma.com/event/evt-S5iKtRbuGGb5E80) | 黑客松 · 线上 | — | 2026-11-28 | [公告](https://luma.com/event/evt-S5iKtRbuGGb5E80) |
 | [BIG BERLIN HACK](https://luma.com/bbh) | 黑客松 · 线下 · 柏林 | — | 2026-11-28 | [公告](https://luma.com/bbh) |
 | [Claude Community × HappyRobot 黑客松：Agents coaching agents](https://luma.com/claude-82uv) | 黑客松 · 线下 · 马德里 | — | 2026-11-28 | [公告](https://luma.com/claude-82uv) |
+| [莱里达大学 HackEPS 2026](https://hackeps.dev/) | 黑客松 · 线下 · 莱里达 | — | 2026-11-28 | [公告](https://hackeps.dev/) |
 | [Imperial BioHack x Anthropic](https://luma.com/m21rdpv1) | 黑客松 · 线下 · 伦敦 | — | 2026-11-28 | [公告](https://luma.com/m21rdpv1) |
 | [北九州 Physical AI 黑客松 2026](https://www.ksrp.or.jp/blog/archives/010962.html) | 黑客松 · 线下 · 北九州 | — | 2026-11-28 | [公告](https://www.ksrp.or.jp/blog/archives/010962.html) |
 | [No Slop Allowed：36 Labs × fal 创意 AI Harness 黑客松](https://luma.com/x0qhqiyl) | 黑客松 · 线下 · 伦敦 | — | 2026-11-28 | [公告](https://luma.com/x0qhqiyl) |
@@ -669,6 +680,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill gtm-47c9ccccc918
 | [Benelux 机器人黑客松](https://luma.com/hdg4ktrb) | 黑客松 · 线下 · 埃因霍温 | — | 2026-12-03 | [公告](https://luma.com/hdg4ktrb) |
 | [ETHGlobal Agentic Markets 线上黑客松](https://ethglobal.com/events/agenticmarkets) | 黑客松 · 线上 | — | 2026-12-03 | [公告](https://ethglobal.com/events/agenticmarkets) |
 | [Microsoft Agent-a-Thon 2026](https://www.microsoft.com/en-us/events/local-events/microsoft-agent-a-thon) | 黑客松 · 线上 | — | 2026-12-03 | [公告](https://www.microsoft.com/en-us/events/local-events/microsoft-agent-a-thon) |
+| [Hack4Hack 机器学习挑战赛](https://hack4hack.com/hackathons/ml-challenge) | 黑客松 · 线上 | — | 2026-12-03 | [公告](https://hack4hack.com/hackathons/ml-challenge) |
 | [Agent Games: Main Street Edition](https://luma.com/vg2hvdre) | 黑客松 · 线上 | — | 2026-12-04 | [公告](https://luma.com/vg2hvdre) |
 | [Apart Research：威胁情报与威胁建模黑客松](https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026) | 黑客松 · 混合 · 丹佛 | — | 2026-12-04 | [公告](https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026) |
 | [Draki Pink 黑客松](https://luma.com/8itaqp8x) | 黑客松 · 线下 · 旧金山 | — | 2026-12-04 | [公告](https://luma.com/8itaqp8x) |
@@ -759,6 +771,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill gtm-47c9ccccc918
 | [第 12 届 CASSINI 黑客松·布加勒斯特站](https://www.cassini.eu/hackathons/romania) | 黑客松 · 线下 · 待公布 | — | — | [公告](https://www.cassini.eu/hackathons/romania) |
 | [彰化銀行 e財寶金融數位轉型黑客松 2026](https://chb2026youth.com/hackathon/) | 黑客松 · 混合 · 多地 · 中国 | — | — | [公告](https://chb2026youth.com/hackathon/) |
 | [长江杯2026全球AI蛋白质设计挑战赛](https://aiprotein.sjtu.edu.cn/) | 黑客松 · 线上 | — | — | [公告](https://aiprotein.sjtu.edu.cn/) |
+| [Claude Impact Lab 旧金山站 · AI 信任与安全](https://luma.com/claude-sf-impact-lab) | 黑客松 · 线下 · 旧金山 | — | — | [公告](https://luma.com/claude-sf-impact-lab) |
 | [Clocked Build Challenge 2026](https://clocked.rezolve.ai/challenge) | 黑客松 · 线上 | — | — | [公告](https://clocked.rezolve.ai/challenge) |
 | [第十五届中国创新创业大赛·工业智能体专业赛](https://kw.beijing.gov.cn/xwdt/kcyx/kcyxkchd/202608/t20260821_4831164.html) | 创业赛 · 混合 · 北京 · 中国 | — | — | [公告](https://kw.beijing.gov.cn/xwdt/kcyx/kcyxkchd/202608/t20260821_4831164.html) |
 | [Code for a Billion 黑客松 2026](https://codeforindia.org/hackathon) | 黑客松 · 线上 | — | — | [公告](https://codeforindia.org/hackathon) |
@@ -768,6 +781,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill gtm-47c9ccccc918
 | [2026「数字武当杯」AI 应用创新大赛](https://customers.wdszwd.com/) | 黑客松 · 线上 | — | — | [公告](https://customers.wdszwd.com/) |
 | [DOE GEMS Prize Challenge](https://www.drivendata.org/competitions/306/competition-doe-gems/) | 黑客松 · 线上 | — | — | [公告](https://www.drivendata.org/competitions/306/competition-doe-gems/) |
 | [DurHack 2026](https://durhack.com/) | 黑客松 · 线下 · 杜伦 | — | — | [公告](https://durhack.com/) |
+| [emma 多云 GPU 黑客松](https://hackathon.emma.ms/) | 黑客松 · 线上 | — | — | [公告](https://hackathon.emma.ms/) |
 | [Enveda CASMI 2026](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/) | 黑客松 · 线上 | — | — | [公告](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/) |
 | [2026 Epic AI MegaJam](https://www.unrealengine.com/news/2026-epic-ai-megajam) | 黑客松 · 混合 · 旧金山 | — | — | [公告](https://www.unrealengine.com/news/2026-epic-ai-megajam) |
 | [第四届「神仙湖」国际创新创业大赛](https://fairylakecompetition.cuhk.edu.cn/) | 创业赛 · 混合 · 深圳 · 中国 | — | — | [公告](https://fairylakecompetition.cuhk.edu.cn/) |
@@ -800,6 +814,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill gtm-47c9ccccc918
 | [美图产品挑战赛 Meitu Hatch Catch](https://mhc.meitu.com/zh-cn) | 黑客松 · 线上 | — | — | [公告](https://mhc.meitu.com/zh-cn) |
 | [秒哒·应用美学黑客松](https://app-cdcugxfs7bwh.appmiaoda.com/) | 黑客松 · 混合 · 上海 · 中国 | — | — | [公告](https://app-cdcugxfs7bwh.appmiaoda.com/) |
 | [MindPulse「STORY: ON」AIGC 创作黑客松](https://mp.weixin.qq.com/s/dPDE9bTUH_Vxb8KIlzPmDA) | 黑客松 · 线下 · 北京 · 中国 | — | — | [公告](https://mp.weixin.qq.com/s/dPDE9bTUH_Vxb8KIlzPmDA) |
+| [Monad Blitz 广州站](https://luma.com/blitz-guangzhou-nov-2026) | 黑客松 · 线下 · 广州 | — | — | [公告](https://luma.com/blitz-guangzhou-nov-2026) |
 | [Muse Spark Open Kernel Challenge](https://openkernelchallenge.dev/) | 黑客松 · 线上 | — | — | [公告](https://openkernelchallenge.dev/) |
 | [Naïve Autonomous Company Hackathon](https://events.ycombinator.com/naive-autonomous-companies-hackathon) | 黑客松 · 线下 · 旧金山 | — | — | [公告](https://events.ycombinator.com/naive-autonomous-companies-hackathon) |
 | [Nexconn Build Challenge 2026](https://reskilll.com/hack/nexconn/) | 黑客松 · 线上 | — | — | [公告](https://reskilll.com/hack/nexconn/) |

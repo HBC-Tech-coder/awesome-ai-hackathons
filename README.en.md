@@ -4,7 +4,7 @@
 
 Find hackathons, startup contests and solo founder events (OPC) in China and around the world. Select a title to open the calendar or original listing. Browse closed events for previous challenges.
 
-**786 events · 73 within registration dates · 297 online**　Snapshot 2026-12-21 09:35 UTC
+**801 events · 73 within registration dates · 300 online**　Snapshot 2026-12-21 09:42 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [Download calendar](data/events.ics) · [Calendar subscription URL](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [Suggest or correct an event](CONTRIBUTING.md)
 
@@ -248,15 +248,18 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Spatial Joy 2026 — Rokid Global Developer Competition](https://ourart.ai/hackathons/?lang=en#event/rokid-spatial-joy-2026) | Hackathon · Hybrid · TBA · China | — | — | [Listing & application](https://spatialjoy.rokid.com/2026) |
 | [Z·Inf 2026 Nanjing](https://mp.weixin.qq.com/s/1JiR_M7D5g2Z8zaTGfgXMw) | Hackathon · In person · Nanjing | — | — | [Listing](https://mp.weixin.qq.com/s/1JiR_M7D5g2Z8zaTGfgXMw) |
 
-## Closed or finished · 583
+## Closed or finished · 598
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
 | [ETHChiangmai Hackathon 2026](https://ethchiangmai.com/hackathon/registration) | Hackathon · In person · Chiang Mai | 2026-01-25 16:59 UTC | 2026-01-28 | [Listing](https://ethchiangmai.com/hackathon/registration) |
 | [AI Hackathon Tour 2026 University League](https://mp.weixin.qq.com/s/7WJQCiRDo2lexSBrWh4mow) | Hackathon · Online | 2026-02-10 | — | [Listing](https://mp.weixin.qq.com/s/7WJQCiRDo2lexSBrWh4mow) |
 | [World Bank Small AI for Development Hackathon](https://www.worldbank.org/en/events/2026/10/19/global-ai-and-digital-summit-2026) | Hackathon · Online | 2026-09-26 | 2026-10-03 | [Listing](https://www.worldbank.org/en/events/2026/10/19/global-ai-and-digital-summit-2026) |
+| [Hotai AI Hackathon 2026](https://ht-hackathon.tw/tw/) | Hackathon · Hybrid · TBA | 2026-10-14 05:00 UTC | 2026-11-07 | [Listing](https://ht-hackathon.tw/tw/) |
 | [HackerWrath 3.0](https://unstop.com/hackathons/hackerwrath-30-guru-nanak-dev-university-gndu-amritsar-1764531) | Hackathon · In person · Amritsar · India | 2026-10-20 18:29 UTC | 2026-10-22 | [Listing](https://unstop.com/hackathons/hackerwrath-30-guru-nanak-dev-university-gndu-amritsar-1764531) |
 | [HIV Hackathon 2026](https://hivhackathon.hk/index.html) | Hackathon · In person · Hong Kong · China | 2026-10-21 | — | [Listing](https://hivhackathon.hk/index.html) |
+| [GOTC Youth Open Source AI Hackathon](https://www.oschina.net/news/503065) | Hackathon · In person · Beijing | 2026-10-31 | 2026-11-07 | [Listing](https://www.oschina.net/news/503065) |
+| [OpenAtom 2026 Open Source Industry Solutions Challenge](https://www.oschina.net/oa2026/) | Hackathon · Hybrid · Beijing | 2026-10-31 | 2026-11-13 | [Listing](https://www.oschina.net/oa2026/) · [Source](https://events.waytoagi.com/events/e_fa883cfcd9) |
 | [Cardif InsurHack — 4th Campus Hackathon](https://contest.bhuntr.com/tw/2026_cardif_insurhack/) | Hackathon · Hybrid · Taipei · China | 2026-11-06 09:00 UTC | 2027-01-19 | [Listing](https://contest.bhuntr.com/tw/2026_cardif_insurhack/) |
 | [NITS Hacks 9.0 · Coding Track](https://unstop.com/hackathons/coding-track-nits-hacks-90-national-institute-of-technology-nit-silchar-1795122) | Hackathon · Online | 2026-11-10 15:00 UTC | 2026-11-10 | [Listing](https://unstop.com/hackathons/coding-track-nits-hacks-90-national-institute-of-technology-nit-silchar-1795122) |
 | [INFRASHIFT Hackathon 2026](https://unstop.com/hackathons/infrashift-infrasitycom-1792835) | Hackathon · In person · New Delhi · India | 2026-11-11 18:29 UTC | 2026-11-14 | [Listing](https://unstop.com/hackathons/infrashift-infrasitycom-1792835) · [Source](https://unstop.com/hackathons/infrashift-infrasitycom-1792835/amp) |
@@ -324,6 +327,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Build with DataHub: The Agent Hackathon](https://datahub.devpost.com/) | Hackathon · Online | — | 2026-07-06 | [Listing](https://datahub.devpost.com/) · [Source](https://datahub.devpost.com/details/dates) |
 | [Global Innovation Build Challenge V2](https://gibc-v2.devpost.com/) | Hackathon · Online | — | 2026-07-11 | [Listing](https://gibc-v2.devpost.com/) · [Source](https://gibc-v2.devpost.com/details/dates) |
 | [AMD AI DevMaster Hackathon](https://luma.com/amd-4dhi) | Hackathon · Online | — | 2026-07-15 | [Listing](https://luma.com/amd-4dhi) |
+| [AdventureX 2026](https://www.adventure-x.cn/en/) | Hackathon · In person · Hangzhou | — | 2026-07-22 | [Listing](https://www.adventure-x.cn/en/) |
 | [CALL-E: Your Code Is Calling](https://call-e.devpost.com/) | Hackathon · Online | — | 2026-07-23 | [Listing](https://call-e.devpost.com/) · [Source](https://call-e.devpost.com/details/dates) |
 | [Agentic Cinema: The Blockbuster Hackathon](https://agentic-cinema.devpost.com/) | Hackathon · Online | — | 2026-07-27 | [Listing](https://agentic-cinema.devpost.com/) · [Source](https://agentic-cinema.devpost.com/details/dates) |
 | [Unity China Developer Challenge 2026: Beyond Coding](https://unity.cn/ucdc2026) | Hackathon · Online | — | 2026-07-28 | [Listing](https://unity.cn/ucdc2026) |
@@ -377,12 +381,15 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Agents on Open Rails Hackathon](https://www.loops.house/agents-on-open-rails) | Hackathon · Online | — | 2026-10-06 | [Listing](https://www.loops.house/agents-on-open-rails) |
 | [Hacktoberfest Open Source AI Challenge Week 1](https://dev.to/devteam/join-the-hacktoberfest-open-source-ai-challenge-week-1-touch-grass-2450-in-prizes-across-17-4pom) | Hackathon · Online | — | 2026-10-06 | [Listing](https://dev.to/devteam/join-the-hacktoberfest-open-source-ai-challenge-week-1-touch-grass-2450-in-prizes-across-17-4pom) |
 | [TOKEN2049 Origins Hackathon 2026](https://token2049.com/singapore/2049-origins) | Hackathon · In person · Singapore | — | 2026-10-06 | [Listing](https://token2049.com/singapore/2049-origins) |
+| [Build an Agent Hackathon](https://luma.com/b54ojqhl) | Hackathon · Hybrid · San Francisco | — | 2026-10-07 | [Listing](https://luma.com/b54ojqhl) |
 | [Caribbean AI Summit Hackathon](https://caribbean-ai-summit-hackathon.devpost.com/) | Hackathon · In person · TBA | — | 2026-10-08 | [Listing](https://caribbean-ai-summit-hackathon.devpost.com/) · [Source](https://caribbean-ai-summit-hackathon.devpost.com/details/dates) |
 | [Banana Hacks](https://banana-hacks-1111.devpost.com/) | Hackathon · Online | — | 2026-10-09 | [Listing](https://banana-hacks-1111.devpost.com/) · [Source](https://banana-hacks-1111.devpost.com/details/dates) |
 | [Geek Room Global AI Hackathon 2026](https://www.geekroom.co.in/event/global-ai-hackathon) | Hackathon · Online | — | 2026-10-09 | [Listing](https://www.geekroom.co.in/event/global-ai-hackathon) |
 | [Hacklanta '26](https://hacklanta.dev/) | Hackathon · In person · Atlanta | — | 2026-10-09 | [Listing](https://hacklanta.dev/) |
 | [Hacks for Humanity](https://hacks-for-humanity-2026.devpost.com/) | Hackathon · In person · Tempe | — | 2026-10-09 | [Listing](https://hacks-for-humanity-2026.devpost.com/) · [Source](https://hacks-for-humanity-2026.devpost.com/details/dates) |
 | [McDonald's China Developer Challenge: MCP Skills](https://github.com/M-China/mcd-developer-innovation-challenge) | Hackathon · Online | — | 2026-10-09 | [Listing](https://github.com/M-China/mcd-developer-innovation-challenge) |
+| [Global Hack Week: Hacktoberfest](https://ghw.mlh.com/events/open-source) | Hackathon · Online | — | 2026-10-09 | [Listing](https://ghw.mlh.com/events/open-source) |
+| [Solar mini Hacker House Shenzhen](https://luma.com/673y4m0q) | Hackathon · In person · Shenzhen | — | 2026-10-09 | [Listing](https://luma.com/673y4m0q) |
 | [EvoHacks2026](https://evohackathon2026.devpost.com/) | Hackathon · Online | — | 2026-10-10 | [Listing](https://evohackathon2026.devpost.com/) · [Source](https://evohackathon2026.devpost.com/details/dates) |
 | [HackUCD x Stripe](https://hackucd.devpost.com/) | Hackathon · In person · TBA | — | 2026-10-10 | [Listing](https://hackucd.devpost.com/) · [Source](https://hackucd.devpost.com/details/dates) |
 | [InfiniSynapse Vibe Coding Hackathon 2026](https://infinisynapse.com/en/hackathon/2026) | Hackathon · Online | — | 2026-10-10 | [Listing](https://infinisynapse.com/en/hackathon/2026) |
@@ -496,8 +503,9 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Founding.dev Design Hackathon 2026](https://www.founding.dev/hackathon/design) | Hackathon · Online | — | 2026-11-06 | [Listing](https://www.founding.dev/hackathon/design) |
 | [Hack the Feed: Creator Tools Hackathon](https://luma.com/92iq2a12) | Hackathon · In person · San Francisco | — | 2026-11-06 | [Listing](https://luma.com/92iq2a12) |
 | [Intermountain Quantum Competition](https://iqc.devpost.com/) | Hackathon · In person · Provo | — | 2026-11-06 | [Listing](https://iqc.devpost.com/) · [Source](https://iqc.devpost.com/details/dates) |
+| [Junction China 2026](https://hackjunction.cn/) | Hackathon · In person · Beijing | — | 2026-11-06 | [Listing](https://hackjunction.cn/) |
 | [MIT Energy &amp; Climate Hack](https://luma.com/y097td45) | Hackathon · In person · Cambridge | — | 2026-11-06 | [Listing](https://luma.com/y097td45) |
-| [MLH Global Hack Week: Builders Week 2026](https://ghw.mlh.com/events/builders-week) | Hackathon · Online | — | 2026-11-06 | [Listing](https://ghw.mlh.com/events/builders-week) |
+| [Global Hack Week: Builders Week](https://ghw.mlh.com/events/builders-week) | Hackathon · Online | — | 2026-11-06 | [Listing](https://ghw.mlh.com/events/builders-week) |
 | [Solana Hackathon](https://events.mlh.com/events/15200-solana-hackathon) | Hackathon · Online | — | 2026-11-06 | [Listing](https://events.mlh.com/events/15200-solana-hackathon) |
 | [Nucleate Pittsburgh's 2026 BioHack](https://luma.com/bzhycis6) | Hackathon · In person · Pittsburgh | — | 2026-11-06 | [Listing](https://luma.com/bzhycis6) |
 | [Since AI Hackathon 2026 Turku](https://sinceai.ai/hackathon) | Hackathon · In person · Turku | — | 2026-11-06 | [Listing](https://sinceai.ai/hackathon) |
@@ -581,6 +589,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Imperial AI Hackathon](https://luma.com/c6zebxau) | Hackathon · In person · London | — | 2026-11-14 | [Listing](https://luma.com/c6zebxau) |
 | [Agents in Context Toronto: A MongoDB Hackathon](https://cerebralvalley.ai/e/mongodb-toronto-hackathon) | Hackathon · In person · Toronto | — | 2026-11-14 | [Listing](https://cerebralvalley.ai/e/mongodb-toronto-hackathon) |
 | [Drexathon: Nace AI's Decision Model Hackathon x Adobe EDU (win Mac Mini\!\!)](https://luma.com/nace-drexathon) | Hackathon · In person · San Francisco | — | 2026-11-14 | [Listing](https://luma.com/nace-drexathon) |
+| [NASA Space Apps Challenge 2026](https://www.spaceappschallenge.org/2026/) | Hackathon · Hybrid · Multiple cities | — | 2026-11-14 | [Listing](https://www.spaceappschallenge.org/2026/) · [Source](https://www.spaceappschallenge.org/resources/participant-faqs/) |
 | [Codex Community Hackathon - Hanoi](https://luma.com/l0ro71hq) | Hackathon · In person · Hanoi | — | 2026-11-14 | [Listing](https://luma.com/l0ro71hq) |
 | [SearchHack: Build the next layer of AI search](https://searchhack.devpost.com/) | Hackathon · In person · Sunnyvale | — | 2026-11-14 | [Listing](https://searchhack.devpost.com/) · [Source](https://searchhack.devpost.com/details/dates) |
 | [AI Research Hackathon](https://luma.com/sht6n8du) | Hackathon · In person · San Francisco | — | 2026-11-14 | [Listing](https://luma.com/sht6n8du) |
@@ -624,6 +633,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [11.21 Shanghai Impact Hackathon](https://luma.com/nx0iceok) | Hackathon · In person · Shanghai · China | — | 2026-11-21 | [Listing](https://luma.com/nx0iceok) |
 | [SoTA Scientific Parallelism Hackathon &#124; With Callosum, Inherent, ARIA + Fractile](https://luma.com/scientific-parallelism) | Hackathon · In person · London | — | 2026-11-21 | [Listing](https://luma.com/scientific-parallelism) |
 | [START Hack League Munich 2026](https://app.hackleague.org/events/start?chapter=munich) | Hackathon · In person · Munich | — | 2026-11-21 | [Listing](https://app.hackleague.org/events/start?chapter=munich) |
+| [Tech For Community 2026](https://tecnurtur.org/hackathon) | Hackathon · In person · St. John's | — | 2026-11-21 | [Listing](https://tecnurtur.org/hackathon) |
 | [WHACK 2026](https://www.wellesleyhacks.org/) | Hackathon · In person · Wellesley, MA | — | 2026-11-21 | [Listing](https://www.wellesleyhacks.org/) |
 | [Embodied AI Hackathon 🦾 \[with X Square Robot\]](https://luma.com/21palhfw) | Hackathon · In person · San Francisco | — | 2026-11-21 | [Listing](https://luma.com/21palhfw) |
 | [NYC Non-Slop Hackathon &#124; Pangram x Nous Research x Reducto x Modal](https://luma.com/enrexhqq) | Hackathon · In person · New York | — | 2026-11-22 | [Listing](https://luma.com/enrexhqq) |
@@ -649,6 +659,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [AgntID Agent Security Challenge](https://luma.com/event/evt-S5iKtRbuGGb5E80) | Hackathon · Online | — | 2026-11-28 | [Listing](https://luma.com/event/evt-S5iKtRbuGGb5E80) |
 | [BIG BERLIN HACK - 350+ Builders from all over Europe -€10k Cash Main Prize](https://luma.com/bbh) | Hackathon · In person · Berlin | — | 2026-11-28 | [Listing](https://luma.com/bbh) |
 | [Claude Community × HappyRobot Hackathon — Agents coaching agents](https://luma.com/claude-82uv) | Hackathon · In person · Madrid | — | 2026-11-28 | [Listing](https://luma.com/claude-82uv) |
+| [HackEPS 2026](https://hackeps.dev/) | Hackathon · In person · Lleida | — | 2026-11-28 | [Listing](https://hackeps.dev/) |
 | [Imperial BioHack x Anthropic 2026](https://luma.com/m21rdpv1) | Hackathon · In person · London | — | 2026-11-28 | [Listing](https://luma.com/m21rdpv1) |
 | [Kitakyushu Physical AI Hackathon 2026](https://www.ksrp.or.jp/blog/archives/010962.html) | Hackathon · In person · Kitakyushu | — | 2026-11-28 | [Listing](https://www.ksrp.or.jp/blog/archives/010962.html) |
 | [No Slop Allowed: A Creative Harness Hackathon by 36 Labs X fal](https://luma.com/x0qhqiyl) | Hackathon · In person · London | — | 2026-11-28 | [Listing](https://luma.com/x0qhqiyl) |
@@ -669,6 +680,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Benelux Robotics Hackathon](https://luma.com/hdg4ktrb) | Hackathon · In person · Eindhoven | — | 2026-12-03 | [Listing](https://luma.com/hdg4ktrb) |
 | [ETHGlobal Agentic Markets Async Hackathon](https://ethglobal.com/events/agenticmarkets) | Hackathon · Online | — | 2026-12-03 | [Listing](https://ethglobal.com/events/agenticmarkets) |
 | [Microsoft Agent-a-Thon 2026](https://www.microsoft.com/en-us/events/local-events/microsoft-agent-a-thon) | Hackathon · Online | — | 2026-12-03 | [Listing](https://www.microsoft.com/en-us/events/local-events/microsoft-agent-a-thon) |
+| [ML Challenge 2026](https://hack4hack.com/hackathons/ml-challenge) | Hackathon · Online | — | 2026-12-03 | [Listing](https://hack4hack.com/hackathons/ml-challenge) |
 | [Agent Games: Main Street Edition](https://luma.com/vg2hvdre) | Hackathon · Online | — | 2026-12-04 | [Listing](https://luma.com/vg2hvdre) |
 | [Apart Research Threat Intelligence &amp; Threat Modelling Hackathon 2026](https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026) | Hackathon · Hybrid · Denver | — | 2026-12-04 | [Listing](https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026) |
 | [Draki Pink Hackathon](https://luma.com/8itaqp8x) | Hackathon · In person · San Francisco | — | 2026-12-04 | [Listing](https://luma.com/8itaqp8x) |
@@ -759,6 +771,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [12th CASSINI Hackathon · Bucharest](https://www.cassini.eu/hackathons/romania) | Hackathon · In person · TBA | — | — | [Listing](https://www.cassini.eu/hackathons/romania) |
 | [Chang Hwa Bank e-Wealth Fintech Hackathon 2026](https://chb2026youth.com/hackathon/) | Hackathon · Hybrid · Multiple cities · China | — | — | [Listing](https://chb2026youth.com/hackathon/) |
 | [Changjiang Cup 2026 Global AI Protein Design Challenge](https://aiprotein.sjtu.edu.cn/) | Hackathon · Online | — | — | [Listing](https://aiprotein.sjtu.edu.cn/) |
+| [Claude Impact Lab San Francisco · AI Trust &amp; Safety](https://luma.com/claude-sf-impact-lab) | Hackathon · In person · San Francisco | — | — | [Listing](https://luma.com/claude-sf-impact-lab) |
 | [Clocked Build Challenge 2026](https://clocked.rezolve.ai/challenge) | Hackathon · Online | — | — | [Listing](https://clocked.rezolve.ai/challenge) |
 | [15th China Innovation &amp; Entrepreneurship Contest · Industrial AI Agents](https://kw.beijing.gov.cn/xwdt/kcyx/kcyxkchd/202608/t20260821_4831164.html) | Startup · Hybrid · Beijing · China | — | — | [Listing](https://kw.beijing.gov.cn/xwdt/kcyx/kcyxkchd/202608/t20260821_4831164.html) |
 | [Code for a Billion Hackathon 2026](https://codeforindia.org/hackathon) | Hackathon · Online | — | — | [Listing](https://codeforindia.org/hackathon) |
@@ -768,6 +781,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Digital Wudang Cup AI Innovation Contest 2026](https://customers.wdszwd.com/) | Hackathon · Online | — | — | [Listing](https://customers.wdszwd.com/) |
 | [DOE Geologic Enhanced Mapping System](https://www.drivendata.org/competitions/306/competition-doe-gems/) | Hackathon · Online | — | — | [Listing](https://www.drivendata.org/competitions/306/competition-doe-gems/) |
 | [DurHack 2026](https://durhack.com/) | Hackathon · In person · Durham, UK | — | — | [Listing](https://durhack.com/) |
+| [emma Hackathon](https://hackathon.emma.ms/) | Hackathon · Online | — | — | [Listing](https://hackathon.emma.ms/) |
 | [Enveda CASMI 2026](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/) | Hackathon · Online | — | — | [Listing](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/) |
 | [2026 Epic Games AI MegaJam](https://www.unrealengine.com/news/2026-epic-ai-megajam) | Hackathon · Hybrid · San Francisco | — | — | [Listing](https://www.unrealengine.com/news/2026-epic-ai-megajam) |
 | [4th Fairy Lake International Innovation &amp; Entrepreneurship Competition](https://fairylakecompetition.cuhk.edu.cn/) | Startup · Hybrid · Shenzhen · China | — | — | [Listing](https://fairylakecompetition.cuhk.edu.cn/) |
@@ -800,6 +814,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Meitu Hatch Catch Product Challenge](https://mhc.meitu.com/zh-cn) | Hackathon · Online | — | — | [Listing](https://mhc.meitu.com/zh-cn) |
 | [Miaoda App Aesthetics Hackathon 2026](https://app-cdcugxfs7bwh.appmiaoda.com/) | Hackathon · Hybrid · Shanghai · China | — | — | [Listing](https://app-cdcugxfs7bwh.appmiaoda.com/) |
 | [MindPulse STORY: ON AIGC Hackathon 2026](https://mp.weixin.qq.com/s/dPDE9bTUH_Vxb8KIlzPmDA) | Hackathon · In person · Beijing · China | — | — | [Listing](https://mp.weixin.qq.com/s/dPDE9bTUH_Vxb8KIlzPmDA) |
+| [Monad Blitz Guangzhou](https://luma.com/blitz-guangzhou-nov-2026) | Hackathon · In person · Guangzhou | — | — | [Listing](https://luma.com/blitz-guangzhou-nov-2026) |
 | [Muse Spark Open Kernel Challenge](https://openkernelchallenge.dev/) | Hackathon · Online | — | — | [Listing](https://openkernelchallenge.dev/) |
 | [Naïve Autonomous Company Hackathon](https://events.ycombinator.com/naive-autonomous-companies-hackathon) | Hackathon · In person · San Francisco | — | — | [Listing](https://events.ycombinator.com/naive-autonomous-companies-hackathon) |
 | [Nexconn Build Challenge 2026](https://reskilll.com/hack/nexconn/) | Hackathon · Online | — | — | [Listing](https://reskilll.com/hack/nexconn/) |
