@@ -36,6 +36,12 @@ test('verified batch has unique IDs, valid times, public links and no submission
   assert.equal(records.find(e=>e.id==='build-on-sglang-hackathon-2027').deadlineAt,'2027-01-04T16:00:00.000Z');
   assert.equal(records.find(e=>e.id==='rokid-spatial-joy-2026').deadline,'');
   assert.equal(records.find(e=>e.id==='gtm-737e0e335e74cc').deadline,'');
+  for(const id of ['iris-5-sign-speak-hackathon-2026','gtm-e2e23c21471f55']){
+    const event=records.find(e=>e.id===id);
+    const cutoff=Date.parse(event.deadlineAt);
+    assert.equal(state(event,cutoff-1),'open');
+    assert.equal(state(event,cutoff),'closed');
+  }
   assert(records.every(e=>e.titleEn && (!e.end || !e.start || e.start<=e.end)));
   assert(records.every(e=>!e.url.includes('hack123.henryht.sh')));
 });
