@@ -4,7 +4,7 @@
 
 Find hackathons, startup contests and solo founder events (OPC) in China and around the world. Select a title to open the calendar or original listing. Browse closed events for previous challenges.
 
-**826 events · 70 within registration dates · 313 online**　Snapshot 2026-12-22 09:37 UTC
+**826 events · 69 within registration dates · 313 online**　Snapshot 2026-12-22 20:35 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [Download calendar](data/events.ics) · [Calendar subscription URL](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [Suggest or correct an event](CONTRIBUTING.md)
 
@@ -18,23 +18,22 @@ Install [CoSpark Creator](https://ourart.ai/market/start.html) 0.9.0 or a compat
 
 ~~~sh
 python .agents/skills/cospark-creator/scripts/hackathon.py list --open
-python .agents/skills/cospark-creator/scripts/hackathon.py show wsdm-cup-2027-agentic-search
+python .agents/skills/cospark-creator/scripts/hackathon.py show beachhack-season-8-2027
 ~~~
 
 Run these commands in the project with the Skill installed. Create a private folder outside the repository, complete your profile and project files and use the selected event ID for the preview.
 
 ~~~sh
 python .agents/skills/cospark-creator/scripts/hackathon.py init --out ../private/person.json
-python .agents/skills/cospark-creator/scripts/hackathon.py fill wsdm-cup-2027-agentic-search --profile ../private/person.json --project ../private/project.json --fields name email project summary
+python .agents/skills/cospark-creator/scripts/hackathon.py fill beachhack-season-8-2027 --profile ../private/person.json --project ../private/project.json --fields name email project summary
 ~~~
 
 The fill command previews by default. Only use --execute after checking the target. Review and submit the form yourself. Keep profiles outside the repository and personal information out of issues, pull requests and comments.
 
-## Within registration dates · 70
+## Within registration dates · 69
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
-| [WSDM Cup 2027 Agentic Search](https://ourart.ai/hackathons/?lang=en#event/wsdm-cup-2027-agentic-search) | Hackathon · Online | 2026-12-22 15:59 UTC | 2026-12-04 | [Listing](https://wsdm2027-cup.github.io/agenticsearch/) · [Apply](https://wsdm2027-cup.github.io/agenticsearch/#participation) |
 | [BeachHack Season 8](https://ourart.ai/hackathons/?lang=en#event/beachhack-season-8-2027) | Hackathon · In person · Chavakkad · India | 2026-12-25 | 2027-02-05 | [Listing & application](https://www.beachhack.in/) |
 | [TRAE AI Student Creativity Challenge](https://ourart.ai/hackathons/?lang=en#event/trae-campus-2026) | Hackathon · Hybrid · TBA · China | 2026-12-25 | — | [Listing & application](https://forum.trae.cn/t/topic/604504) |
 | [2026 Autumn Qiyuan AI Competition](https://ourart.ai/hackathons/?lang=en#event/qiyuan-ai-contest-autumn-2026) | Hackathon · Online | 2026-12-25 15:59 UTC | 2026-11-25 | [Listing & application](https://www.infinitensor.com/contests/autumn2026) |
@@ -271,7 +270,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Spatial Joy 2026 — Rokid Global Developer Competition](https://ourart.ai/hackathons/?lang=en#event/rokid-spatial-joy-2026) | Hackathon · Hybrid · TBA · China | — | — | [Listing & application](https://spatialjoy.rokid.com/2026) |
 | [Z·Inf 2026 Nanjing](https://ourart.ai/hackathons/?lang=en#event/zinf-2026-nanjing) | Hackathon · In person · Nanjing | — | — | [Listing](https://mp.weixin.qq.com/s/1JiR_M7D5g2Z8zaTGfgXMw) |
 
-## Closed or finished · 600
+## Closed or finished · 601
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
@@ -324,6 +323,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [GPF Hackathon 2026](https://ourart.ai/hackathons/?lang=en#event/gpf-hackathon-2026) | Hackathon · Hybrid · Multiple cities · Thailand | 2026-12-20 | — | [Listing](https://minio.contester.life/contest/gpf-hackathon-2026) |
 | [IoT Data Hackathon 2027](https://ourart.ai/hackathons/?lang=en#event/hk-iot-data-27) | Hackathon · In person · Hong Kong · China | 2026-12-20 15:59 UTC | 2027-03-20 | [Listing](https://ec.hkust.edu.hk/events/iot-data-hackathon-2027) |
 | [Quasar 5.0: 36-Hour International Hackathon](https://ourart.ai/hackathons/?lang=en#event/quasar-5-0) | Hackathon · Hybrid · Mumbai · India | 2026-12-21 18:29 UTC | 2027-01-23 | [Listing](https://unstop.com/hackathons/quasar-50-36-hour-international-hackathon-vasantdada-patil-pratishthans-college-of-engineering-and-visual-art-1772406) |
+| [WSDM Cup 2027 Agentic Search](https://ourart.ai/hackathons/?lang=en#event/wsdm-cup-2027-agentic-search) | Hackathon · Online | 2026-12-22 15:59 UTC | 2026-12-04 | [Listing](https://wsdm2027-cup.github.io/agenticsearch/) |
 | [Build your Flutter Butler with Serverpod](https://ourart.ai/hackathons/?lang=en#event/serverpod-flutter-butler) | Hackathon · Online | — | 2025-12-09 | [Listing](https://serverpod.devpost.com/) |
 | [Gemini 3 Hackathon](https://ourart.ai/hackathons/?lang=en#event/google-gemini-3) | Hackathon · Online | — | 2025-12-17 | [Listing](https://gemini3.devpost.com/) |
 | [Commit To Change: An AI Agents Hackathon](https://ourart.ai/hackathons/?lang=en#event/encode-commit-to-change) | Hackathon · Online | — | 2026-01-13 | [Listing](https://www.encodeclub.com/programmes/comet-resolution-v2-hackathon) |
