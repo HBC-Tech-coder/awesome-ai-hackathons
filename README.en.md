@@ -4,7 +4,7 @@
 
 Find hackathons, startup contests and solo founder events (OPC) in China and around the world. Select a title to open the calendar or original listing. Browse closed events for previous challenges.
 
-**826 events · 69 within registration dates · 313 online**　Snapshot 2026-12-23 00:49 UTC
+**851 events · 69 within registration dates · 334 online**　Snapshot 2026-12-23 09:12 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [Download calendar](data/events.ics) · [Calendar subscription URL](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [Suggest or correct an event](CONTRIBUTING.md)
 
@@ -110,11 +110,10 @@ The fill command previews by default. Only use --execute after checking the targ
 | --- | --- | --- | --- | --- |
 | [Swift Student Challenge 2027](https://ourart.ai/hackathons/?lang=en#event/apple-swift-student-challenge-2027) | Hackathon · Online | — | 2027-02-08 | [Listing & application](https://developer.apple.com/swift-student-challenge/) |
 
-## Check dates with the organiser · 155
+## Check dates with the organiser · 178
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
-| [Robotics’ First Exam](https://ourart.ai/hackathons/?lang=en#event/robotics-first-exam-sf-2027) | Hackathon · In person · San Francisco · USA | 2026-12-22 | 2027-01-22 | [Listing](https://roboticsfirstexam.com/) · [Apply](https://roboticsfirstexam.com/apply) |
 | [Shanghai OPC Innovation and Entrepreneurship Competition](https://ourart.ai/hackathons/?lang=en#event/shanghai-opc-2027) | OPC · Hybrid · Shanghai · China | 2027-01-10 | — | [Listing](https://www.huodongxing.com/event/7890144898100) |
 | [AI for Research &amp; Engineering — Malaysia 2027](https://ourart.ai/hackathons/?lang=en#event/ai-research-engineering-hackathon-malaysia-2027) | Hackathon · In person · Kuala Lumpur · Malaysia | 2027-01-15 | 2027-01-23 | [Listing](https://pipress.xyz/events/ai-hackathon-malaysia-2027) · [Source](https://www.eventbrite.sg/e/global-innovation-hackathon-malaysia-2027-tickets-2004275433776) |
 | [AWS Partnerships re:Imagined — Agents and Automations Hackathon](https://ourart.ai/hackathons/?lang=en#event/aws-partnerships-reimagined-agents-automations-hackathon) | Hackathon · Online | 2027-01-20 | 2026-11-18 | [Listing](https://awspartnerautomation.devpost.com/) |
@@ -128,43 +127,60 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Infineon Boss Battle in the AI Arena](https://ourart.ai/hackathons/?lang=en#event/infineon-boss-battle-ai-arena-2026) | Hackathon · Online | — | 2026-10-13 | [Listing & application](https://www.hackster.io/contests/infineon-boss-battle) · [Source](https://www.hackster.io/contests/infineon-boss-battle/rules) |
 | [The Chroma Awards · Season 2](https://ourart.ai/hackathons/?lang=en#event/chroma-awards-season-2) | Hackathon · Online | — | 2026-10-19 | [Listing](https://chromaawards.com/) · [Apply](https://submit.chromaawards.com/) · [Source](https://chromaawards.com/faq) |
 | [Google Cloud Agents for Impact](https://ourart.ai/hackathons/?lang=en#event/google-cloud-agents-for-impact-2026) | Hackathon · Hybrid · Multiple cities | — | 2026-10-20 | [Listing](https://cloud.google.com/resources/agents-for-impact-2026) |
-| [Codegeist 2026](https://ourart.ai/hackathons/?lang=en#event/gtm-737e0e335e74cc) | Hackathon · Online | — | 2026-10-27 | [Listing & application](https://codegeist2026.devpost.com/) · [Source](https://codegeist2026.devpost.com/details/dates) |
 | [GenHacks](https://ourart.ai/hackathons/?lang=en#event/genhacks-2026) | Hackathon · Online | — | 2026-11-01 | [Listing & application](https://genhacks-open.devpost.com/) |
 | [ContextCon: Remember Everything](https://ourart.ai/hackathons/?lang=en#event/gtm-0a431a9ee89c8c) | Hackathon · Online | — | 2026-11-07 | [Listing](https://www.hackerearth.com/lp/challenges/contextcon) |
 | [Open Agentic Web Challenge](https://ourart.ai/hackathons/?lang=en#event/gtm-e1f872b4de4291) | Hackathon · Online | — | 2026-11-11 | [Listing](https://cognizant-agenticweb.devpost.com/) · [Source](https://gtmhackathons.com/) |
 | [Junk Drawer Competition 2026](https://ourart.ai/hackathons/?lang=en#event/hackster-junk-drawer-competition-2026) | Hackathon · Online | — | 2026-11-16 | [Listing & application](https://www.hackster.io/contests/junkdrawer26) · [Source](https://www.hackster.io/contests/junkdrawer26/rules) |
+| [Global Perceive Drawing Challenge](https://ourart.ai/hackathons/?lang=en#event/devpost-32218) | Hackathon · Online | — | 2026-11-23 | [Listing & application](https://perceive-drawing-challenge.devpost.com/) |
 | [Creative Freedom AI Film Contest](https://ourart.ai/hackathons/?lang=en#event/qixiang-volcengine-chuangyi-wujie-ai-film-2026) | Hackathon · Online | — | 2026-11-27 | [Listing & application](https://www.qixiangai.com.cn/film) |
+| [Global Open source competition (Elite Coders Winter of Code)](https://ourart.ai/hackathons/?lang=en#event/devpost-32267) | Hackathon · Online | — | 2026-11-29 | [Listing & application](https://ecwoc.devpost.com/) |
 | [YCMA AI Creation Competition 2026–2027](https://ourart.ai/hackathons/?lang=en#event/ycma-token-burn-creation-contest-2027) | Hackathon · Online | — | 2026-11-29 | [Listing](https://www.ycma-ai.com/) |
+| [UrbanForge: Engineering Tomorrow's Cities](https://ourart.ai/hackathons/?lang=en#event/devpost-32282) | Hackathon · Online | — | 2026-12-01 | [Listing & application](https://urbanforge.devpost.com/) |
 | [Zyrelyx Global AI Hackathon](https://ourart.ai/hackathons/?lang=en#event/gtm-629f8fb906985f) | Hackathon · Online | — | 2026-12-01 | [Listing](https://zyrelyx-global-ai-hackathon.devpost.com/) · [Source](https://gtmhackathons.com/) |
 | [Innovate for Inclusion 2](https://ourart.ai/hackathons/?lang=en#event/microsoft-ey-innovate-for-inclusion-2-2027) | Hackathon · Online | — | 2026-12-03 | [Listing](https://www.improove.tech/hackathons/innovate-for-inclusion-2) |
 | [AGENTRA 2K26](https://ourart.ai/hackathons/?lang=en#event/gtm-f19e6c26780d94) | Hackathon · Online | — | 2026-12-04 | [Listing](https://agentra-2k26.devpost.com/) · [Source](https://gtmhackathons.com/) |
+| [AI for Humanity](https://ourart.ai/hackathons/?lang=en#event/devpost-32285) | Hackathon · Online | — | 2026-12-05 | [Listing & application](https://ai-for-humanity.devpost.com/) |
+| [BioDiscovery: Exploring the Science of Life](https://ourart.ai/hackathons/?lang=en#event/devpost-32334) | Hackathon · Online | — | 2026-12-05 | [Listing & application](https://biodiscovery.devpost.com/) |
+| [NeuroQuest - Exploring the Science of the Mind](https://ourart.ai/hackathons/?lang=en#event/devpost-32335) | Hackathon · Online | — | 2026-12-05 | [Listing & application](https://neuro-quest.devpost.com/) |
+| [GenomeX: Decoding the Blueprint of Life](https://ourart.ai/hackathons/?lang=en#event/devpost-32337) | Hackathon · Online | — | 2026-12-05 | [Listing & application](https://genomex.devpost.com/) |
 | [Amplify Your Ideas](https://ourart.ai/hackathons/?lang=en#event/aws-amplify-your-ideas-2027) | Hackathon · Online | — | 2026-12-07 | [Listing](https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas-competition) |
+| [ConstructEd 2026](https://ourart.ai/hackathons/?lang=en#event/devpost-32228) | Hackathon · Online | — | 2026-12-08 | [Listing & application](https://constructed-2026.devpost.com/) |
 | [CSAI RESEARCH &#124; WINTER 26](https://ourart.ai/hackathons/?lang=en#event/devpost-32350) | Hackathon · Online | — | 2026-12-08 | [Listing & application](https://csai-research-winter-26.devpost.com/) |
 | [HackTheFashion Global 2026](https://ourart.ai/hackathons/?lang=en#event/hackthefashion-global-2026) | Hackathon · Online | — | 2026-12-08 | [Listing & application](https://hackthefashion-global-26.devpost.com/) · [Source](https://hackthefashion-global-26.devpost.com/details/dates) |
+| [AI in Finance: Investing &amp; Financial Decisions](https://ourart.ai/hackathons/?lang=en#event/devpost-32343) | Hackathon · Online | — | 2026-12-10 | [Listing & application](https://ai-in-finance-investing.devpost.com/) |
 | [Computational Science Challenge](https://ourart.ai/hackathons/?lang=en#event/devpost-32369) | Hackathon · Online | — | 2026-12-10 | [Listing & application](https://computational-science.devpost.com/) |
 | [Future Materials](https://ourart.ai/hackathons/?lang=en#event/devpost-32370) | Hackathon · Online | — | 2026-12-10 | [Listing & application](https://future-materials.devpost.com/) |
 | [Smart Infrastructure](https://ourart.ai/hackathons/?lang=en#event/devpost-32372) | Hackathon · Online | — | 2026-12-10 | [Listing & application](https://smart-infrastructure.devpost.com/) |
+| [NeuroAI Hackathon](https://ourart.ai/hackathons/?lang=en#event/devpost-32274) | Hackathon · Online | — | 2026-12-13 | [Listing & application](https://neuroai-hackathon.devpost.com/) |
 | [Bytex Open-Source Trading Engine Hackathon](https://ourart.ai/hackathons/?lang=en#event/bytex-trading-engine-hackathon-2027) | Hackathon · Online | — | 2026-12-16 | [Listing & application](https://dorahacks.io/hackathon/bytex-trading-engine/detail) |
 | [Night Shift](https://ourart.ai/hackathons/?lang=en#event/wemakedevs-night-shift-hackathon-2026) | Hackathon · Online | — | 2026-12-17 | [Listing & application](https://www.wemakedevs.org/hackathons/nightshift) |
 | [Nebius AI Builder Hackathon](https://ourart.ai/hackathons/?lang=en#event/nebius-ai-builder-hackathon-2027) | Hackathon · Online | — | 2026-12-18 | [Listing & application](https://nebiusaibuilderhackathon.devpost.com/) · [Source](https://nebiusaibuilderhackathon.devpost.com/details/dates) |
+| [Global FinTech Innovation Challenge 2026](https://ourart.ai/hackathons/?lang=en#event/devpost-32284) | Hackathon · Online | — | 2026-12-20 | [Listing & application](https://global-fintech-2026.devpost.com/) |
 | [Global Mathematical Modeling &amp; Innovation Challenge](https://ourart.ai/hackathons/?lang=en#event/devpost-32355) | Hackathon · Online | — | 2026-12-20 | [Listing & application](https://gil-math-modeling.devpost.com/) |
 | [AQX Sports Analytics Data Bowl 5.0](https://ourart.ai/hackathons/?lang=en#event/devpost-32430) | Hackathon · Online | — | 2026-12-20 | [Listing & application](https://aqxanalyticsfive.devpost.com/) |
 | [CiV Advent Mini-CTF Week](https://ourart.ai/hackathons/?lang=en#event/devpost-32435) | Hackathon · Online | — | 2026-12-20 | [Listing & application](https://civ-advent-mini-ctf-week.devpost.com/) |
 | [ForgeHacks December 2026](https://ourart.ai/hackathons/?lang=en#event/forgehacks-december-2026) | Hackathon · Online | — | 2026-12-20 | [Listing & application](https://forgehacks-december-2026.devpost.com/) · [Source](https://forgehacks-december-2026.devpost.com/details/dates) |
 | [checkpoint x lineage — unfinished business](https://ourart.ai/hackathons/?lang=en#event/devpost-32395) | Hackathon · Online | — | 2026-12-21 | [Listing & application](https://checkpoint-x-lineage.devpost.com/) |
 | [Agora Edtech Sprint (HCM)](https://ourart.ai/hackathons/?lang=en#event/devpost-32387) | Hackathon · In person · TBA · Vietnam | — | 2026-12-22 | [Listing & application](https://agora-edtech-sprint-hcm.devpost.com/) |
+| [CodeStorm Karachi - Hack Day 2026](https://ourart.ai/hackathons/?lang=en#event/devpost-32408) | Hackathon · In person · TBA · Saylani IT Training | — | 2026-12-22 | [Listing & application](https://codestorm-karachi-hack-day.devpost.com/) |
+| [12 days of AI](https://ourart.ai/hackathons/?lang=en#event/devpost-32296) | Hackathon · Online | — | 2026-12-25 | [Listing & application](https://12-days-of-ai.devpost.com/) |
 | [ETHChiangmai &amp; Longevity Hackathon 2026](https://ourart.ai/hackathons/?lang=en#event/ethchiangmai-longevity-hackathon-2026) | Hackathon · In person · Chiang Mai · Thailand | — | 2026-12-26 | [Listing & application](https://chiangmai.devfolio.co/) |
 | [Godawari Hacks 2.0](https://ourart.ai/hackathons/?lang=en#event/hc-79e9fd17a7c2b6) | Hackathon · In person · Itahari · Nepal | — | 2026-12-26 | [Listing](https://hack.godawari.edu.np/) · [Source](https://hackathons.hackclub.com/) |
 | [Arduino UNO Q Build Challenge](https://ourart.ai/hackathons/?lang=en#event/arduino-uno-q-embedder-build-challenge-2026) | Hackathon · Online | — | 2026-12-28 | [Listing](https://embedder.com/uno-q-challenge) |
 | [Slapjam #4](https://ourart.ai/hackathons/?lang=en#event/slapjam-4-2026) | Hackathon · Online | — | 2026-12-29 | [Listing](https://slapjam.ai/) · [Apply](https://itch.io/jam/slapjam-ai-4) |
+| [JanHacksTM 2027](https://ourart.ai/hackathons/?lang=en#event/devpost-32209) | Hackathon · Online | — | 2027-01-01 | [Listing & application](https://janhacks-2027.devpost.com/) |
+| [MOROCCO DEV CHALLENGE 2027](https://ourart.ai/hackathons/?lang=en#event/devpost-32277) | Hackathon · Online | — | 2027-01-01 | [Listing & application](https://morocco-dev-challenge-2027.devpost.com/) |
+| [Interloop AI Hackathon](https://ourart.ai/hackathons/?lang=en#event/devpost-32320) | Hackathon · In person · TBA · Gurugram, Delhi NCR (Exact Venue TBA) | — | 2027-01-01 | [Listing & application](https://interloop-ai-hackathon.devpost.com/) |
 | [MACHINE AGE: The 90-Day Global AI Challenge](https://ourart.ai/hackathons/?lang=en#event/machine-age-global-ai-challenge-2027) | Hackathon · Online | — | 2027-01-01 | [Listing & application](https://machineage.devpost.com/) |
 | [The First Hackathon](https://ourart.ai/hackathons/?lang=en#event/the-first-hackathon-nanjing-2027) | Hackathon · In person · Nanjing · China | — | 2027-01-01 | [Listing & application](https://lianpu.com/event/the-first-hackathon) |
 | [Tripothon S1.5 Game Jam: Chapter Zero](https://ourart.ai/hackathons/?lang=en#event/tripothon-s1-5-chapter-zero-2027) | Hackathon · Online | — | 2027-01-01 | [Listing](https://itch.io/jam/tripo-game-jam-chapter-zero) · [Apply](https://studio.tripo3d.ai/event/gamejam-2027) |
+| [FrostByte](https://ourart.ai/hackathons/?lang=en#event/devpost-32308) | Hackathon · Online | — | 2027-01-02 | [Listing & application](https://frost-byte.devpost.com/) |
 | [QTigerTraceX](https://ourart.ai/hackathons/?lang=en#event/devpost-32411) | Hackathon · In person · TBA · Chennai- tamilnadu | — | 2027-01-02 | [Listing & application](https://qtigertracex.devpost.com/) |
 | [Interlake Programming Club 2026 Winter Hackathon](https://ourart.ai/hackathons/?lang=en#event/devpost-32418) | Hackathon · In person · TBA · Interlake High School | — | 2027-01-02 | [Listing & application](https://ipc-26-winter-hackathon.devpost.com/) |
 | [FROSTBYTE 2027 Healthcare AI Hackathon](https://ourart.ai/hackathons/?lang=en#event/frostbyte-healthcare-ai-hackathon-2027) | Hackathon · Online | — | 2027-01-02 | [Listing](https://www.frostbytehacks.org/) · [Apply](https://www.frostbytehacks.org/#join) |
 | [Data for Good Work](https://ourart.ai/hackathons/?lang=en#event/clickhouse-good-work-hackathon-2027) | Hackathon · Online | — | 2027-01-04 | [Listing & application](https://globalhackathon.clickhouse.com/) |
 | [Agentic AI Hackathon 3.0](https://ourart.ai/hackathons/?lang=en#event/agentic-ai-hackathon-3-aws-builder-loft-sf-2027) | Hackathon · In person · San Francisco · United States | — | 2027-01-08 | [Listing](https://builder.aws.com/content/3JmucEOSZ51PQGX413wRKwij7UK/agentic-ai-hackathon-30-build-the-next-generation-of-ai-agents) · [Apply](https://builder.aws.com/connect/event/8dd4d5ae-5895-3597-bd23-3afe277081f5) |
+| [NUS FinTech Summit 2027](https://ourart.ai/hackathons/?lang=en#event/devpost-32340) | Hackathon · Online | — | 2027-01-08 | [Listing & application](https://nus-fintech-summit-2027.devpost.com/) |
 | [DeFy'27](https://ourart.ai/hackathons/?lang=en#event/devpost-32346) | Hackathon · In person · TBA · VIT Chennai | — | 2027-01-08 | [Listing & application](https://defy-27.devpost.com/) |
 | [LyfeHacks 2027](https://ourart.ai/hackathons/?lang=en#event/devpost-32347) | Hackathon · Online | — | 2027-01-08 | [Listing & application](https://lyfehacks.devpost.com/) |
 | [checkpoint 1 — games for good](https://ourart.ai/hackathons/?lang=en#event/hc-1e7f9be1902e21) | Hackathon · Online | — | 2027-01-08 | [Listing](https://checkpointhacks.org/) · [Source](https://hackathons.hackclub.com/) |
@@ -209,11 +225,14 @@ The fill command previews by default. Only use --execute after checking the targ
 | [T-Spark Youth AI Hackathon, Greater Bay Area](https://ourart.ai/hackathons/?lang=en#event/t-spark-youth-ai-agent-hackathon-shenzhen-2027) | Hackathon · Hybrid · Shenzhen · China | — | 2027-01-23 | [Listing](https://luma.com/ym7gxt0e) |
 | [SearchHack 2.0](https://ourart.ai/hackathons/?lang=en#event/searchhack-2-0-2027) | Hackathon · In person · San Francisco · United States | — | 2027-01-24 | [Listing](https://luma.com/telem-prtl) |
 | [DeveloperWeek 2027 Hackathon](https://ourart.ai/hackathons/?lang=en#event/developerweek-2027-hackathon) | Hackathon · Hybrid · Santa Clara · United States | — | 2027-01-25 | [Listing & application](https://developerweek-2027-hackathon.devpost.com/) |
+| [SunnyHacks Jan 2027](https://ourart.ai/hackathons/?lang=en#event/devpost-32213) | Hackathon · Online | — | 2027-01-25 | [Listing & application](https://sunnyhacks-jan-2027.devpost.com/) |
 | [Larpable Pitch Competition](https://ourart.ai/hackathons/?lang=en#event/devpost-32444) | Hackathon · Online | — | 2027-01-25 | [Listing & application](https://larpable-pitch-competition.devpost.com/) |
 | [ShipIt Hackathon 2027](https://ourart.ai/hackathons/?lang=en#event/shipit-hackathon-dalian-2027) | Hackathon · In person · Dalian · China | — | 2027-01-25 | [Listing](https://www.shipit.cn/) |
 | [GNEC Hackathon 2027 Winter](https://ourart.ai/hackathons/?lang=en#event/gnec-hackathon-2027-winter) | Hackathon · Online | — | 2027-01-26 | [Listing & application](https://gnec-hackathon-2027-winter.devpost.com/) |
+| [Launchly Project Sprint](https://ourart.ai/hackathons/?lang=en#event/devpost-32166) | Hackathon · Online | — | 2027-01-27 | [Listing & application](https://launchlyapp.devpost.com/) |
 | [Hong Kong Techathon+ 11th Edition](https://ourart.ai/hackathons/?lang=en#event/hktechathon-11) | Hackathon · In person · Hong Kong · China | — | 2027-01-28 | [Listing](https://www.hktechathon.com/) |
 | [CMBB Biotech Bridge Hackathon 2027](https://ourart.ai/hackathons/?lang=en#event/cmbb-biotech-bridge-hackathon-2027) | Hackathon · In person · Boca Raton · United States | — | 2027-01-29 | [Listing](https://www.fau.edu/science/research/cmbb/hackathon/index.php) |
+| [hack55](https://ourart.ai/hackathons/?lang=en#event/devpost-32297) | Hackathon · Online | — | 2027-01-29 | [Listing & application](https://hack55.devpost.com/) |
 | [Build for Illinois 2027](https://ourart.ai/hackathons/?lang=en#event/devpost-32397) | Hackathon · In person · TBA · iSchool Hub, 4th Floor | — | 2027-01-29 | [Listing & application](https://build-for-illinois-2027.devpost.com/) |
 | [Agents &amp; APIs Hackathon SF — Postman × Claude](https://ourart.ai/hackathons/?lang=en#event/postman-anthropic-agents-apis-hackathon-sf-2027) | Hackathon · In person · San Francisco · United States | — | 2027-01-29 | [Listing](https://luma.com/anthropic-postman-SF-hackathon) |
 | [Speed Demon II: Golden Gate Grand Prix](https://ourart.ai/hackathons/?lang=en#event/speed-demon-ii-golden-gate-2027) | Hackathon · Online | — | 2027-01-29 | [Listing](https://speeddemon.dev/2027/) |
@@ -225,6 +244,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [VisionHacks](https://ourart.ai/hackathons/?lang=en#event/visionhacks-2026) | Hackathon · In person · Oakville · Canada | — | 2027-01-30 | [Listing](https://www.visionhacks.com/) |
 | [Africa Digital ID Hackathon 2027](https://ourart.ai/hackathons/?lang=en#event/devpost-32414) | Hackathon · In person · TBA · Kigali Rwanda | — | 2027-01-31 | [Listing & application](https://africadigitalidhackathon2027.devpost.com/) |
 | [HackTitan 2027](https://ourart.ai/hackathons/?lang=en#event/hacktitan-2027) | Hackathon · Online | — | 2027-02-02 | [Listing & application](https://hacktitan.devpost.com/) |
+| [BurHacks - AI For The Little Things](https://ourart.ai/hackathons/?lang=en#event/devpost-32255) | Hackathon · Online | — | 2027-02-05 | [Listing & application](https://burhacks.devpost.com/) |
 | [Global Hack Week: Agents](https://ourart.ai/hackathons/?lang=en#event/mlh-ghw-agents-2027) | Hackathon · Online | — | 2027-02-05 | [Listing & application](https://ghw.mlh.io/events/agents) |
 | [Columbia DevFest 2027](https://ourart.ai/hackathons/?lang=en#event/columbia-devfest-2027) | Hackathon · In person · New York · United States | — | 2027-02-06 | [Listing](https://columbia-devfest-2027.devpost.com/) · [Source](https://devpost.com/c/artificial-intelligence) |
 | [SpartaHack 12](https://ourart.ai/hackathons/?lang=en#event/spartahack-12) | Hackathon · In person · East Lansing · United States | — | 2027-02-06 | [Listing & application](https://www.spartahack.com/) |
@@ -238,6 +258,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [ATM: Agents, Trust &amp; Money Toronto 2.0](https://ourart.ai/hackathons/?lang=en#event/atm-toronto-2-0-2027) | Hackathon · In person · Toronto · Canada | — | 2027-02-21 | [Listing](https://atmhackathon.devpost.com/) · [Source](https://devpost.com/c/blockchain) |
 | [ForgeHacks 2027](https://ourart.ai/hackathons/?lang=en#event/forgehacks-2027) | Hackathon · In person · Vancouver · Canada | — | 2027-02-26 | [Listing](https://forgehacks-biztech.devpost.com/) |
 | [EEE Robotics Innovation Hackathon 2026](https://ourart.ai/hackathons/?lang=en#event/ntu-eee-robotics-innovation-hackathon-2026) | Hackathon · In person · Singapore · Singapore | — | 2027-02-26 | [Listing](https://event.ntu.edu.sg/document/a369291b-5530-4844-a22d-7530cb5d4cba) |
+| [LancerHacks X](https://ourart.ai/hackathons/?lang=en#event/devpost-32290) | Hackathon · In person · Mountain View · CA, USA | — | 2027-02-27 | [Listing & application](https://lancerhacks-x-32290.devpost.com/) |
 | [Duke SCAI Ideathon 2027](https://ourart.ai/hackathons/?lang=en#event/duke-scai-ideathon-2027) | Hackathon · In person · Durham | — | 2027-02-27 | [Listing](https://sites.duke.edu/scai/hackathon/) |
 | [Hack-Nation 8th Global AI Hackathon](https://ourart.ai/hackathons/?lang=en#event/hack-nation-8th-global-ai-hackathon-2027) | Hackathon · Hybrid · Multiple cities · Worldwide | — | 2027-02-27 | [Listing & application](https://luma.com/9j6zoc6n) |
 | [Pakistan Hardware Hack 27](https://ourart.ai/hackathons/?lang=en#event/hc-de29a754043f3b) | Hackathon · In person · Lahore · Pakistan | — | 2027-02-27 | [Listing](https://teenhacks.org/) · [Source](https://hackathons.hackclub.com/) |
@@ -251,7 +272,9 @@ The fill command previews by default. Only use --execute after checking the targ
 | [European AI Intelligence Hackathon](https://ourart.ai/hackathons/?lang=en#event/edth-ai-intelligence-belgrade-2027) | Hackathon · In person · Belgrade · Serbia | — | 2027-03-19 | [Listing & application](https://events.eurodefense.tech/ai-intelligence-2027) |
 | [checkpoint journeys — hanoi](https://ourart.ai/hackathons/?lang=en#event/hc-22779359b3d61f) | Hackathon · In person · Hanoi · Vietnam | — | 2027-03-20 | [Listing](https://hanoi.checkpointhacks.org/) · [Source](https://hackathons.hackclub.com/) |
 | [UK Drone Autonomy Challenge 2027](https://ourart.ai/hackathons/?lang=en#event/uk-drone-autonomy-challenge-london-2027) | Hackathon · In person · London · United Kingdom | — | 2027-04-03 | [Listing](https://www.ukdac.com/) |
+| [Knightlytics](https://ourart.ai/hackathons/?lang=en#event/devpost-32149) | Hackathon · Online | — | 2027-04-09 | [Listing & application](https://knightlytics.devpost.com/) |
 | [SourceHacks V2](https://ourart.ai/hackathons/?lang=en#event/devpost-32447) | Hackathon · Online | — | 2027-04-09 | [Listing & application](https://sourcehacksv2.devpost.com/) |
+| [Build305](https://ourart.ai/hackathons/?lang=en#event/devpost-32273) | Hackathon · In person · TBA · Venue TBA - Miami, FL | — | 2027-04-10 | [Listing & application](https://build305.devpost.com/) |
 | [Telos Hacks](https://ourart.ai/hackathons/?lang=en#event/hc-4ceaddb2cce335) | Hackathon · In person · San Francisco Bay Area · US | — | 2027-04-17 | [Listing](https://hack.telost.org/) · [Source](https://hackathons.hackclub.com/) |
 | [BearHacks 2027](https://ourart.ai/hackathons/?lang=en#event/bearhacks-2027) | Hackathon · In person · Mississauga · Canada | — | 2027-04-23 | [Listing & application](https://bearhacks2027.devpost.com/) · [Source](https://www.bearhacks.com/) |
 | [BR41N.IO Designers’ Hackathon 2027](https://ourart.ai/hackathons/?lang=en#event/br41n-io-hackathon-2027) | Hackathon · Hybrid · Multiple cities · Worldwide | — | 2027-04-24 | [Listing & application](https://www.gtec.at/hackathon/2027-spring-school/) |
@@ -270,7 +293,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Spatial Joy 2026 — Rokid Global Developer Competition](https://ourart.ai/hackathons/?lang=en#event/rokid-spatial-joy-2026) | Hackathon · Hybrid · TBA · China | — | — | [Listing & application](https://spatialjoy.rokid.com/2026) |
 | [Z·Inf 2026 Nanjing](https://ourart.ai/hackathons/?lang=en#event/zinf-2026-nanjing) | Hackathon · In person · Nanjing | — | — | [Listing](https://mp.weixin.qq.com/s/1JiR_M7D5g2Z8zaTGfgXMw) |
 
-## Closed or finished · 601
+## Closed or finished · 603
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
@@ -323,6 +346,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [GPF Hackathon 2026](https://ourart.ai/hackathons/?lang=en#event/gpf-hackathon-2026) | Hackathon · Hybrid · Multiple cities · Thailand | 2026-12-20 | — | [Listing](https://minio.contester.life/contest/gpf-hackathon-2026) |
 | [IoT Data Hackathon 2027](https://ourart.ai/hackathons/?lang=en#event/hk-iot-data-27) | Hackathon · In person · Hong Kong · China | 2026-12-20 15:59 UTC | 2027-03-20 | [Listing](https://ec.hkust.edu.hk/events/iot-data-hackathon-2027) |
 | [Quasar 5.0: 36-Hour International Hackathon](https://ourart.ai/hackathons/?lang=en#event/quasar-5-0) | Hackathon · Hybrid · Mumbai · India | 2026-12-21 18:29 UTC | 2027-01-23 | [Listing](https://unstop.com/hackathons/quasar-50-36-hour-international-hackathon-vasantdada-patil-pratishthans-college-of-engineering-and-visual-art-1772406) |
+| [Robotics’ First Exam](https://ourart.ai/hackathons/?lang=en#event/robotics-first-exam-sf-2027) | Hackathon · In person · San Francisco · USA | 2026-12-22 | 2027-01-22 | [Listing](https://roboticsfirstexam.com/) |
 | [WSDM Cup 2027 Agentic Search](https://ourart.ai/hackathons/?lang=en#event/wsdm-cup-2027-agentic-search) | Hackathon · Online | 2026-12-22 15:59 UTC | 2026-12-04 | [Listing](https://wsdm2027-cup.github.io/agenticsearch/) |
 | [Build your Flutter Butler with Serverpod](https://ourart.ai/hackathons/?lang=en#event/serverpod-flutter-butler) | Hackathon · Online | — | 2025-12-09 | [Listing](https://serverpod.devpost.com/) |
 | [Gemini 3 Hackathon](https://ourart.ai/hackathons/?lang=en#event/google-gemini-3) | Hackathon · Online | — | 2025-12-17 | [Listing](https://gemini3.devpost.com/) |
@@ -481,6 +505,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Meta Global AI Developer Hackathon](https://ourart.ai/hackathons/?lang=en#event/meta-global-ai-developer-hackathon) | Hackathon · Online | — | 2026-10-26 | [Listing](https://dev.meta.ai/events/global-hackathon) |
 | [Symfony AI &amp; MCP Hackathon 2026](https://ourart.ai/hackathons/?lang=en#event/symfony-ai-mcp-hackathon-2026) | Hackathon · Online | — | 2026-10-26 | [Listing](https://symfony.com/hackathon) |
 | [Agent-Native Hackathon](https://ourart.ai/hackathons/?lang=en#event/agent-native-hackathon-builderio-2026) | Hackathon · Online | — | 2026-10-27 | [Listing](https://www.builder.io/hackathon) |
+| [Codegeist 2026](https://ourart.ai/hackathons/?lang=en#event/gtm-737e0e335e74cc) | Hackathon · Online | — | 2026-10-27 | [Listing](https://codegeist2026.devpost.com/) · [Source](https://codegeist2026.devpost.com/details/dates) |
 | [Hacker House Goa 2026](https://ourart.ai/hackathons/?lang=en#event/hacker-house-goa-2026) | Hackathon · In person · Goa | — | 2026-10-28 | [Listing](https://hacker-house-goa-2026.devfolio.co/) |
 | [ODSC × Nebius Hackathon 2026](https://ourart.ai/hackathons/?lang=en#event/odsc-nebius-hackathon-2026) | Hackathon · Online | — | 2026-10-28 | [Listing](https://hackathon.odsc.ai/event) |
 | [NextGen Hackathon 2026 at Shetty Institute of Technology](https://ourart.ai/hackathons/?lang=en#event/nextgen-hackathon-2026) | Hackathon · In person · Kalaburagi | — | 2026-10-29 | [Listing](https://www.t-hub.co/nextgen-hackathon-aic-t-hub-x-shetty-institute-of-technology) |
