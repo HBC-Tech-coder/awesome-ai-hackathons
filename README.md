@@ -4,7 +4,7 @@
 
 从国内外黑客松、创业比赛和一人公司（OPC）活动里挑一场。点赛事名看日历详情或主办方原页。想研究往届赛题，可以直接翻到已截止或已结束的活动。
 
-**851 场活动 · 69 场在报名期 · 334 场线上**　快照 2026-12-23 09:12 UTC
+**851 场活动 · 69 场在报名期 · 334 场线上**　快照 2026-12-23 20:15 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [下载日历](data/events.ics) · [订阅地址](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [推荐赛事或纠错](CONTRIBUTING.md)
 
@@ -110,7 +110,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill beachhack-season
 | --- | --- | --- | --- | --- |
 | [苹果 Swift 学生挑战赛 2027](https://ourart.ai/hackathons/#event/apple-swift-student-challenge-2027) | 黑客松 · 线上 | — | 2027-02-08 | [公告与报名](https://developer.apple.com/swift-student-challenge/) |
 
-## 请核对报名时间 · 178
+## 请核对报名时间 · 177
 
 | 赛事 | 类型与地点 | 报名截止 | 开赛 | 入口 |
 | --- | --- | --- | --- | --- |
@@ -153,7 +153,6 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill beachhack-season
 | [Smart Infrastructure](https://ourart.ai/hackathons/#event/devpost-32372) | 黑客松 · 线上 | — | 2026-12-10 | [公告与报名](https://smart-infrastructure.devpost.com/) |
 | [NeuroAI Hackathon](https://ourart.ai/hackathons/#event/devpost-32274) | 黑客松 · 线上 | — | 2026-12-13 | [公告与报名](https://neuroai-hackathon.devpost.com/) |
 | [Bytex 开源交易引擎黑客松](https://ourart.ai/hackathons/#event/bytex-trading-engine-hackathon-2027) | 黑客松 · 线上 | — | 2026-12-16 | [公告与报名](https://dorahacks.io/hackathon/bytex-trading-engine/detail) |
-| [Night Shift](https://ourart.ai/hackathons/#event/wemakedevs-night-shift-hackathon-2026) | 黑客松 · 线上 | — | 2026-12-17 | [公告与报名](https://www.wemakedevs.org/hackathons/nightshift) |
 | [Nebius AI Builder 黑客松](https://ourart.ai/hackathons/#event/nebius-ai-builder-hackathon-2027) | 黑客松 · 线上 | — | 2026-12-18 | [公告与报名](https://nebiusaibuilderhackathon.devpost.com/) · [来源](https://nebiusaibuilderhackathon.devpost.com/details/dates) |
 | [Global FinTech Innovation Challenge 2026](https://ourart.ai/hackathons/#event/devpost-32284) | 黑客松 · 线上 | — | 2026-12-20 | [公告与报名](https://global-fintech-2026.devpost.com/) |
 | [Global Mathematical Modeling &amp; Innovation Challenge](https://ourart.ai/hackathons/#event/devpost-32355) | 黑客松 · 线上 | — | 2026-12-20 | [公告与报名](https://gil-math-modeling.devpost.com/) |
@@ -293,7 +292,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill beachhack-season
 | [Spatial Joy 2026 · Rokid 全球开发大赛](https://ourart.ai/hackathons/#event/rokid-spatial-joy-2026) | 黑客松 · 混合 · 待公布 · 中国 | — | — | [公告与报名](https://spatialjoy.rokid.com/2026) |
 | [Z·Inf 2026 全国黑客松南京站](https://ourart.ai/hackathons/#event/zinf-2026-nanjing) | 黑客松 · 线下 · 南京 | — | — | [公告](https://mp.weixin.qq.com/s/1JiR_M7D5g2Z8zaTGfgXMw) |
 
-## 已截止或已结束 · 603
+## 已截止或已结束 · 604
 
 | 赛事 | 类型与地点 | 报名截止 | 开赛 | 入口 |
 | --- | --- | --- | --- | --- |
@@ -791,6 +790,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill beachhack-season
 | [Machine Learning for Microscopy Hackathon 3](https://ourart.ai/hackathons/#event/ml-microscopy-hackathon-3-2026) | 黑客松 · 混合 · 待公布 | — | 2026-12-15 | [公告](https://kaliningroup.github.io/mic_hackathon_3/) |
 | [AI 入企黑客松 · 永联实业专场](https://ourart.ai/hackathons/#event/suzhou-yonglian-ai) | 黑客松 · 线下 · 张家港 · 中国 | — | 2026-12-16 | [公告](https://apply.orionsheep.com/yl/) |
 | [Winter Hacks 印度学生线上黑客松](https://ourart.ai/hackathons/#event/aws-wemakedevs-winter-hacks-2026) | 黑客松 · 线上 | — | 2026-12-17 | [公告](https://www.wemakedevs.org/aws/winter) |
+| [Night Shift](https://ourart.ai/hackathons/#event/wemakedevs-night-shift-hackathon-2026) | 黑客松 · 线上 | — | 2026-12-17 | [公告](https://www.wemakedevs.org/hackathons/nightshift) |
 | [AgentVerse Winterhack 圣诞版 AI 智能体黑客松](https://ourart.ai/hackathons/#event/agentverse-winterhack-2026) | 黑客松 · 线下 · 旧金山 | — | 2026-12-18 | [公告](https://luma.com/finch-yeg0) |
 | [BayHack 2026 大湾区黑客松](https://ourart.ai/hackathons/#event/bayhack-foshan-2026) | 黑客松 · 线下 · 佛山 · 中国 | — | 2026-12-18 | [公告](https://bayhack.cn/) |
 | [HackFlows S1 · 青岛纺织谷](https://ourart.ai/hackathons/#event/hackflows-s1) | 黑客松 · 线下 · 青岛 · 中国 | — | 2026-12-18 | [公告](https://hackflows.cn/zh-CN) |

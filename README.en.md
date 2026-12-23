@@ -4,7 +4,7 @@
 
 Find hackathons, startup contests and solo founder events (OPC) in China and around the world. Select a title to open the calendar or original listing. Browse closed events for previous challenges.
 
-**851 events · 69 within registration dates · 334 online**　Snapshot 2026-12-23 09:12 UTC
+**851 events · 69 within registration dates · 334 online**　Snapshot 2026-12-23 20:15 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [Download calendar](data/events.ics) · [Calendar subscription URL](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [Suggest or correct an event](CONTRIBUTING.md)
 
@@ -110,7 +110,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | --- | --- | --- | --- | --- |
 | [Swift Student Challenge 2027](https://ourart.ai/hackathons/?lang=en#event/apple-swift-student-challenge-2027) | Hackathon · Online | — | 2027-02-08 | [Listing & application](https://developer.apple.com/swift-student-challenge/) |
 
-## Check dates with the organiser · 178
+## Check dates with the organiser · 177
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
@@ -153,7 +153,6 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Smart Infrastructure](https://ourart.ai/hackathons/?lang=en#event/devpost-32372) | Hackathon · Online | — | 2026-12-10 | [Listing & application](https://smart-infrastructure.devpost.com/) |
 | [NeuroAI Hackathon](https://ourart.ai/hackathons/?lang=en#event/devpost-32274) | Hackathon · Online | — | 2026-12-13 | [Listing & application](https://neuroai-hackathon.devpost.com/) |
 | [Bytex Open-Source Trading Engine Hackathon](https://ourart.ai/hackathons/?lang=en#event/bytex-trading-engine-hackathon-2027) | Hackathon · Online | — | 2026-12-16 | [Listing & application](https://dorahacks.io/hackathon/bytex-trading-engine/detail) |
-| [Night Shift](https://ourart.ai/hackathons/?lang=en#event/wemakedevs-night-shift-hackathon-2026) | Hackathon · Online | — | 2026-12-17 | [Listing & application](https://www.wemakedevs.org/hackathons/nightshift) |
 | [Nebius AI Builder Hackathon](https://ourart.ai/hackathons/?lang=en#event/nebius-ai-builder-hackathon-2027) | Hackathon · Online | — | 2026-12-18 | [Listing & application](https://nebiusaibuilderhackathon.devpost.com/) · [Source](https://nebiusaibuilderhackathon.devpost.com/details/dates) |
 | [Global FinTech Innovation Challenge 2026](https://ourart.ai/hackathons/?lang=en#event/devpost-32284) | Hackathon · Online | — | 2026-12-20 | [Listing & application](https://global-fintech-2026.devpost.com/) |
 | [Global Mathematical Modeling &amp; Innovation Challenge](https://ourart.ai/hackathons/?lang=en#event/devpost-32355) | Hackathon · Online | — | 2026-12-20 | [Listing & application](https://gil-math-modeling.devpost.com/) |
@@ -293,7 +292,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Spatial Joy 2026 — Rokid Global Developer Competition](https://ourart.ai/hackathons/?lang=en#event/rokid-spatial-joy-2026) | Hackathon · Hybrid · TBA · China | — | — | [Listing & application](https://spatialjoy.rokid.com/2026) |
 | [Z·Inf 2026 Nanjing](https://ourart.ai/hackathons/?lang=en#event/zinf-2026-nanjing) | Hackathon · In person · Nanjing | — | — | [Listing](https://mp.weixin.qq.com/s/1JiR_M7D5g2Z8zaTGfgXMw) |
 
-## Closed or finished · 603
+## Closed or finished · 604
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
@@ -791,6 +790,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Machine Learning for Microscopy Hackathon 3](https://ourart.ai/hackathons/?lang=en#event/ml-microscopy-hackathon-3-2026) | Hackathon · Hybrid · TBA | — | 2026-12-15 | [Listing](https://kaliningroup.github.io/mic_hackathon_3/) |
 | [AI for Business Hackathon · Yonglian](https://ourart.ai/hackathons/?lang=en#event/suzhou-yonglian-ai) | Hackathon · In person · Zhangjiagang · China | — | 2026-12-16 | [Listing](https://apply.orionsheep.com/yl/) |
 | [Winter Hacks](https://ourart.ai/hackathons/?lang=en#event/aws-wemakedevs-winter-hacks-2026) | Hackathon · Online | — | 2026-12-17 | [Listing](https://www.wemakedevs.org/aws/winter) |
+| [Night Shift](https://ourart.ai/hackathons/?lang=en#event/wemakedevs-night-shift-hackathon-2026) | Hackathon · Online | — | 2026-12-17 | [Listing](https://www.wemakedevs.org/hackathons/nightshift) |
 | [AgentVerse Winterhack (Christmas Edition)](https://ourart.ai/hackathons/?lang=en#event/agentverse-winterhack-2026) | Hackathon · In person · San Francisco | — | 2026-12-18 | [Listing](https://luma.com/finch-yeg0) |
 | [BayHack 2026: Greater Bay Area Hackathon](https://ourart.ai/hackathons/?lang=en#event/bayhack-foshan-2026) | Hackathon · In person · Foshan · China | — | 2026-12-18 | [Listing](https://bayhack.cn/) |
 | [HackFlows S1 · Qingdao Textile Valley](https://ourart.ai/hackathons/?lang=en#event/hackflows-s1) | Hackathon · In person · Qingdao · China | — | 2026-12-18 | [Listing](https://hackflows.cn/zh-CN) |
