@@ -4,7 +4,7 @@
 
 从国内外黑客松、创业比赛和一人公司（OPC）活动里挑一场。点赛事名看日历详情或主办方原页。想研究往届赛题，可以直接翻到已截止或已结束的活动。
 
-**851 场活动 · 69 场在报名期 · 334 场线上**　快照 2026-12-23 20:15 UTC
+**853 场活动 · 69 场在报名期 · 335 场线上**　快照 2026-12-24 00:56 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [下载日历](data/events.ics) · [订阅地址](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [推荐赛事或纠错](CONTRIBUTING.md)
 
@@ -110,7 +110,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill beachhack-season
 | --- | --- | --- | --- | --- |
 | [苹果 Swift 学生挑战赛 2027](https://ourart.ai/hackathons/#event/apple-swift-student-challenge-2027) | 黑客松 · 线上 | — | 2027-02-08 | [公告与报名](https://developer.apple.com/swift-student-challenge/) |
 
-## 请核对报名时间 · 177
+## 请核对报名时间 · 179
 
 | 赛事 | 类型与地点 | 报名截止 | 开赛 | 入口 |
 | --- | --- | --- | --- | --- |
@@ -233,6 +233,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill beachhack-season
 | [CMBB Biotech Bridge 2027 生物技术黑客松](https://ourart.ai/hackathons/#event/cmbb-biotech-bridge-hackathon-2027) | 黑客松 · 线下 · 博卡拉顿 · 美国 | — | 2027-01-29 | [公告](https://www.fau.edu/science/research/cmbb/hackathon/index.php) |
 | [hack55](https://ourart.ai/hackathons/#event/devpost-32297) | 黑客松 · 线上 | — | 2027-01-29 | [公告与报名](https://hack55.devpost.com/) |
 | [Build for Illinois 2027](https://ourart.ai/hackathons/#event/devpost-32397) | 黑客松 · 线下 · 待公布 · iSchool Hub, 4th Floor | — | 2027-01-29 | [公告与报名](https://build-for-illinois-2027.devpost.com/) |
+| [hack55](https://ourart.ai/hackathons/#event/hc-9076a3b866b4d1) | 黑客松 · 线上 | — | 2027-01-29 | [公告](https://hack55.org/) · [来源](https://hackathons.hackclub.com/) |
 | [Postman × Claude 智能体与 API 黑客松](https://ourart.ai/hackathons/#event/postman-anthropic-agents-apis-hackathon-sf-2027) | 黑客松 · 线下 · 旧金山 · 美国 | — | 2027-01-29 | [公告](https://luma.com/anthropic-postman-SF-hackathon) |
 | [Speed Demon II 金门大奖赛](https://ourart.ai/hackathons/#event/speed-demon-ii-golden-gate-2027) | 黑客松 · 线上 | — | 2027-01-29 | [公告](https://speeddemon.dev/2027/) |
 | [ASU 视频与具身智能黑客松](https://ourart.ai/hackathons/#event/asu-voxel51-video-to-embodied-ai-hackathon-2027) | 黑客松 · 线下 · 坦佩 · 美国 | — | 2027-01-30 | [公告](https://luma.com/asu-video-to-physical-ai-hackathon-jan-2027) |
@@ -274,6 +275,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill beachhack-season
 | [Knightlytics](https://ourart.ai/hackathons/#event/devpost-32149) | 黑客松 · 线上 | — | 2027-04-09 | [公告与报名](https://knightlytics.devpost.com/) |
 | [SourceHacks V2](https://ourart.ai/hackathons/#event/devpost-32447) | 黑客松 · 线上 | — | 2027-04-09 | [公告与报名](https://sourcehacksv2.devpost.com/) |
 | [Build305](https://ourart.ai/hackathons/#event/devpost-32273) | 黑客松 · 线下 · 待公布 · Venue TBA - Miami, FL | — | 2027-04-10 | [公告与报名](https://build305.devpost.com/) |
+| [FIrebird Hacks](https://ourart.ai/hackathons/#event/hc-35541e7df36ed5) | 黑客松 · 线下 · Oak Hall · 美国 | — | 2027-04-17 | [公告](https://ahs.phoenixbot.org/) · [来源](https://hackathons.hackclub.com/) |
 | [Telos Hacks](https://ourart.ai/hackathons/#event/hc-4ceaddb2cce335) | 黑客松 · 线下 · 旧金山湾区 · 美国 | — | 2027-04-17 | [公告](https://hack.telost.org/) · [来源](https://hackathons.hackclub.com/) |
 | [BearHacks 2027](https://ourart.ai/hackathons/#event/bearhacks-2027) | 黑客松 · 线下 · 密西沙加 · 加拿大 | — | 2027-04-23 | [公告与报名](https://bearhacks2027.devpost.com/) · [来源](https://www.bearhacks.com/) |
 | [BR41N.IO 脑机接口设计黑客松 2027](https://ourart.ai/hackathons/#event/br41n-io-hackathon-2027) | 黑客松 · 混合 · 多地 · 全球 | — | 2027-04-24 | [公告与报名](https://www.gtec.at/hackathon/2027-spring-school/) |

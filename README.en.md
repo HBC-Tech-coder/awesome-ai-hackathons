@@ -4,7 +4,7 @@
 
 Find hackathons, startup contests and solo founder events (OPC) in China and around the world. Select a title to open the calendar or original listing. Browse closed events for previous challenges.
 
-**851 events · 69 within registration dates · 334 online**　Snapshot 2026-12-23 20:15 UTC
+**853 events · 69 within registration dates · 335 online**　Snapshot 2026-12-24 00:56 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [Download calendar](data/events.ics) · [Calendar subscription URL](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [Suggest or correct an event](CONTRIBUTING.md)
 
@@ -110,7 +110,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | --- | --- | --- | --- | --- |
 | [Swift Student Challenge 2027](https://ourart.ai/hackathons/?lang=en#event/apple-swift-student-challenge-2027) | Hackathon · Online | — | 2027-02-08 | [Listing & application](https://developer.apple.com/swift-student-challenge/) |
 
-## Check dates with the organiser · 177
+## Check dates with the organiser · 179
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
@@ -233,6 +233,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [CMBB Biotech Bridge Hackathon 2027](https://ourart.ai/hackathons/?lang=en#event/cmbb-biotech-bridge-hackathon-2027) | Hackathon · In person · Boca Raton · United States | — | 2027-01-29 | [Listing](https://www.fau.edu/science/research/cmbb/hackathon/index.php) |
 | [hack55](https://ourart.ai/hackathons/?lang=en#event/devpost-32297) | Hackathon · Online | — | 2027-01-29 | [Listing & application](https://hack55.devpost.com/) |
 | [Build for Illinois 2027](https://ourart.ai/hackathons/?lang=en#event/devpost-32397) | Hackathon · In person · TBA · iSchool Hub, 4th Floor | — | 2027-01-29 | [Listing & application](https://build-for-illinois-2027.devpost.com/) |
+| [hack55](https://ourart.ai/hackathons/?lang=en#event/hc-9076a3b866b4d1) | Hackathon · Online | — | 2027-01-29 | [Listing](https://hack55.org/) · [Source](https://hackathons.hackclub.com/) |
 | [Agents &amp; APIs Hackathon SF — Postman × Claude](https://ourart.ai/hackathons/?lang=en#event/postman-anthropic-agents-apis-hackathon-sf-2027) | Hackathon · In person · San Francisco · United States | — | 2027-01-29 | [Listing](https://luma.com/anthropic-postman-SF-hackathon) |
 | [Speed Demon II: Golden Gate Grand Prix](https://ourart.ai/hackathons/?lang=en#event/speed-demon-ii-golden-gate-2027) | Hackathon · Online | — | 2027-01-29 | [Listing](https://speeddemon.dev/2027/) |
 | [ASU Video to Embodied AI Hackathon](https://ourart.ai/hackathons/?lang=en#event/asu-voxel51-video-to-embodied-ai-hackathon-2027) | Hackathon · In person · Tempe · United States | — | 2027-01-30 | [Listing](https://luma.com/asu-video-to-physical-ai-hackathon-jan-2027) |
@@ -274,6 +275,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Knightlytics](https://ourart.ai/hackathons/?lang=en#event/devpost-32149) | Hackathon · Online | — | 2027-04-09 | [Listing & application](https://knightlytics.devpost.com/) |
 | [SourceHacks V2](https://ourart.ai/hackathons/?lang=en#event/devpost-32447) | Hackathon · Online | — | 2027-04-09 | [Listing & application](https://sourcehacksv2.devpost.com/) |
 | [Build305](https://ourart.ai/hackathons/?lang=en#event/devpost-32273) | Hackathon · In person · TBA · Venue TBA - Miami, FL | — | 2027-04-10 | [Listing & application](https://build305.devpost.com/) |
+| [FIrebird Hacks](https://ourart.ai/hackathons/?lang=en#event/hc-35541e7df36ed5) | Hackathon · In person · Oak Hall · US | — | 2027-04-17 | [Listing](https://ahs.phoenixbot.org/) · [Source](https://hackathons.hackclub.com/) |
 | [Telos Hacks](https://ourart.ai/hackathons/?lang=en#event/hc-4ceaddb2cce335) | Hackathon · In person · San Francisco Bay Area · US | — | 2027-04-17 | [Listing](https://hack.telost.org/) · [Source](https://hackathons.hackclub.com/) |
 | [BearHacks 2027](https://ourart.ai/hackathons/?lang=en#event/bearhacks-2027) | Hackathon · In person · Mississauga · Canada | — | 2027-04-23 | [Listing & application](https://bearhacks2027.devpost.com/) · [Source](https://www.bearhacks.com/) |
 | [BR41N.IO Designers’ Hackathon 2027](https://ourart.ai/hackathons/?lang=en#event/br41n-io-hackathon-2027) | Hackathon · Hybrid · Multiple cities · Worldwide | — | 2027-04-24 | [Listing & application](https://www.gtec.at/hackathon/2027-spring-school/) |
