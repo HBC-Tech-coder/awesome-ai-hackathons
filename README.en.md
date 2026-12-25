@@ -4,7 +4,7 @@
 
 Find hackathons, startup contests and solo founder events (OPC) in China and around the world. Select a title to open the calendar or original listing. Browse closed events for previous challenges.
 
-**899 events · 67 within registration dates · 354 online**　Snapshot 2026-12-25 09:34 UTC
+**899 events · 66 within registration dates · 354 online**　Snapshot 2026-12-25 20:14 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [Download calendar](data/events.ics) · [Calendar subscription URL](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [Suggest or correct an event](CONTRIBUTING.md)
 
@@ -18,23 +18,22 @@ Install [CoSpark Creator](https://ourart.ai/market/start.html) 0.9.0 or a compat
 
 ~~~sh
 python .agents/skills/cospark-creator/scripts/hackathon.py list --open
-python .agents/skills/cospark-creator/scripts/hackathon.py show qiyuan-ai-contest-autumn-2026
+python .agents/skills/cospark-creator/scripts/hackathon.py show human-touch-mit-media-lab-2027
 ~~~
 
 Run these commands in the project with the Skill installed. Create a private folder outside the repository, complete your profile and project files and use the selected event ID for the preview.
 
 ~~~sh
 python .agents/skills/cospark-creator/scripts/hackathon.py init --out ../private/person.json
-python .agents/skills/cospark-creator/scripts/hackathon.py fill qiyuan-ai-contest-autumn-2026 --profile ../private/person.json --project ../private/project.json --fields name email project summary
+python .agents/skills/cospark-creator/scripts/hackathon.py fill human-touch-mit-media-lab-2027 --profile ../private/person.json --project ../private/project.json --fields name email project summary
 ~~~
 
 The fill command previews by default. Only use --execute after checking the target. Review and submit the form yourself. Keep profiles outside the repository and personal information out of issues, pull requests and comments.
 
-## Within registration dates · 67
+## Within registration dates · 66
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
-| [2026 Autumn Qiyuan AI Competition](https://ourart.ai/hackathons/?lang=en#event/qiyuan-ai-contest-autumn-2026) | Hackathon · Online | 2026-12-25 15:59 UTC | 2026-11-25 | [Listing & application](https://www.infinitensor.com/contests/autumn2026) |
 | [Human Touch](https://ourart.ai/hackathons/?lang=en#event/human-touch-mit-media-lab-2027) | Hackathon · In person · Cambridge, MA · USA | 2026-12-27 | 2027-01-14 | [Listing](https://humantouch.media.mit.edu/) · [Apply](https://humantouch.media.mit.edu/apply/) |
 | [2027 TSMC IT CareerHack](https://ourart.ai/hackathons/?lang=en#event/tsmc-it-careerhack-2027) | Hackathon · Hybrid · Taipei · Taiwan | 2026-12-27 | 2027-02-12 | [Listing & application](https://www.tsmc.com/static/english/careers/Careerhack/index.html) |
 | [2026 Amap Spatial Intelligence Challenge](https://ourart.ai/hackathons/?lang=en#event/amap-spatial-intelligence-developer-contest-2026) | Hackathon · Hybrid · TBA · China | 2026-12-27 | — | [Listing & application](https://lbsai.amap.com/contests/tantuzhe) |
@@ -108,12 +107,10 @@ The fill command previews by default. Only use --execute after checking the targ
 | --- | --- | --- | --- | --- |
 | [Swift Student Challenge 2027](https://ourart.ai/hackathons/?lang=en#event/apple-swift-student-challenge-2027) | Hackathon · Online | — | 2027-02-08 | [Listing & application](https://developer.apple.com/swift-student-challenge/) |
 
-## Check dates with the organiser · 225
+## Check dates with the organiser · 223
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
-| [BeachHack Season 8](https://ourart.ai/hackathons/?lang=en#event/beachhack-season-8-2027) | Hackathon · In person · Chavakkad · India | 2026-12-25 | 2027-02-05 | [Listing & application](https://www.beachhack.in/) |
-| [TRAE AI Student Creativity Challenge](https://ourart.ai/hackathons/?lang=en#event/trae-campus-2026) | Hackathon · Hybrid · TBA · China | 2026-12-25 | — | [Listing & application](https://forum.trae.cn/t/topic/604504) |
 | [Shanghai OPC Innovation and Entrepreneurship Competition](https://ourart.ai/hackathons/?lang=en#event/shanghai-opc-2027) | OPC · Hybrid · Shanghai · China | 2027-01-10 | — | [Listing](https://www.huodongxing.com/event/7890144898100) |
 | [AI for Research &amp; Engineering — Malaysia 2027](https://ourart.ai/hackathons/?lang=en#event/ai-research-engineering-hackathon-malaysia-2027) | Hackathon · In person · Kuala Lumpur · Malaysia | 2027-01-15 | 2027-01-23 | [Listing](https://pipress.xyz/events/ai-hackathon-malaysia-2027) · [Source](https://www.eventbrite.sg/e/global-innovation-hackathon-malaysia-2027-tickets-2004275433776) |
 | [AWS Partnerships re:Imagined — Agents and Automations Hackathon](https://ourart.ai/hackathons/?lang=en#event/aws-partnerships-reimagined-agents-automations-hackathon) | Hackathon · Online | 2027-01-20 | 2026-11-18 | [Listing](https://awspartnerautomation.devpost.com/) |
@@ -338,7 +335,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Spatial Joy 2026 — Rokid Global Developer Competition](https://ourart.ai/hackathons/?lang=en#event/rokid-spatial-joy-2026) | Hackathon · Hybrid · TBA · China | — | — | [Listing & application](https://spatialjoy.rokid.com/2026) |
 | [Z·Inf 2026 Nanjing](https://ourart.ai/hackathons/?lang=en#event/zinf-2026-nanjing) | Hackathon · In person · Nanjing | — | — | [Listing](https://mp.weixin.qq.com/s/1JiR_M7D5g2Z8zaTGfgXMw) |
 
-## Closed or finished · 606
+## Closed or finished · 609
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
@@ -393,6 +390,9 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Quasar 5.0: 36-Hour International Hackathon](https://ourart.ai/hackathons/?lang=en#event/quasar-5-0) | Hackathon · Hybrid · Mumbai · India | 2026-12-21 18:29 UTC | 2027-01-23 | [Listing](https://unstop.com/hackathons/quasar-50-36-hour-international-hackathon-vasantdada-patil-pratishthans-college-of-engineering-and-visual-art-1772406) |
 | [Robotics’ First Exam](https://ourart.ai/hackathons/?lang=en#event/robotics-first-exam-sf-2027) | Hackathon · In person · San Francisco · USA | 2026-12-22 | 2027-01-22 | [Listing](https://roboticsfirstexam.com/) |
 | [WSDM Cup 2027 Agentic Search](https://ourart.ai/hackathons/?lang=en#event/wsdm-cup-2027-agentic-search) | Hackathon · Online | 2026-12-22 15:59 UTC | 2026-12-04 | [Listing](https://wsdm2027-cup.github.io/agenticsearch/) |
+| [BeachHack Season 8](https://ourart.ai/hackathons/?lang=en#event/beachhack-season-8-2027) | Hackathon · In person · Chavakkad · India | 2026-12-25 | 2027-02-05 | [Listing](https://www.beachhack.in/) |
+| [TRAE AI Student Creativity Challenge](https://ourart.ai/hackathons/?lang=en#event/trae-campus-2026) | Hackathon · Hybrid · TBA · China | 2026-12-25 | — | [Listing](https://forum.trae.cn/t/topic/604504) |
+| [2026 Autumn Qiyuan AI Competition](https://ourart.ai/hackathons/?lang=en#event/qiyuan-ai-contest-autumn-2026) | Hackathon · Online | 2026-12-25 15:59 UTC | 2026-11-25 | [Listing](https://www.infinitensor.com/contests/autumn2026) |
 | [Build your Flutter Butler with Serverpod](https://ourart.ai/hackathons/?lang=en#event/serverpod-flutter-butler) | Hackathon · Online | — | 2025-12-09 | [Listing](https://serverpod.devpost.com/) |
 | [Gemini 3 Hackathon](https://ourart.ai/hackathons/?lang=en#event/google-gemini-3) | Hackathon · Online | — | 2025-12-17 | [Listing](https://gemini3.devpost.com/) |
 | [Commit To Change: An AI Agents Hackathon](https://ourart.ai/hackathons/?lang=en#event/encode-commit-to-change) | Hackathon · Online | — | 2026-01-13 | [Listing](https://www.encodeclub.com/programmes/comet-resolution-v2-hackathon) |
