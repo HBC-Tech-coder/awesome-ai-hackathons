@@ -4,7 +4,7 @@
 
 Find hackathons, startup contests and solo founder events (OPC) in China and around the world. Select a title to open the calendar or original listing. Browse closed events for previous challenges.
 
-**899 events · 66 within registration dates · 354 online**　Snapshot 2026-12-25 20:14 UTC
+**899 events · 66 within registration dates · 354 online**　Snapshot 2026-12-26 00:40 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [Download calendar](data/events.ics) · [Calendar subscription URL](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [Suggest or correct an event](CONTRIBUTING.md)
 
