@@ -4,7 +4,7 @@
 
 从国内外黑客松、创业比赛和一人公司（OPC）活动里挑一场。点赛事名看日历详情或主办方原页。想研究往届赛题，可以直接翻到已截止或已结束的活动。
 
-**899 场活动 · 66 场在报名期 · 354 场线上**　快照 2026-12-26 00:40 UTC
+**901 场活动 · 66 场在报名期 · 355 场线上**　快照 2026-12-26 09:08 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [下载日历](data/events.ics) · [订阅地址](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [推荐赛事或纠错](CONTRIBUTING.md)
 
@@ -107,7 +107,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill human-touch-mit-
 | --- | --- | --- | --- | --- |
 | [苹果 Swift 学生挑战赛 2027](https://ourart.ai/hackathons/#event/apple-swift-student-challenge-2027) | 黑客松 · 线上 | — | 2027-02-08 | [公告与报名](https://developer.apple.com/swift-student-challenge/) |
 
-## 请核对报名时间 · 223
+## 请核对报名时间 · 225
 
 | 赛事 | 类型与地点 | 报名截止 | 开赛 | 入口 |
 | --- | --- | --- | --- | --- |
@@ -294,6 +294,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill human-touch-mit-
 | [WiCS Hackathon](https://ourart.ai/hackathons/#event/devpost-31522) | 黑客松 · 线上 | — | 2027-02-28 | [公告与报名](https://wics-hackathon.devpost.com/) |
 | [Build Beyond 学生黑客松](https://ourart.ai/hackathons/#event/build-beyond-hackathon-2027) | 黑客松 · 线上 | — | 2027-03-01 | [公告与报名](https://build-beyond.devpost.com/) |
 | [Tech to Treasure Hackathon](https://ourart.ai/hackathons/#event/devpost-28629) | 黑客松 · 线下 · 待公布 · Tully Community Branch Library | — | 2027-03-03 | [公告与报名](https://techtotreasure.devpost.com/) |
+| [RUMAD Appathon - SideQuest 2027](https://ourart.ai/hackathons/#event/devpost-32475) | 黑客松 · 线下 · 待公布 · Rutgers University- Busch Student Center | — | 2027-03-05 | [公告与报名](https://rumad-appathon-sidequest-2027.devpost.com/) |
 | [Creative AI Hackathon](https://ourart.ai/hackathons/#event/cal-fa0bb60874a853) | 黑客松 · 线下 · 阿姆斯特丹 · 荷兰 | — | 2027-03-06 | [公告](https://hackalendar.com/e/creative-ai-hackathon-amsterdam-2026) · [报名](https://lu.ma/dsitzw4b) · [来源](https://hackalendar.com/) |
 | [Kent Hack Enough 2027](https://ourart.ai/hackathons/#event/devpost-30263) | 黑客松 · 线下 · 待公布 · Kent State University - DI Hub | — | 2027-03-06 | [公告与报名](https://khe-2027.devpost.com/) |
 | [HenHacks 2027](https://ourart.ai/hackathons/#event/devpost-31488) | 黑客松 · 线下 · 待公布 · University of Delaware - Smith Hall | — | 2027-03-06 | [公告与报名](https://henhacks2027.devpost.com/) |
@@ -301,6 +302,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill human-touch-mit-
 | [LumaHacks](https://ourart.ai/hackathons/#event/devpost-32039) | 黑客松 · 线下 · 奥兰多 · FL, USA | — | 2027-03-07 | [公告与报名](https://lumahacks.devpost.com/) |
 | [EagleHacks 2027](https://ourart.ai/hackathons/#event/devpost-32000) | 黑客松 · 线下 · 待公布 · Florida Gulf Coast University | — | 2027-03-12 | [公告与报名](https://eaglehacks2027.devpost.com/) |
 | [Daniel H. Plotnick Memorial Computing Competition](https://ourart.ai/hackathons/#event/devpost-32386) | 黑客松 · 线下 · 待公布 · Bergen County Academies | — | 2027-03-13 | [公告与报名](https://dhpmcc.devpost.com/) |
+| [VaultHacks](https://ourart.ai/hackathons/#event/devpost-32433) | 黑客松 · 线上 | — | 2027-03-13 | [公告与报名](https://vaulthacks.devpost.com/) |
 | [HackLab #3 柏林 AI 与机器人黑客松](https://ourart.ai/hackathons/#event/hacklab-3-ai-robotics-berlin-2027) | 黑客松 · 线下 · 柏林 · 德国 | — | 2027-03-13 | [公告与报名](https://luma.com/raz2cujk) |
 | [Against the Clock](https://ourart.ai/hackathons/#event/devpost-32436) | 黑客松 · 线下 · 待公布 · Nokia Office | — | 2027-03-15 | [公告与报名](https://againsttheclock.devpost.com/) |
 | [Talentbank 科技黑客松第二期](https://ourart.ai/hackathons/#event/talentbank-tech-hackathon-cohort-2-2027) | 黑客松 · 线上 | — | 2027-03-15 | [公告与报名](https://www.techhackathon.com/) |

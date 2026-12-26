@@ -4,7 +4,7 @@
 
 Find hackathons, startup contests and solo founder events (OPC) in China and around the world. Select a title to open the calendar or original listing. Browse closed events for previous challenges.
 
-**899 events · 66 within registration dates · 354 online**　Snapshot 2026-12-26 00:40 UTC
+**901 events · 66 within registration dates · 355 online**　Snapshot 2026-12-26 09:08 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [Download calendar](data/events.ics) · [Calendar subscription URL](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [Suggest or correct an event](CONTRIBUTING.md)
 
@@ -107,7 +107,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | --- | --- | --- | --- | --- |
 | [Swift Student Challenge 2027](https://ourart.ai/hackathons/?lang=en#event/apple-swift-student-challenge-2027) | Hackathon · Online | — | 2027-02-08 | [Listing & application](https://developer.apple.com/swift-student-challenge/) |
 
-## Check dates with the organiser · 223
+## Check dates with the organiser · 225
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
@@ -294,6 +294,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [WiCS Hackathon](https://ourart.ai/hackathons/?lang=en#event/devpost-31522) | Hackathon · Online | — | 2027-02-28 | [Listing & application](https://wics-hackathon.devpost.com/) |
 | [Build Beyond Hackathon](https://ourart.ai/hackathons/?lang=en#event/build-beyond-hackathon-2027) | Hackathon · Online | — | 2027-03-01 | [Listing & application](https://build-beyond.devpost.com/) |
 | [Tech to Treasure Hackathon](https://ourart.ai/hackathons/?lang=en#event/devpost-28629) | Hackathon · In person · TBA · Tully Community Branch Library | — | 2027-03-03 | [Listing & application](https://techtotreasure.devpost.com/) |
+| [RUMAD Appathon - SideQuest 2027](https://ourart.ai/hackathons/?lang=en#event/devpost-32475) | Hackathon · In person · TBA · Rutgers University- Busch Student Center | — | 2027-03-05 | [Listing & application](https://rumad-appathon-sidequest-2027.devpost.com/) |
 | [Creative AI Hackathon](https://ourart.ai/hackathons/?lang=en#event/cal-fa0bb60874a853) | Hackathon · In person · 阿姆斯特丹 · 荷兰 | — | 2027-03-06 | [Listing](https://hackalendar.com/e/creative-ai-hackathon-amsterdam-2026) · [Apply](https://lu.ma/dsitzw4b) · [Source](https://hackalendar.com/) |
 | [Kent Hack Enough 2027](https://ourart.ai/hackathons/?lang=en#event/devpost-30263) | Hackathon · In person · TBA · Kent State University - DI Hub | — | 2027-03-06 | [Listing & application](https://khe-2027.devpost.com/) |
 | [HenHacks 2027](https://ourart.ai/hackathons/?lang=en#event/devpost-31488) | Hackathon · In person · TBA · University of Delaware - Smith Hall | — | 2027-03-06 | [Listing & application](https://henhacks2027.devpost.com/) |
@@ -301,6 +302,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [LumaHacks](https://ourart.ai/hackathons/?lang=en#event/devpost-32039) | Hackathon · In person · Orlando · FL, USA | — | 2027-03-07 | [Listing & application](https://lumahacks.devpost.com/) |
 | [EagleHacks 2027](https://ourart.ai/hackathons/?lang=en#event/devpost-32000) | Hackathon · In person · TBA · Florida Gulf Coast University | — | 2027-03-12 | [Listing & application](https://eaglehacks2027.devpost.com/) |
 | [Daniel H. Plotnick Memorial Computing Competition](https://ourart.ai/hackathons/?lang=en#event/devpost-32386) | Hackathon · In person · TBA · Bergen County Academies | — | 2027-03-13 | [Listing & application](https://dhpmcc.devpost.com/) |
+| [VaultHacks](https://ourart.ai/hackathons/?lang=en#event/devpost-32433) | Hackathon · Online | — | 2027-03-13 | [Listing & application](https://vaulthacks.devpost.com/) |
 | [HackLab #3 AI x Robotics Hackathon](https://ourart.ai/hackathons/?lang=en#event/hacklab-3-ai-robotics-berlin-2027) | Hackathon · In person · Berlin · Germany | — | 2027-03-13 | [Listing & application](https://luma.com/raz2cujk) |
 | [Against the Clock](https://ourart.ai/hackathons/?lang=en#event/devpost-32436) | Hackathon · In person · TBA · Nokia Office | — | 2027-03-15 | [Listing & application](https://againsttheclock.devpost.com/) |
 | [Talentbank Tech Hackathon Cohort 2](https://ourart.ai/hackathons/?lang=en#event/talentbank-tech-hackathon-cohort-2-2027) | Hackathon · Online | — | 2027-03-15 | [Listing & application](https://www.techhackathon.com/) |
