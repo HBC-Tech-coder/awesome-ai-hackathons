@@ -4,7 +4,7 @@
 
 从国内外黑客松、创业比赛和一人公司（OPC）活动里挑一场。点赛事名看日历详情或主办方原页。想研究往届赛题，可以直接翻到已截止或已结束的活动。
 
-**905 场活动 · 60 场在报名期 · 358 场线上**　快照 2026-12-28 10:27 UTC
+**905 场活动 · 59 场在报名期 · 358 场线上**　快照 2026-12-28 23:58 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [下载日历](data/events.ics) · [订阅地址](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [推荐赛事或纠错](CONTRIBUTING.md)
 
@@ -18,23 +18,22 @@
 
 ~~~sh
 python .agents/skills/cospark-creator/scripts/hackathon.py list --open
-python .agents/skills/cospark-creator/scripts/hackathon.py show stellar-hacks-full-orbit-2026
+python .agents/skills/cospark-creator/scripts/hackathon.py show innerve-11-0
 ~~~
 
 在安装 Skill 的项目里运行。先准备仓库外的私有目录，补全报名人和项目资料，再用选定赛事的 ID 预览。
 
 ~~~sh
 python .agents/skills/cospark-creator/scripts/hackathon.py init --out ../private/person.json
-python .agents/skills/cospark-creator/scripts/hackathon.py fill stellar-hacks-full-orbit-2026 --profile ../private/person.json --project ../private/project.json --fields name email project summary
+python .agents/skills/cospark-creator/scripts/hackathon.py fill innerve-11-0 --profile ../private/person.json --project ../private/project.json --fields name email project summary
 ~~~
 
 填表命令默认预览。指定 --execute 并核对目标后才写入表单，提交由报名人完成。个人资料请保存在仓库外，勿在 Issue、PR 或评论粘贴报名信息。
 
-## 报名期内 · 60
+## 报名期内 · 59
 
 | 赛事 | 类型与地点 | 报名截止 | 开赛 | 入口 |
 | --- | --- | --- | --- | --- |
-| [Stellar Hacks: Full Orbit](https://ourart.ai/hackathons/#event/stellar-hacks-full-orbit-2026) | 黑客松 · 线上 | 2026-12-29 | 2026-12-14 | [公告与报名](https://www.risein.com/programs/stellar-hacks-full-orbit) |
 | [Innerve 11.0](https://ourart.ai/hackathons/#event/innerve-11-0) | 黑客松 · 线下 · 浦那 · 印度 | 2026-12-30 | 2027-01-29 | [公告与报名](https://innerve-11.devfolio.co/) · [来源](https://innerve-11.devfolio.co/schedule) |
 | [逐梦吉林·智创未来创业大赛](https://ourart.ai/hackathons/#event/jilin-youth-2026) | 创业赛 · 混合 · 吉林省 · 中国 | 2026-12-31 | — | [公告与报名](https://hrss.jl.gov.cn/gg/202612/t20261207_9757888.html) |
 | [CCF 算法能力大赛 · 创业赛道第二轮](https://ourart.ai/hackathons/#event/ningbo-cacc-r2) | 创业赛 · 线上 | 2026-12-31 01:00 UTC | — | [公告](https://www.ccf.org.cn/Media_list/cacc/2026-11-16/949272.shtml) · [报名](https://cacc.ccf.org.cn/#/home) |
@@ -101,10 +100,11 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill stellar-hacks-fu
 | --- | --- | --- | --- | --- |
 | [苹果 Swift 学生挑战赛 2027](https://ourart.ai/hackathons/#event/apple-swift-student-challenge-2027) | 黑客松 · 线上 | — | 2027-02-08 | [公告与报名](https://developer.apple.com/swift-student-challenge/) |
 
-## 请核对报名时间 · 214
+## 请核对报名时间 · 212
 
 | 赛事 | 类型与地点 | 报名截止 | 开赛 | 入口 |
 | --- | --- | --- | --- | --- |
+| [Stellar Hacks: Full Orbit](https://ourart.ai/hackathons/#event/stellar-hacks-full-orbit-2026) | 黑客松 · 线上 | 2026-12-29 | 2026-12-14 | [公告与报名](https://www.risein.com/programs/stellar-hacks-full-orbit) |
 | [上海 OPC 超级个体创新创业大赛](https://ourart.ai/hackathons/#event/shanghai-opc-2027) | OPC · 混合 · 上海 · 中国 | 2027-01-10 | — | [公告](https://www.huodongxing.com/event/7890144898100) |
 | [马来西亚科研与工程 AI 黑客松 2027](https://ourart.ai/hackathons/#event/ai-research-engineering-hackathon-malaysia-2027) | 黑客松 · 线下 · 吉隆坡 · 马来西亚 | 2027-01-15 | 2027-01-23 | [公告](https://pipress.xyz/events/ai-hackathon-malaysia-2027) · [来源](https://www.eventbrite.sg/e/global-innovation-hackathon-malaysia-2027-tickets-2004275433776) |
 | [AWS 合作伙伴智能体与自动化黑客松](https://ourart.ai/hackathons/#event/aws-partnerships-reimagined-agents-automations-hackathon) | 黑客松 · 线上 | 2027-01-20 | 2026-11-18 | [公告](https://awspartnerautomation.devpost.com/) |
@@ -123,7 +123,6 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill stellar-hacks-fu
 | [Google Cloud Agents for Impact 公益智能体挑战](https://ourart.ai/hackathons/#event/google-cloud-agents-for-impact-2026) | 黑客松 · 混合 · 多地 | — | 2026-10-20 | [公告](https://cloud.google.com/resources/agents-for-impact-2026) |
 | [PhysTech 2027: Physical Activity and Technology Hack Day](https://ourart.ai/hackathons/#event/devpost-31974) | 黑客松 · 线上 | — | 2026-11-04 | [公告与报名](https://phystech2027.devpost.com/) |
 | [ContextCon 智能体记忆挑战赛](https://ourart.ai/hackathons/#event/gtm-0a431a9ee89c8c) | 黑客松 · 线上 | — | 2026-11-07 | [公告](https://www.hackerearth.com/lp/challenges/contextcon) |
-| [Silicon Valley Buildathon](https://ourart.ai/hackathons/#event/devpost-32060) | 黑客松 · 线上 | — | 2026-11-08 | [公告与报名](https://silicon-valley-buildathon.devpost.com/) |
 | [Open Agentic Web Challenge](https://ourart.ai/hackathons/#event/gtm-e1f872b4de4291) | 黑客松 · 线上 | — | 2026-11-11 | [公告](https://cognizant-agenticweb.devpost.com/) · [来源](https://gtmhackathons.com/) |
 | [Teens in AI Global Challenge 2027](https://ourart.ai/hackathons/#event/devpost-31905) | 黑客松 · 线上 | — | 2026-11-15 | [公告与报名](https://teens-in-ai.devpost.com/) |
 | [unihacks](https://ourart.ai/hackathons/#event/devpost-32141) | 黑客松 · 线上 | — | 2026-11-15 | [公告与报名](https://unihacks-youth.devpost.com/) |
@@ -131,7 +130,6 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill stellar-hacks-fu
 | [HACKRISE'26](https://ourart.ai/hackathons/#event/devpost-31924) | 黑客松 · 线上 | — | 2026-11-29 | [公告与报名](https://hackrise-26.devpost.com/) |
 | [Global Open source competition (Elite Coders Winter of Code)](https://ourart.ai/hackathons/#event/devpost-32267) | 黑客松 · 线上 | — | 2026-11-29 | [公告与报名](https://ecwoc.devpost.com/) |
 | [YCMA 词元燃烧创作大赛](https://ourart.ai/hackathons/#event/ycma-token-burn-creation-contest-2027) | 黑客松 · 线上 | — | 2026-11-29 | [公告](https://www.ycma-ai.com/) |
-| [UrbanForge: Engineering Tomorrow's Cities](https://ourart.ai/hackathons/#event/devpost-32282) | 黑客松 · 线上 | — | 2026-12-01 | [公告与报名](https://urbanforge.devpost.com/) |
 | [Zyrelyx Global AI Hackathon](https://ourart.ai/hackathons/#event/gtm-629f8fb906985f) | 黑客松 · 线上 | — | 2026-12-01 | [公告](https://zyrelyx-global-ai-hackathon.devpost.com/) · [来源](https://gtmhackathons.com/) |
 | [Innovate for Inclusion 2 无障碍创新黑客松](https://ourart.ai/hackathons/#event/microsoft-ey-innovate-for-inclusion-2-2027) | 黑客松 · 线上 | — | 2026-12-03 | [公告](https://www.improove.tech/hackathons/innovate-for-inclusion-2) |
 | [AGENTRA 2K26](https://ourart.ai/hackathons/#event/gtm-f19e6c26780d94) | 黑客松 · 线上 | — | 2026-12-04 | [公告](https://agentra-2k26.devpost.com/) · [来源](https://gtmhackathons.com/) |
@@ -147,7 +145,6 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill stellar-hacks-fu
 | [CodeTheCure Winter Hackathon: Advancing the Future of Oncology](https://ourart.ai/hackathons/#event/devpost-32062) | 黑客松 · 线上 | — | 2026-12-19 | [公告与报名](https://codethecure-winter-hackathon.devpost.com/) |
 | [CrackleHacks](https://ourart.ai/hackathons/#event/devpost-30359) | 黑客松 · 线上 | — | 2026-12-20 | [公告与报名](https://cracklehacks.devpost.com/) |
 | [AQX Sports Analytics Data Bowl 5.0](https://ourart.ai/hackathons/#event/devpost-32430) | 黑客松 · 线上 | — | 2026-12-20 | [公告与报名](https://aqxanalyticsfive.devpost.com/) |
-| [Agora Edtech Sprint (HCM)](https://ourart.ai/hackathons/#event/devpost-32387) | 黑客松 · 线下 · 待公布 · Vietnam | — | 2026-12-22 | [公告与报名](https://agora-edtech-sprint-hcm.devpost.com/) |
 | [NUS FinTech Summit 2027](https://ourart.ai/hackathons/#event/devpost-32340) | 黑客松 · 线上 | — | 2026-12-23 | [公告与报名](https://nus-fintech-summit-2027.devpost.com/) |
 | [12 days of AI](https://ourart.ai/hackathons/#event/devpost-32296) | 黑客松 · 线上 | — | 2026-12-25 | [公告与报名](https://12-days-of-ai.devpost.com/) |
 | [HackTheCure](https://ourart.ai/hackathons/#event/devpost-32067) | 黑客松 · 线上 | — | 2026-12-27 | [公告与报名](https://hackthecure.devpost.com/) |
@@ -320,7 +317,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill stellar-hacks-fu
 | [Spatial Joy 2026 · Rokid 全球开发大赛](https://ourart.ai/hackathons/#event/rokid-spatial-joy-2026) | 黑客松 · 混合 · 待公布 · 中国 | — | — | [公告与报名](https://spatialjoy.rokid.com/2026) |
 | [Z·Inf 2026 全国黑客松南京站](https://ourart.ai/hackathons/#event/zinf-2026-nanjing) | 黑客松 · 线下 · 南京 | — | — | [公告](https://mp.weixin.qq.com/s/1JiR_M7D5g2Z8zaTGfgXMw) |
 
-## 已截止或已结束 · 630
+## 已截止或已结束 · 633
 
 | 赛事 | 类型与地点 | 报名截止 | 开赛 | 入口 |
 | --- | --- | --- | --- | --- |
@@ -621,6 +618,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill stellar-hacks-fu
 | [TAMU Datathon 2026](https://ourart.ai/hackathons/#event/tamu-datathon-2026) | 黑客松 · 线下 · 大学城 | — | 2026-11-07 | [公告](https://tamudatathon.com/) |
 | [AgentVerse 2026](https://ourart.ai/hackathons/#event/ucl-agentverse-2026) | 黑客松 · 线下 · 伦敦 | — | 2026-11-07 | [公告](https://agentverse.devfolio.co/) |
 | [迈阿密大学 AI Hackathon Weekend 2026](https://ourart.ai/hackathons/#event/university-of-miami-ai-hackathon-weekend-2026) | 黑客松 · 线下 · 迈阿密 | — | 2026-11-07 | [公告](https://idsc.miami.edu/ai-hackathon-2026/) |
+| [Silicon Valley Buildathon](https://ourart.ai/hackathons/#event/devpost-32060) | 黑客松 · 线上 | — | 2026-11-08 | [公告](https://silicon-valley-buildathon.devpost.com/) |
 | [IceHacks 2026](https://ourart.ai/hackathons/#event/icehacks-2026) | 黑客松 · 线上 | — | 2026-11-08 | [公告](https://icehacks.devpost.com/) · [来源](https://icehacks.devpost.com/details/dates) |
 | [SDxSDSU 语音 Agent 黑客松](https://ourart.ai/hackathons/#event/sdxsdsu-voice-agent-hackathon-2026) | 黑客松 · 线下 · 圣迭戈 | — | 2026-11-08 | [公告](https://luma.com/uan97kyo) |
 | [Cloud Native Hackathon](https://ourart.ai/hackathons/#event/cloud-native-hackathon-slc-2026) | 黑客松 · 线下 · 盐湖城 | — | 2026-11-09 | [公告](https://luma.com/cnh) |
@@ -758,6 +756,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill stellar-hacks-fu
 | [The Dawn of Superintelligence &#124; Kaya AI Grand Challenge](https://ourart.ai/hackathons/#event/kaya-ai-grand-challenge-2026) | 黑客松 · 混合 · 孟买 | — | 2026-11-30 | [公告](https://kaya-ai-grand-challenge.devpost.com/) · [来源](https://kaya-ai-grand-challenge.devpost.com/details/dates) |
 | [ai&amp; Build Day](https://ourart.ai/hackathons/#event/amd-aiand-build-day-tokyo-2026) | 黑客松 · 线下 · 东京 | — | 2026-12-01 | [公告](https://amd-advancing-ai.jp/buildday/) |
 | [BroadBox 科学沙盒黑客松](https://ourart.ai/hackathons/#event/broadbox-science-hackathon-2026) | 黑客松 · 线下 · 剑桥 | — | 2026-12-01 | [公告](https://sandboxes.broadinstitute.org/hackathon/) |
+| [UrbanForge: Engineering Tomorrow's Cities](https://ourart.ai/hackathons/#event/devpost-32282) | 黑客松 · 线上 | — | 2026-12-01 | [公告](https://urbanforge.devpost.com/) |
 | [Injective Hacker House 曼谷](https://ourart.ai/hackathons/#event/injective-hacker-house-bangkok-2026) | 黑客松 · 线下 · 曼谷 | — | 2026-12-01 | [公告](https://injectivehackerhouse.com/) |
 | [Netlify Unwrapped 2026 节日黑客松](https://ourart.ai/hackathons/#event/netlify-unwrapped-2026) | 黑客松 · 线上 | — | 2026-12-01 | [公告](https://www.netlify.com/unwrapped/) |
 | [SpectoV 全国黑客松 2026](https://ourart.ai/hackathons/#event/spectov-national-hackathon-2026) | 黑客松 · 线上 | — | 2026-12-01 | [公告](https://snh.hiringspectov.com/) |
@@ -851,6 +850,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill stellar-hacks-fu
 | [ForgeHacks 2026 年12月场](https://ourart.ai/hackathons/#event/forgehacks-december-2026) | 黑客松 · 线上 | — | 2026-12-20 | [公告](https://forgehacks-december-2026.devpost.com/) · [来源](https://forgehacks-december-2026.devpost.com/details/dates) |
 | [Hebbian × OpenAI 具身 AI 黑客松 2026](https://ourart.ai/hackathons/#event/hebbian-openai-physical-ai-hackathon-2026) | 黑客松 · 线下 · 新加坡 | — | 2026-12-20 | [公告](https://luma.com/8lkh4gy4) |
 | [checkpoint x lineage — unfinished business](https://ourart.ai/hackathons/#event/devpost-32395) | 黑客松 · 线上 | — | 2026-12-21 | [公告](https://checkpoint-x-lineage.devpost.com/) |
+| [Agora Edtech Sprint (HCM)](https://ourart.ai/hackathons/#event/devpost-32387) | 黑客松 · 线下 · 待公布 · Vietnam | — | 2026-12-22 | [公告](https://agora-edtech-sprint-hcm.devpost.com/) |
 | [CodeStorm Karachi - Hack Day 2026](https://ourart.ai/hackathons/#event/devpost-32408) | 黑客松 · 线下 · 待公布 · Saylani IT Training | — | 2026-12-22 | [公告](https://codestorm-karachi-hack-day.devpost.com/) |
 | [清迈 ETHChiangmai 与长寿健康黑客松](https://ourart.ai/hackathons/#event/ethchiangmai-longevity-hackathon-2026) | 黑客松 · 线下 · 清迈 · 泰国 | — | 2026-12-26 | [公告](https://chiangmai.devfolio.co/) |
 | [Hack Canada 2027](https://ourart.ai/hackathons/#event/hack-canada-2027) | 黑客松 · 线下 · 多伦多 · 加拿大 | — | 2027-01-08 | [公告](https://hackcanada.org/) |
