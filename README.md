@@ -4,7 +4,7 @@
 
 从国内外黑客松、创业比赛和一人公司（OPC）活动里挑一场。点赛事名看日历详情或主办方原页。想研究往届赛题，可以直接翻到已截止或已结束的活动。
 
-**903 场活动 · 61 场在报名期 · 356 场线上**　快照 2026-12-27 19:12 UTC
+**902 场活动 · 61 场在报名期 · 356 场线上**　快照 2026-12-28 00:20 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [下载日历](data/events.ics) · [订阅地址](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [推荐赛事或纠错](CONTRIBUTING.md)
 
@@ -320,7 +320,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill frontieror-chall
 | [Spatial Joy 2026 · Rokid 全球开发大赛](https://ourart.ai/hackathons/#event/rokid-spatial-joy-2026) | 黑客松 · 混合 · 待公布 · 中国 | — | — | [公告与报名](https://spatialjoy.rokid.com/2026) |
 | [Z·Inf 2026 全国黑客松南京站](https://ourart.ai/hackathons/#event/zinf-2026-nanjing) | 黑客松 · 线下 · 南京 | — | — | [公告](https://mp.weixin.qq.com/s/1JiR_M7D5g2Z8zaTGfgXMw) |
 
-## 已截止或已结束 · 628
+## 已截止或已结束 · 627
 
 | 赛事 | 类型与地点 | 报名截止 | 开赛 | 入口 |
 | --- | --- | --- | --- | --- |
@@ -850,7 +850,6 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill frontieror-chall
 | [checkpoint x lineage — unfinished business](https://ourart.ai/hackathons/#event/devpost-32395) | 黑客松 · 线上 | — | 2026-12-21 | [公告](https://checkpoint-x-lineage.devpost.com/) |
 | [CodeStorm Karachi - Hack Day 2026](https://ourart.ai/hackathons/#event/devpost-32408) | 黑客松 · 线下 · 待公布 · Saylani IT Training | — | 2026-12-22 | [公告](https://codestorm-karachi-hack-day.devpost.com/) |
 | [清迈 ETHChiangmai 与长寿健康黑客松](https://ourart.ai/hackathons/#event/ethchiangmai-longevity-hackathon-2026) | 黑客松 · 线下 · 清迈 · 泰国 | — | 2026-12-26 | [公告](https://chiangmai.devfolio.co/) |
-| [Godawari Hacks 2.0](https://ourart.ai/hackathons/#event/hc-79e9fd17a7c2b6) | 黑客松 · 线下 · 伊塔哈里 · 尼泊尔 | — | 2026-12-26 | [公告](https://hack.godawari.edu.np/) · [来源](https://hackathons.hackclub.com/) |
 | [Hack Canada 2027](https://ourart.ai/hackathons/#event/hack-canada-2027) | 黑客松 · 线下 · 多伦多 · 加拿大 | — | 2027-01-08 | [公告](https://hackcanada.org/) |
 | [MIT iQuHACK 2027](https://ourart.ai/hackathons/#event/mit-iquhack) | 黑客松 · 线下 · 剑桥（美国） | — | 2027-01-29 | [公告](https://iquhack.mit.edu/) |
 | [10Alytics Global Hackathon 2026](https://ourart.ai/hackathons/#event/10alytics-global-hackathon-2026) | 黑客松 · 线上 | — | — | [公告](https://www.10alytics.io/hackathon) |

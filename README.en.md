@@ -4,7 +4,7 @@
 
 Find hackathons, startup contests and solo founder events (OPC) in China and around the world. Select a title to open the calendar or original listing. Browse closed events for previous challenges.
 
-**903 events · 61 within registration dates · 356 online**　Snapshot 2026-12-27 19:12 UTC
+**902 events · 61 within registration dates · 356 online**　Snapshot 2026-12-28 00:20 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [Download calendar](data/events.ics) · [Calendar subscription URL](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [Suggest or correct an event](CONTRIBUTING.md)
 
@@ -320,7 +320,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Spatial Joy 2026 — Rokid Global Developer Competition](https://ourart.ai/hackathons/?lang=en#event/rokid-spatial-joy-2026) | Hackathon · Hybrid · TBA · China | — | — | [Listing & application](https://spatialjoy.rokid.com/2026) |
 | [Z·Inf 2026 Nanjing](https://ourart.ai/hackathons/?lang=en#event/zinf-2026-nanjing) | Hackathon · In person · Nanjing | — | — | [Listing](https://mp.weixin.qq.com/s/1JiR_M7D5g2Z8zaTGfgXMw) |
 
-## Closed or finished · 628
+## Closed or finished · 627
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
@@ -850,7 +850,6 @@ The fill command previews by default. Only use --execute after checking the targ
 | [checkpoint x lineage — unfinished business](https://ourart.ai/hackathons/?lang=en#event/devpost-32395) | Hackathon · Online | — | 2026-12-21 | [Listing](https://checkpoint-x-lineage.devpost.com/) |
 | [CodeStorm Karachi - Hack Day 2026](https://ourart.ai/hackathons/?lang=en#event/devpost-32408) | Hackathon · In person · TBA · Saylani IT Training | — | 2026-12-22 | [Listing](https://codestorm-karachi-hack-day.devpost.com/) |
 | [ETHChiangmai &amp; Longevity Hackathon 2026](https://ourart.ai/hackathons/?lang=en#event/ethchiangmai-longevity-hackathon-2026) | Hackathon · In person · Chiang Mai · Thailand | — | 2026-12-26 | [Listing](https://chiangmai.devfolio.co/) |
-| [Godawari Hacks 2.0](https://ourart.ai/hackathons/?lang=en#event/hc-79e9fd17a7c2b6) | Hackathon · In person · Itahari · Nepal | — | 2026-12-26 | [Listing](https://hack.godawari.edu.np/) · [Source](https://hackathons.hackclub.com/) |
 | [Hack Canada 2027](https://ourart.ai/hackathons/?lang=en#event/hack-canada-2027) | Hackathon · In person · Toronto · Canada | — | 2027-01-08 | [Listing](https://hackcanada.org/) |
 | [MIT iQuHACK 2027](https://ourart.ai/hackathons/?lang=en#event/mit-iquhack) | Hackathon · In person · Cambridge, MA | — | 2027-01-29 | [Listing](https://iquhack.mit.edu/) |
 | [10Alytics Global Hackathon 2026](https://ourart.ai/hackathons/?lang=en#event/10alytics-global-hackathon-2026) | Hackathon · Online | — | — | [Listing](https://www.10alytics.io/hackathon) |

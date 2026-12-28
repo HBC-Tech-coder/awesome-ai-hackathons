@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-27T19:12:00Z",
-  "feedUpdatedAt": "2026-12-27T14:19:54.589Z",
+  "asOf": "2026-12-28T00:20:00Z",
+  "feedUpdatedAt": "2026-12-27T20:19:54.603Z",
   "events": [
     {
       "id": "frontieror-challenge-2027",
@@ -21627,33 +21627,6 @@
       "apply": "https://chiangmai.devfolio.co/",
       "sourceUrl": "https://chiangmai.devfolio.co/",
       "calendar": "https://ourart.ai/hackathons/#event/ethchiangmai-longevity-hackathon-2026",
-      "status": "closed"
-    },
-    {
-      "id": "hc-79e9fd17a7c2b6",
-      "title": "Godawari Hacks 2.0",
-      "titleEn": "Godawari Hacks 2.0",
-      "type": "hackathon",
-      "opc": false,
-      "mode": "offline",
-      "city": "伊塔哈里",
-      "cityEn": "Itahari",
-      "region": "尼泊尔",
-      "regionEn": "Nepal",
-      "opens": "",
-      "deadline": "",
-      "start": "2026-12-26",
-      "end": "2026-12-27",
-      "timezone": "Asia/Shanghai",
-      "deadlineAt": "",
-      "rolling": false,
-      "tentative": false,
-      "unconfirmed": false,
-      "closed": false,
-      "url": "https://hack.godawari.edu.np/",
-      "apply": "",
-      "sourceUrl": "https://hackathons.hackclub.com/",
-      "calendar": "https://ourart.ai/hackathons/#event/hc-79e9fd17a7c2b6",
       "status": "closed"
     },
     {
