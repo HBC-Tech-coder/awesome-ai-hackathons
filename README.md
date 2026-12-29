@@ -4,7 +4,7 @@
 
 从国内外黑客松、创业比赛和一人公司（OPC）活动里挑一场。点赛事名看日历详情或主办方原页。想研究往届赛题，可以直接翻到已截止或已结束的活动。
 
-**905 场活动 · 59 场在报名期 · 358 场线上**　快照 2026-12-28 23:58 UTC
+**909 场活动 · 60 场在报名期 · 360 场线上**　快照 2026-12-29 10:06 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [下载日历](data/events.ics) · [订阅地址](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [推荐赛事或纠错](CONTRIBUTING.md)
 
@@ -30,7 +30,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill innerve-11-0 --p
 
 填表命令默认预览。指定 --execute 并核对目标后才写入表单，提交由报名人完成。个人资料请保存在仓库外，勿在 Issue、PR 或评论粘贴报名信息。
 
-## 报名期内 · 59
+## 报名期内 · 60
 
 | 赛事 | 类型与地点 | 报名截止 | 开赛 | 入口 |
 | --- | --- | --- | --- | --- |
@@ -41,6 +41,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill innerve-11-0 --p
 | [IRIS 5 手语 AI 黑客松](https://ourart.ai/hackathons/#event/iris-5-sign-speak-hackathon-2026) | 黑客松 · 线上 | 2027-01-01 04:59 UTC | 2026-12-16 | [公告与报名](https://www.sign-speak.com/hackathon) · [来源](https://www.sign-speak.com/hackathon/rules) |
 | [HackOut\! 2027 科技向善黑客松](https://ourart.ai/hackathons/#event/hackout-2027) | 黑客松 · 线上 | 2027-01-01 05:00 UTC | 2027-01-01 | [公告](https://hackout-branchout.devpost.com/) |
 | [Telegraph 黑客松第二季 · 第二阶段](https://ourart.ai/hackathons/#event/telegraph-hackathon-season-2-2026) | 黑客松 · 线上 | 2027-01-01 23:59 UTC | 2026-12-17 | [公告](https://anjoman.ai/dashboard/hackathon/season-2/part-2) · [来源](https://anjoman.ai/dashboard/hackathon) |
+| [Youth AI Hackathon 2027](https://ourart.ai/hackathons/#event/lianpu-youth-ai-hackathon-2027) | 黑客松 · 线上 | 2027-01-02 15:59 UTC | 2027-01-31 | [公告](https://lianpu.com/event/youth-ai-hackathon-2027) |
 | [YAI 新加坡青年 AI 黑客松 26/27 赛季](https://ourart.ai/hackathons/#event/yai-singapore-youth-ai-hackathon-2026) | 黑客松 · 混合 · 新加坡 · 新加坡 | 2027-01-02 15:59 UTC | 2027-01-31 | [公告](https://yai.sg/) · [报名](https://yai.sg/register/) |
 | [智赋香江 AI 智能体应用大赛](https://ourart.ai/hackathons/#event/cyberport-hk-ai-agent-challenge-2026) | 黑客松 · 混合 · 香港 · 中国 | 2027-01-03 | 2027-01-03 | [公告与报名](https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions/) · [来源](https://www.cyberport.hk/zh-cn/news/hong-kong-ai-agent-challenge-agents-in-actions/) |
 | [Build on SGLang 线上黑客松](https://ourart.ai/hackathons/#event/build-on-sglang-hackathon-2027) | 黑客松 · 线上 | 2027-01-04 16:00 UTC | 2027-01-11 | [公告](https://datawhalechina.github.io/zero-to-sglang/ch/hackathon/) · [报名](https://modelscope.cn/events/451) |
@@ -100,7 +101,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill innerve-11-0 --p
 | --- | --- | --- | --- | --- |
 | [苹果 Swift 学生挑战赛 2027](https://ourart.ai/hackathons/#event/apple-swift-student-challenge-2027) | 黑客松 · 线上 | — | 2027-02-08 | [公告与报名](https://developer.apple.com/swift-student-challenge/) |
 
-## 请核对报名时间 · 212
+## 请核对报名时间 · 215
 
 | 赛事 | 类型与地点 | 报名截止 | 开赛 | 入口 |
 | --- | --- | --- | --- | --- |
@@ -164,6 +165,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill innerve-11-0 --p
 | [Interlake Programming Club 2026 Winter Hackathon](https://ourart.ai/hackathons/#event/devpost-32418) | 黑客松 · 线下 · 待公布 · Interlake High School | — | 2027-01-02 | [公告与报名](https://ipc-26-winter-hackathon.devpost.com/) |
 | [FROSTBYTE 2027 医疗健康 AI 黑客松](https://ourart.ai/hackathons/#event/frostbyte-healthcare-ai-hackathon-2027) | 黑客松 · 线上 | — | 2027-01-02 | [公告](https://www.frostbytehacks.org/) · [报名](https://www.frostbytehacks.org/#join) |
 | [Data for Good Work 全球线上黑客松](https://ourart.ai/hackathons/#event/clickhouse-good-work-hackathon-2027) | 黑客松 · 线上 | — | 2027-01-04 | [公告与报名](https://globalhackathon.clickhouse.com/) |
+| [CODE-A-THON 2.0](https://ourart.ai/hackathons/#event/devpost-32484) | 黑客松 · 线下 · 待公布 · Knowledge Institute of Technology (KIOT) | — | 2027-01-06 | [公告与报名](https://code-a-thon-2-0.devpost.com/) |
 | [Agentic AI Hackathon 3.0](https://ourart.ai/hackathons/#event/agentic-ai-hackathon-3-aws-builder-loft-sf-2027) | 黑客松 · 线下 · 旧金山 · 美国 | — | 2027-01-08 | [公告](https://builder.aws.com/content/3JmucEOSZ51PQGX413wRKwij7UK/agentic-ai-hackathon-30-build-the-next-generation-of-ai-agents) · [报名](https://builder.aws.com/connect/event/8dd4d5ae-5895-3597-bd23-3afe277081f5) |
 | [DeFy'27](https://ourart.ai/hackathons/#event/devpost-32346) | 黑客松 · 线下 · 待公布 · VIT Chennai | — | 2027-01-08 | [公告与报名](https://defy-27.devpost.com/) |
 | [LyfeHacks 2027](https://ourart.ai/hackathons/#event/devpost-32347) | 黑客松 · 线上 | — | 2027-01-08 | [公告与报名](https://lyfehacks.devpost.com/) |
@@ -176,6 +178,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill innerve-11-0 --p
 | [DeltaHacks 13](https://ourart.ai/hackathons/#event/deltahacks-13-2027) | 黑客松 · 线下 · 待公布 · 加拿大 | — | 2027-01-09 | [公告](https://www.deltahacks.com/) · [报名](https://portal.deltahacks.com/) |
 | [Students in AI Build Challenge](https://ourart.ai/hackathons/#event/devpost-32360) | 黑客松 · 线上 | — | 2027-01-09 | [公告与报名](https://students-in-ai-build-challenge.devpost.com/) |
 | [Grok Build 武汉黑客松](https://ourart.ai/hackathons/#event/grok-build-hackathon-wuhan-2027) | 黑客松 · 线下 · 武汉 · 中国 | — | 2027-01-09 | [公告与报名](https://luma.com/spacexai-wuhan0109) |
+| [AI Memory Mini Hackathon 烂摊子接力赛 &#124; 上海](https://ourart.ai/hackathons/#event/lianpu-ai-memory-mini-hackathon-lan-tan-zi-jie-li-sai-shang-hai) | 黑客松 · 线下 · 上海 | — | 2027-01-09 | [公告](https://lianpu.com/event/ai-memory-mini-hackathon-lan-tan-zi-jie-li-sai-shang-hai) |
 | [GreenMind 2.0 可持续 AI 黑客松](https://ourart.ai/hackathons/#event/greenmind-sustainable-ai-hackathon-2-2026) | 黑客松 · 混合 · 班加罗尔 · 印度 | — | 2027-01-12 | [公告](https://greencomputingfoundation.org/greenmind-hackathon/) · [报名](https://www.f6s.com/greenmind-sustainable-ai-hackathon-2/apply) |
 | [Moss Inference Hackathon (Bengaluru Edition)](https://ourart.ai/hackathons/#event/devpost-32377) | 黑客松 · 线下 · 待公布 · OJone Building, Bengaluru. | — | 2027-01-13 | [公告与报名](https://moss-inference-hackathon-blb.devpost.com/) |
 | [CODE RED 5.0](https://ourart.ai/hackathons/#event/devpost-32464) | 黑客松 · 线下 · 待公布 · Jaipur, India | — | 2027-01-13 | [公告与报名](https://code-red-5-0-32464.devpost.com/) |
@@ -249,6 +252,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill innerve-11-0 --p
 | [Decisions Modeling for Greater Philadelphia](https://ourart.ai/hackathons/#event/devpost-31681) | 黑客松 · 线下 · 待公布 · Pennovation Works | — | 2027-02-06 | [公告与报名](https://tbd-hackathon.devpost.com/) |
 | [Hack McWiCS 2027](https://ourart.ai/hackathons/#event/devpost-32219) | 黑客松 · 线下 · 待公布 · L.M. Trottier Building | — | 2027-02-06 | [公告与报名](https://hack-mcwics-2027.devpost.com/) |
 | [SpartaHack 12 密歇根州立大学黑客松](https://ourart.ai/hackathons/#event/spartahack-12) | 黑客松 · 线下 · 东兰辛 · 美国 | — | 2027-02-06 | [公告与报名](https://www.spartahack.com/) |
+| [Devsprint](https://ourart.ai/hackathons/#event/devpost-32486) | 黑客松 · 线上 | — | 2027-02-07 | [公告与报名](https://devsprint.devpost.com/) |
 | [南洋理工大学 Beyond Binary 科技挑战赛 2027](https://ourart.ai/hackathons/#event/ntu-beyond-binary-techathon-2027) | 黑客松 · 线下 · 新加坡 · 新加坡 | — | 2027-02-09 | [公告与报名](https://ntu-beyond-binary-2027.devpost.com/) |
 | [PHANTOM](https://ourart.ai/hackathons/#event/hc-595f167b4e9488) | 黑客松 · 线下 · 费城 · 美国 | — | 2027-02-12 | [公告](https://phantom.hackclub.com/) · [来源](https://hackathons.hackclub.com/) |
 | [TreeHacks 2027 斯坦福大学黑客松](https://ourart.ai/hackathons/#event/treehacks-2027) | 黑客松 · 线下 · 斯坦福 · 美国 | — | 2027-02-12 | [公告](https://treehacks.com/) · [报名](https://trunk.treehacks.com/) |
