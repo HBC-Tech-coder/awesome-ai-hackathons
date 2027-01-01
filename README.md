@@ -4,7 +4,7 @@
 
 从国内外黑客松、创业比赛和一人公司（OPC）活动里挑一场。点赛事名看日历详情或主办方原页。想研究往届赛题，可以直接翻到已截止或已结束的活动。
 
-**921 场活动 · 54 场在报名期 · 368 场线上**　快照 2027-01-01 10:19 UTC
+**921 场活动 · 54 场在报名期 · 368 场线上**　快照 2027-01-01 21:29 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [下载日历](data/events.ics) · [订阅地址](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [推荐赛事或纠错](CONTRIBUTING.md)
 
@@ -95,7 +95,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill yai-singapore-yo
 | --- | --- | --- | --- | --- |
 | [苹果 Swift 学生挑战赛 2027](https://ourart.ai/hackathons/#event/apple-swift-student-challenge-2027) | 黑客松 · 线上 | — | 2027-02-08 | [公告与报名](https://developer.apple.com/swift-student-challenge/) |
 
-## 请核对报名时间 · 219
+## 请核对报名时间 · 218
 
 | 赛事 | 类型与地点 | 报名截止 | 开赛 | 入口 |
 | --- | --- | --- | --- | --- |
@@ -126,7 +126,6 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill yai-singapore-yo
 | [Innovate for Inclusion 2 无障碍创新黑客松](https://ourart.ai/hackathons/#event/microsoft-ey-innovate-for-inclusion-2-2027) | 黑客松 · 线上 | — | 2026-12-03 | [公告](https://www.improove.tech/hackathons/innovate-for-inclusion-2) |
 | [AGENTRA 2K26](https://ourart.ai/hackathons/#event/gtm-f19e6c26780d94) | 黑客松 · 线上 | — | 2026-12-04 | [公告](https://agentra-2k26.devpost.com/) · [来源](https://gtmhackathons.com/) |
 | [AWS Amplify Your Ideas 应用开发赛](https://ourart.ai/hackathons/#event/aws-amplify-your-ideas-2027) | 黑客松 · 线上 | — | 2026-12-07 | [公告](https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas-competition) |
-| [HackTheFashion Global 2026](https://ourart.ai/hackathons/#event/hackthefashion-global-2026) | 黑客松 · 线上 | — | 2026-12-08 | [公告与报名](https://hackthefashion-global-26.devpost.com/) · [来源](https://hackthefashion-global-26.devpost.com/details/dates) |
 | [AI in Finance: Investing &amp; Financial Decisions](https://ourart.ai/hackathons/#event/devpost-32343) | 黑客松 · 线上 | — | 2026-12-10 | [公告与报名](https://ai-in-finance-investing.devpost.com/) |
 | [Bytex 开源交易引擎黑客松](https://ourart.ai/hackathons/#event/bytex-trading-engine-hackathon-2027) | 黑客松 · 线上 | — | 2026-12-16 | [公告与报名](https://dorahacks.io/hackathon/bytex-trading-engine/detail) |
 | [Nebius AI Builder 黑客松](https://ourart.ai/hackathons/#event/nebius-ai-builder-hackathon-2027) | 黑客松 · 线上 | — | 2026-12-18 | [公告与报名](https://nebiusaibuilderhackathon.devpost.com/) · [来源](https://nebiusaibuilderhackathon.devpost.com/details/dates) |
@@ -319,7 +318,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill yai-singapore-yo
 | [Spatial Joy 2026 · Rokid 全球开发大赛](https://ourart.ai/hackathons/#event/rokid-spatial-joy-2026) | 黑客松 · 混合 · 待公布 · 中国 | — | — | [公告与报名](https://spatialjoy.rokid.com/2026) |
 | [Z·Inf 2026 全国黑客松南京站](https://ourart.ai/hackathons/#event/zinf-2026-nanjing) | 黑客松 · 线下 · 南京 | — | — | [公告](https://mp.weixin.qq.com/s/1JiR_M7D5g2Z8zaTGfgXMw) |
 
-## 已截止或已结束 · 647
+## 已截止或已结束 · 648
 
 | 赛事 | 类型与地点 | 报名截止 | 开赛 | 入口 |
 | --- | --- | --- | --- | --- |
@@ -814,6 +813,7 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill yai-singapore-yo
 | [Claude Holiday Build Day](https://ourart.ai/hackathons/#event/claude-holiday-build-day-sf-2026) | 黑客松 · 线下 · 旧金山 | — | 2026-12-08 | [公告](https://luma.com/claudesf) |
 | [ConstructEd 2026](https://ourart.ai/hackathons/#event/devpost-32228) | 黑客松 · 线上 | — | 2026-12-08 | [公告](https://constructed-2026.devpost.com/) |
 | [CSAI RESEARCH &#124; WINTER 26](https://ourart.ai/hackathons/#event/devpost-32350) | 黑客松 · 线上 | — | 2026-12-08 | [公告](https://csai-research-winter-26.devpost.com/) |
+| [HackTheFashion Global 2026](https://ourart.ai/hackathons/#event/hackthefashion-global-2026) | 黑客松 · 线上 | — | 2026-12-08 | [公告](https://hackthefashion-global-26.devpost.com/) · [来源](https://hackthefashion-global-26.devpost.com/details/dates) |
 | [Burn The Chat · OpenUI 开发赛](https://ourart.ai/hackathons/#event/openui-burn-the-chat-buildathon-2026) | 黑客松 · 线上 | — | 2026-12-08 | [公告](https://www.burnthechat.com/) |
 | [Claude x Sim 黑客松](https://ourart.ai/hackathons/#event/claude-x-sim-hackathon-sf-2026) | 黑客松 · 线下 · 旧金山 | — | 2026-12-09 | [公告](https://luma.com/wkbxlawk) |
 | [Build with Qwen：AutoRAG 黑客松](https://ourart.ai/hackathons/#event/build-with-qwen-autorag-hackathon-seoul-2026) | 黑客松 · 线下 · 首尔 | — | 2026-12-10 | [公告](https://luma.com/pcd9sjr8) |
