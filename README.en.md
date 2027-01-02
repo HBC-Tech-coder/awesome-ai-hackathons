@@ -4,7 +4,7 @@
 
 Find hackathons, startup contests and solo founder events (OPC) in China and around the world. Select a title to open the calendar or original listing. Browse closed events for previous challenges.
 
-**921 events · 54 within registration dates · 368 online**　Snapshot 2027-01-01 21:29 UTC
+**923 events · 53 within registration dates · 369 online**　Snapshot 2027-01-02 09:38 UTC
 
 [JSON](data/events.json) · [CSV](data/events.csv) · [Download calendar](data/events.ics) · [Calendar subscription URL](https://raw.githubusercontent.com/HBC-Tech-coder/awesome-ai-hackathons/main/data/events.ics) · [Suggest or correct an event](CONTRIBUTING.md)
 
@@ -18,7 +18,7 @@ Install [CoSpark Creator](https://ourart.ai/market/start.html) 0.9.0 or a compat
 
 ~~~sh
 python .agents/skills/cospark-creator/scripts/hackathon.py list --open
-python .agents/skills/cospark-creator/scripts/hackathon.py show telegraph-hackathon-season-2-2026
+python .agents/skills/cospark-creator/scripts/hackathon.py show lianpu-youth-ai-hackathon-2027
 ~~~
 
 Run these commands in the project with the Skill installed. Create a private folder outside the repository, complete your profile and project files and use the selected event ID for the preview.
@@ -30,11 +30,10 @@ python .agents/skills/cospark-creator/scripts/hackathon.py fill yai-singapore-yo
 
 The fill command previews by default. Only use --execute after checking the target. Review and submit the form yourself. Keep profiles outside the repository and personal information out of issues, pull requests and comments.
 
-## Within registration dates · 54
+## Within registration dates · 53
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
-| [Telegraph Hackathon Season II — Part 2](https://ourart.ai/hackathons/?lang=en#event/telegraph-hackathon-season-2-2026) | Hackathon · Online | 2027-01-01 23:59 UTC | 2026-12-17 | [Listing](https://anjoman.ai/dashboard/hackathon/season-2/part-2) · [Source](https://anjoman.ai/dashboard/hackathon) |
 | [Youth AI Hackathon 2027](https://ourart.ai/hackathons/?lang=en#event/lianpu-youth-ai-hackathon-2027) | Hackathon · Online | 2027-01-02 15:59 UTC | 2027-01-31 | [Listing](https://lianpu.com/event/youth-ai-hackathon-2027) |
 | [YAI Singapore · Youth AI Hackathon 26/27](https://ourart.ai/hackathons/?lang=en#event/yai-singapore-youth-ai-hackathon-2026) | Hackathon · Hybrid · Singapore · Singapore | 2027-01-02 15:59 UTC | 2027-01-31 | [Listing](https://yai.sg/) · [Apply](https://yai.sg/register/) |
 | [Hong Kong AI Agent Challenge](https://ourart.ai/hackathons/?lang=en#event/cyberport-hk-ai-agent-challenge-2026) | Hackathon · Hybrid · Hong Kong · China | 2027-01-03 | 2027-01-03 | [Listing & application](https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions/) · [Source](https://www.cyberport.hk/zh-cn/news/hong-kong-ai-agent-challenge-agents-in-actions/) |
@@ -95,7 +94,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | --- | --- | --- | --- | --- |
 | [Swift Student Challenge 2027](https://ourart.ai/hackathons/?lang=en#event/apple-swift-student-challenge-2027) | Hackathon · Online | — | 2027-02-08 | [Listing & application](https://developer.apple.com/swift-student-challenge/) |
 
-## Check dates with the organiser · 218
+## Check dates with the organiser · 220
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
@@ -165,6 +164,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Boston · Claude Gov AI Impact Lab](https://ourart.ai/hackathons/?lang=en#event/claude-gov-ai-impact-lab-boston-2027) | Hackathon · In person · Cambridge, MA · United States | — | 2027-01-09 | [Listing & application](https://luma.com/claude-njf8) |
 | [DeltaHacks 13](https://ourart.ai/hackathons/?lang=en#event/deltahacks-13-2027) | Hackathon · In person · TBA · Canada | — | 2027-01-09 | [Listing](https://www.deltahacks.com/) · [Apply](https://portal.deltahacks.com/) |
 | [Students in AI Build Challenge](https://ourart.ai/hackathons/?lang=en#event/devpost-32360) | Hackathon · Online | — | 2027-01-09 | [Listing & application](https://students-in-ai-build-challenge.devpost.com/) |
+| [CureHacks 2027](https://ourart.ai/hackathons/?lang=en#event/devpost-32520) | Hackathon · In person · TBA · The Fallser Club | — | 2027-01-09 | [Listing & application](https://curehacks-2027.devpost.com/) |
 | [Grok Build Hackathon Wuhan](https://ourart.ai/hackathons/?lang=en#event/grok-build-hackathon-wuhan-2027) | Hackathon · In person · Wuhan · China | — | 2027-01-09 | [Listing & application](https://luma.com/spacexai-wuhan0109) |
 | [AI Memory Mini Hackathon 烂摊子接力赛 &#124; 上海](https://ourart.ai/hackathons/?lang=en#event/lianpu-ai-memory-mini-hackathon-lan-tan-zi-jie-li-sai-shang-hai) | Hackathon · In person · Shanghai | — | 2027-01-09 | [Listing](https://lianpu.com/event/ai-memory-mini-hackathon-lan-tan-zi-jie-li-sai-shang-hai) |
 | [QuantHacks](https://ourart.ai/hackathons/?lang=en#event/devpost-32499) | Hackathon · Online | — | 2027-01-10 | [Listing & application](https://quanthacks.devpost.com/) |
@@ -197,6 +197,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Hackbridge × neXus AI Hackathon 2027 — Hong Kong Round](https://ourart.ai/hackathons/?lang=en#event/hackbridge-nexus-ai-hackathon-hk-round-guangzhou-2027) | Hackathon · Hybrid · Guangzhou · China | — | 2027-01-22 | [Listing](https://nexushk.tech/university) · [Apply](https://app.nexushk.tech/) |
 | [Hoya Hacks 2027](https://ourart.ai/hackathons/?lang=en#event/hoya-hacks-2027) | Hackathon · In person · Washington, D.C. · United States | — | 2027-01-22 | [Listing](https://hoyahacks.georgetown.domains/) |
 | [LNMHacks 9.0](https://ourart.ai/hackathons/?lang=en#event/lnmhacks-9-2027) | Hackathon · In person · Jaipur · India | — | 2027-01-22 | [Listing](https://www.lnmhacks.com/) · [Apply](https://dorahacks.io/hackathon/lnmhacks9/detail) |
+| [HackEMinds 2027](https://ourart.ai/hackathons/?lang=en#event/devpost-27882) | Hackathon · Online | — | 2027-01-23 | [Listing & application](https://hackeminds2027.devpost.com/) |
 | [H.A.R.D. Hack 2027](https://ourart.ai/hackathons/?lang=en#event/devpost-30163) | Hackathon · In person · TBA · University of California - Jacobs Hall | — | 2027-01-23 | [Listing & application](https://h-a-r-d-hack-2027.devpost.com/) |
 | [BrewHacks 2027](https://ourart.ai/hackathons/?lang=en#event/devpost-32338) | Hackathon · Online | — | 2027-01-23 | [Listing & application](https://brewhacks-2027.devpost.com/) |
 | [JerseyJam](https://ourart.ai/hackathons/?lang=en#event/devpost-32431) | Hackathon · Online | — | 2027-01-23 | [Listing & application](https://jerseyjam.devpost.com/) |
@@ -318,7 +319,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [Spatial Joy 2026 — Rokid Global Developer Competition](https://ourart.ai/hackathons/?lang=en#event/rokid-spatial-joy-2026) | Hackathon · Hybrid · TBA · China | — | — | [Listing & application](https://spatialjoy.rokid.com/2026) |
 | [Z·Inf 2026 Nanjing](https://ourart.ai/hackathons/?lang=en#event/zinf-2026-nanjing) | Hackathon · In person · Nanjing | — | — | [Listing](https://mp.weixin.qq.com/s/1JiR_M7D5g2Z8zaTGfgXMw) |
 
-## Closed or finished · 648
+## Closed or finished · 649
 
 | Event | Format & location | Registration cutoff | Starts | Links |
 | --- | --- | --- | --- | --- |
@@ -389,6 +390,7 @@ The fill command previews by default. Only use --execute after checking the targ
 | [WAKEATHON 2027 — Chongqing](https://ourart.ai/hackathons/?lang=en#event/wukesong-2027) | Hackathon · In person · Chongqing · China | 2026-12-31 15:59 UTC | 2027-01-22 | [Listing](https://lianpu.com/event/wuke-song-wakeathon-2027) |
 | [The IRIS 5 Hackathon](https://ourart.ai/hackathons/?lang=en#event/iris-5-sign-speak-hackathon-2026) | Hackathon · Online | 2027-01-01 04:59 UTC | 2026-12-16 | [Listing](https://www.sign-speak.com/hackathon) · [Source](https://www.sign-speak.com/hackathon/rules) |
 | [HackOut\! 2027: Technology for Good](https://ourart.ai/hackathons/?lang=en#event/hackout-2027) | Hackathon · Online | 2027-01-01 05:00 UTC | 2027-01-01 | [Listing](https://hackout-branchout.devpost.com/) |
+| [Telegraph Hackathon Season II — Part 2](https://ourart.ai/hackathons/?lang=en#event/telegraph-hackathon-season-2-2026) | Hackathon · Online | 2027-01-01 23:59 UTC | 2026-12-17 | [Listing](https://anjoman.ai/dashboard/hackathon/season-2/part-2) · [Source](https://anjoman.ai/dashboard/hackathon) |
 | [Build your Flutter Butler with Serverpod](https://ourart.ai/hackathons/?lang=en#event/serverpod-flutter-butler) | Hackathon · Online | — | 2025-12-09 | [Listing](https://serverpod.devpost.com/) |
 | [Gemini 3 Hackathon](https://ourart.ai/hackathons/?lang=en#event/google-gemini-3) | Hackathon · Online | — | 2025-12-17 | [Listing](https://gemini3.devpost.com/) |
 | [Commit To Change: An AI Agents Hackathon](https://ourart.ai/hackathons/?lang=en#event/encode-commit-to-change) | Hackathon · Online | — | 2026-01-13 | [Listing](https://www.encodeclub.com/programmes/comet-resolution-v2-hackathon) |
